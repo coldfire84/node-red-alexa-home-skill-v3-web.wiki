@@ -1,7 +1,5 @@
-# Environment Build
-Note, **you do not need to build/ host your own environment to consume this service**. 
-
-Follow [these instructions](https://nr-alexav3.cb-net.co.uk/docs) to get up and running.
+> Note, **you do not need to build/ host your own environment to consume this service**. 
+> Follow [these instructions](https://nr-alexav3.cb-net.co.uk/docs) to get up and running.
 
 ## Install Docker CE
 For Ubuntu 18.04 follow this [Digital Ocean guide.](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
