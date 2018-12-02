@@ -47,7 +47,7 @@ The commands are added to a crontab script and must be executed every 3 months a
 sudo vi ~/scripts/cert-renew.sh
 ```
 
-Paste the code below into the script, changing instances of <FQDN of web app>, <FQDN of MQTT instance>, <username> and  <email address>:
+Paste the code below into the script, changing instances of \<FQDN of web app\>, \<FQDN of MQTT instance\>, \<username\> and \<email address\>:
 
 ```
 #!/bin/bash
