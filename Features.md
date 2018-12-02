@@ -1,5 +1,3 @@
-# Features
-
 |Alexa Interface|Supported Controls|Example Usage|Useful Links|
 |--------|----------|-------------|-------------|
 |Brightness Control|0-100%, increase, reduce, dim|MQTT Out|Any MQTT-enabled bulb/ smart light|
