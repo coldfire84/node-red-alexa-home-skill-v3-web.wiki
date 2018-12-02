@@ -28,6 +28,19 @@ SHELL=/bin/bash
 00 23 * * * /home/<username>/scripts/backup-mongodb.sh > /home/<username>/scripts/backup-mongodb.log
 ```
 
+## Performing a MongoDB Restore
+* Create MongoDB Docker container
+* Ensure that NodeJS web-app, Mosquitto Docker containers are not running 
+* Copy tgz file to new host, extract into a folder under /var/docker/backup
+* Start the MongoDB Docker container
+
+Execute the command below to restore the database to this new Docker container:
+
+```
+mongorestore --host localhost --port 27017 --username <admin username> --password <password> /backup/<backup folder name>
+```
+Once restored, you can now restart MongoDB Docker container, followed by the Mosquitto and NodeJS Docker containers.
+
 ## Renewing LetsEncrypt Certificates
 The commands are added to a crontab script and must be executed every 3 months at **the latest**.
 ```
