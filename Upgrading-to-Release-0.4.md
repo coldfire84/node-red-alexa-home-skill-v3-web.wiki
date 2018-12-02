@@ -39,9 +39,9 @@ The remaining changes are "back-end" NodeJS code changes that will be pulled whe
 #### Re-install Node-RED Add-on
 Pull files from GitHub, uninstall and re-install the add-on using the commands:
 ```
-npm uninstall /cbnet-dev/alexa-smart-home-v3
-npm remove /cbnet-dev/alexa-smart-home-v3
-npm install /cbnet-dev/alexa-smart-home-v3
+npm uninstall /<path to files>/alexa-smart-home-v3
+npm remove /<path to files>/alexa-smart-home-v3
+npm install /<path to files>/alexa-smart-home-v3
 ```
 ```Note, the add-on is not published in NPM.```
 
