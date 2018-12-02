@@ -1,4 +1,3 @@
-# Service Architecture
 The service has two external endpoints:
 * A WebApp running on TCP 443/ HTTPS: nr-alexav3.cb-net.co.uk
 * An MQTT server running on TCP 8883: mq-alexav3.cb-net.co.uk
