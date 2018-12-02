@@ -15,6 +15,7 @@ All WebApp traffic passes via Cloud Flare.
 |Application|AWS Lambda Function|Skill Endpoint|
 |Web|NodeJS App|Provides web front end/ API endpoints for Lambda Function|
 |Web|Node-Red Add-on|For acknowledgement of Alexa Commands/ integration into flows|
+|Web|Node-Red Add-on|For State Updates via Web API to MongoDB|
 |Web|NGINX|Reverse Proxy for NodeJS Application|
 
 Collections under Mongodb users database:
