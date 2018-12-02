@@ -74,6 +74,7 @@ docker run -it --rm --name letsencrypt \
 
 sudo crontab -e
 0 1 1 * * /home/<username>/scripts/cert-renew.sh > /home/<username>/scripts/cert-renew.log 
+```
 
 ## MQTT
 Test MQTT events are being received for a specific user:
