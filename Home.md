@@ -14,7 +14,9 @@
 |Thermostats Control (Single setpoint only)|Set specific temp**, increase/ decrease|MQTT Out|Any MQTT connected thermostat/HVAC|
 
 \* *Scene Control and Thermostat Control cannot co-exist with other capabilities.*
+
 \*\* Min/ max temperature range set on Thermostat device at time of creation, bridge will not process commands outside of these values.
+
 \*\*\* Color Temperature range set on device at creation (in Kelvin), bridge will not process commands outside of these values.
 
 ## State Reporting
