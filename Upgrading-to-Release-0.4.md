@@ -75,6 +75,6 @@ msg.payload.state {
 ```
 
 ### Device Changes
-Edit all of your devices that you want state reporting on via the Web App:
+Edit all of your devices that you want state reporting on via the Web App - **once completed ensure you scan for devices via the Alexa App.**
 
 ![Alexa App Room View](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/ReportState.png)
