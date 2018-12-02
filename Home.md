@@ -1,6 +1,3 @@
-# Welcome
-Welcome to the node-red-alexa-home-skill-v3-web wiki!
-
 |Alexa Interface|Supported Controls|Example Usage|Useful Links|
 |--------|----------|-------------|-------------|
 |Brightness Control|0-100%, increase, reduce, dim|MQTT Out|Any MQTT-enabled bulb/ smart light|
