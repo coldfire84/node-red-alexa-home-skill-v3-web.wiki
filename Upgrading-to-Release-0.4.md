@@ -1,0 +1,75 @@
+# Upgrading to Release 0.4
+If you're using the hosted instance skip to "Re-install Node-RED Add-on" - that's all you'll need to do.
+
+If you deployed release 0.3 (which had no state reporting capability/ node) you need to update the database schema to support WebAPI version 0.4.
+
+In this release mosquitto/ mosquitto-auth plugin remain as-is from previous release.
+
+### Extend Mongo Schema
+The MongoDB Devices schema must be updated to support the "reportState" boolean element and the "state" mixed object:
+```
+sudo docker exec -it mongodb /bin/bash
+mongo mongodb://localhost --authenticationDatabase admin -u '\<admin user\>' -p '\<password\>'
+
+use users
+show collections
+
+db.devices.update({},
+{$set : {"state":{}}},
+{upsert:false,
+multi:true}) 
+
+db.devices.update({},
+{$set : {"reportState":false}},
+{upsert:false,
+multi:true}) 
+```
+### Web App/ API Upgrade
+The remaining changes are "back-end" NodeJS code changes that will be pulled when you refresh the service containers:
+1. Stop the nr-alexav3-web container
+2. Remove the nr-alexav3-web container
+3. Recreate the nr-alexav3-web container
+
+### Node-RED Upgrade
+
+#### Re-install Node-RED Add-on
+Pull files from GitHub, uninstall and re-install the add-on using the commands:
+```
+npm uninstall /cbnet-dev/alexa-smart-home-v3
+npm remove /cbnet-dev/alexa-smart-home-v3
+npm install /cbnet-dev/alexa-smart-home-v3
+```
+```Note, the add-on is not published in NPM.```
+
+#### Reconfigure Alexa Home Skill Account
+You will also need to reconfigure your account config in Node Red, setting the MQTT and Web API server endpoints. For the hosted version these are:
+* MQTT: mq-alexav3.cb-net.co.uk
+* Web API: nr.alexav3.cb-net.co.uk
+
+#### Add State Nodes to Flows
+Drag in the new "state" node, set the target device for state updates to be applied to and, at the very least, connect the Node Red Alexa Home Skill output node for the same device.
+
+#### Review MQTT Interpretation Requirements
+Every environment is different. So nothing pre-canned here.
+
+You need to capture POWER/ POWER1/ POWER2 /POWER3 and other events, mangle them into the correct msg.payload.state format and send them into a correctly configured State Node.
+
+Payload can contain any/ all of the below elements:
+
+```
+msg.payload.state {
+    "power": <value>,
+    "brightness": <value>,
+    "colorHue": <value>,
+    "colorSaturation": <value>,
+    "colorTemperature": <value>,
+    "input": <value>,
+    "lock": <value>,
+    "playback": <value>,
+    "thermostatMode": <value>,
+    "thermostatSetPoint" : <value>
+}
+```
+
+### Device Changes
+Edit all of your devices that you want state reporting on via the Web App.
