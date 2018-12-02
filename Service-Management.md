@@ -74,3 +74,37 @@ docker run -it --rm --name letsencrypt \
 
 sudo crontab -e
 0 1 1 * * /home/<username>/scripts/cert-renew.sh > /home/<username>/scripts/cert-renew.log 
+
+## MQTT
+Test MQTT events are being received for a specific user:
+```
+mosquitto_sub -h <mqtt-server> --username '<username>' --pw '<password>' -t command/<username>/# -i test_client
+```
+
+## Databases
+
+### Remove a Database
+```
+mongod
+show dbs
+use users
+db.dropDatabase()
+```
+
+### View Collections
+```
+mongod
+show dbs
+use users
+show collections
+```
+
+## Change MongoDB User Password
+```
+db.changeUserPassword("<username>", "<new password>")
+```
+### Remove MongoDB User
+```
+use admin
+db.dropUser("mqtt-user")
+```
