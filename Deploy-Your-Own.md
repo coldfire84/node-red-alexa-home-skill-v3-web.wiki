@@ -289,7 +289,7 @@ From the top right of the Lambda console, copy the "ARN", i.e. arn:aws:lambda:eu
 * Browse to https://`<hostname>` and login to the Web Service using the [credentials supplied in launching the Web App container via MONGO_USER and MONGO_PASSWORD](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/README.md#nodejs-webapp-container)
 * Browse to https://`<hostname>`/admin/services, create a new service using the same numerical secret above
 
-![OAuth Service definition](/static/images/oAuthSvc.png "Exmple OAuth Service")
+![OAuth Service definition](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/oAuthSvc.png "Exmple OAuth Service")
 
 
 ## DNS/ Firewall/ HTTPS/ TLS
