@@ -1,7 +1,7 @@
 # Upgrading to Release 0.4
 This version offers State Reporting of your smart devices, meaning you can see whether a light, smart plug etc. is ON or OFF from within the Alexa App itself.
 
-![Alexa App Room View](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/tree/release-0.4/static/images/AlexaApp-Groups.png)
+![Alexa App Room View](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/AlexaApp-Groups.png)
 
 If you're using the hosted instance skip to "Re-install Node-RED Add-on" - that's all you'll need to do.
 
