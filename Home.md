@@ -39,7 +39,7 @@ This project is based **extensively** on Ben Hardill's Alexa Smart Home API v2 p
 * https://github.com/hardillb/node-red-alexa-home-skill-web
 
 With the main changes being:
-* State Reporting
+* State Reporting within the Alexa App itself (see screenshots above for examples)
 * Upgrade to Alexa Home Skill API v3 (enables Play, Pause, Stop, Volume etc. control)
 * Web app/ site upgrade to Bootstrap v4 (with *minor* UI changes)
 * All NodeJS web-app pre-reqs being upgraded to vCurrent
