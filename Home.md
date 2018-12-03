@@ -23,6 +23,7 @@
 ![Alexa Room States](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/AlexaApp-Groups.png)
 ![Alexa Light Off](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/StateLightOff.png)
 ![Alexa Light On](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/StateLightOn.png)
+![Alexa Brightness On](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/StateBrightnessOn.png)
 
 ## Background
 Note there are 3 component parts to this service:
