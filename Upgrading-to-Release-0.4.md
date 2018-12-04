@@ -50,9 +50,9 @@ You will also need to reconfigure your account config in Node Red, setting the M
 * Web API: nr.alexav3.cb-net.co.uk
 
 #### Add State Nodes to Flows
-Drag in the new "state" node, set the target device for state updates to be applied to and, at the very least, connect the Node Red Alexa Home Skill output node for the same device.
+Drag in the new "state" node, set the target device for state updates to be applied to and, at the very least, connect the Node-RED Alexa Home Skill output node for the same device. There is built-in logic to handle the output from the Alexa Home Skill v3 nodes.
 
-State nodes expect inbound messages to include relevant elements, formatted as below:
+If using your own input to these nodes, the Alexa Smart Home v3 State nodes expect inbound messages to include relevant elements, formatted as below:
 ```
         msg {
             acknowledge: true,
@@ -80,24 +80,9 @@ The new release is compatible with the "Response" node (used to establish, via y
 #### Review MQTT Interpretation Requirements
 Every environment is different. So nothing pre-canned here.
 
-You need to capture POWER/ POWER1/ POWER2 /POWER3 and other events, mangle them into the correct msg.payload.state format and send them into a correctly configured State Node.
+You need to capture POWER/ POWER1/ POWER2 /POWER3 and other events, mangle them into the correct msg.payload.state format and send them into a correctly configured State Node. As above.
 
-Payload can contain any/ all of the below elements:
-
-```
-msg.payload.state {
-    "power": <value>,
-    "brightness": <value>,
-    "colorHue": <value>,
-    "colorSaturation": <value>,
-    "colorTemperature": <value>,
-    "input": <value>,
-    "lock": <value>,
-    "playback": <value>,
-    "thermostatMode": <value>,
-    "thermostatSetPoint" : <value>
-}
-```
+**Ensure you include a "msg.acknowledge : true" element as well, otherwise your state update will be dropped.**
 
 ### Device Changes
 Edit all of your devices that you want state reporting on via the Web App - **once completed ensure you scan for devices via the Alexa App.**
