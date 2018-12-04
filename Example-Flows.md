@@ -1,6 +1,6 @@
-In order for Alexa to show the correct state within the Alexa App you need to put a State Node at the end of your flow. If you are only using Alexa to control your devices then two nodes alone are sufficient.
+In order for Alexa to show the correct state within the Alexa App you need to put a State Node at the end of your flow. If you are only using Alexa to control your devices then the default and state nodes alone are sufficient.
 
-If the device you are controlling has buttons/ a remote control or interface you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
+If the device you are controlling has buttons/ a remote control or another interface to control it you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
 
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
