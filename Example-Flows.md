@@ -5,7 +5,7 @@ If the device you are controlling has buttons/ a remote control or interface you
 Have some more you'd like to include? Share the screenshots/ example function code and I/'ll add them to the Wiki!
 
 ## PowerController and Brightness Controller
-Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc.
+Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc. The example below controls a Tasmota flashed smart light switch that supports PowerController and BrightnessController functionality.
 
 ![PowerController flow example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/PowerControllerExample.png)
 
