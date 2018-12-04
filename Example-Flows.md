@@ -1,0 +1,23 @@
+## PowerController
+Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc.
+
+![PowerController flow example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/PowerControllerExample.png)
+
+Function code below. This function builds the message format expected by the state Node based on the MQTT subscription output.
+```
+var tokens = msg.topic.split("/");
+var device = tokens[1];
+var element = tokens[2]
+var state = msg.payload;
+
+// MQTT POWER State
+if (element == 'POWER') {
+    return { "payload" : { "state" : { "power" : state } }, "acknowledge" : true };
+}
+
+// MQTT Brightness State
+if (element == "RESULT") {
+    var payloadJSON = JSON.parse(state);
+    return { "payload" : { "state" : { "power" : payloadJSON.POWER, "brightness" : payloadJSON.Dimmer } }, "acknowledge" : true }; 
+}
+```
