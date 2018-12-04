@@ -9,7 +9,30 @@ Use to control Smart Switches, Plugs, Bulbs and other devices that need to be tu
 
 ![PowerController flow example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/PowerControllerExample.png)
 
-Function code below. This function builds the message format expected by the state Node based on the MQTT subscription output.
+"Handle Power and Brightness Commands" function code below:
+```
+if (msg.command == "TurnOn" || msg.command == "TurnOff") {
+    msg.topic = "cmnd/sonoff-ydm-2/POWER"
+    return msg;
+}
+else if (msg.command == "SetBrightness") {
+    msg.topic = "cmnd/sonoff-ydm-2/Dimmer"
+    return msg;
+}
+else if (msg.command == "AdjustBrightness") {
+    if (msg.payload > 0) {
+        msg.topic = "cmnd/sonoff-ydm-2/Dimmer"
+        msg.payload = "+"
+        return msg;
+    }
+    else if (msg.payload < 0) {
+        msg.topic = "cmnd/sonoff-ydm-2/Dimmer"
+        msg.payload = "-"
+        return msg;
+    }
+}
+```
+"MQTT > Alexa Home State" function code below. This function builds the message format expected by the state Node based on the MQTT subscription output.
 ```
 var tokens = msg.topic.split("/");
 var device = tokens[1];
