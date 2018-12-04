@@ -4,6 +4,49 @@ If the device you are controlling has buttons/ a remote control or another inter
 
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
+## Default Node Outputs
+Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
+```
+PowerController
+	msg.command: TurnOn or TurnOff
+	msg.payload: ON or OFF
+
+StepSpeakerController
+	msg.command: AdjustVolume
+	msg.payload: Volume adjustment steps (+/- 10)
+	msg.command: SetMute
+	msg.payload: ON or OFF
+
+InputController
+	msg.command: SelectInput
+	msg.payload = Input Name
+
+ThermostatController
+	msg.command: SetTargetTemperature
+	msg.payload: Desired Temperature
+	msg.temperatureScale:  Farenheit or Celsius
+	msg.command: SetThermostatMode
+	msg.payload: HEAT, COOL               
+
+BrightnessController
+	msg.command: SetBrightness
+	msg.payload: Percentage
+	msg.command: AdjustBrightness
+	msg.payload: Brightness Delta
+
+ColorController
+	msg.command: SetColor
+	msg.payload: Color
+
+ColorTemperatureController
+	msg.command: SetColorTemperature
+	msg.payload: Color Temperature In Kelvin
+
+LockController
+	msg.command: Lock or Unlock
+	msg.payload = Lock or Unlock
+```
+
 ## PowerController and Brightness Controller
 Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc. The example below controls a Tasmota flashed smart light switch that supports PowerController and BrightnessController functionality.
 
