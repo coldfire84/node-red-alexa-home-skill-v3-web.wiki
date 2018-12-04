@@ -2,7 +2,7 @@ In order for Alexa to show the correct state within the Alexa App you need to pu
 
 If the device you are controlling has buttons/ a remote control or interface you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
 
-Have some more you'd like to include? Share the screenshots/ example function code and I/'ll add them to the Wiki!
+Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
 ## PowerController and Brightness Controller
 Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc. The example below controls a Tasmota flashed smart light switch that supports PowerController and BrightnessController functionality.
