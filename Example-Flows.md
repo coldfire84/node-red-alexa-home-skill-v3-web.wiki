@@ -6,9 +6,9 @@ Have some more you'd like to include? Share the screenshots/ example function co
 
 ## Contents
 * [Default Node Outputs](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#default-node-outputs)
-* [Power Controller and Brightness Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#powercontroller-and-brightness-controller)
-* [Playback Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#playback-controller)
-* [Input Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#input-controller)
+* [Power Controller and Brightness Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#powercontroller-and-brightnesscontroller)
+* [Playback Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#playbackcontroller)
+* [Input Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#inputcontroller)
 
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
