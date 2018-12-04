@@ -44,7 +44,7 @@ ColorTemperatureController
 
 LockController
 	msg.command: Lock or Unlock
-	msg.payload = Lock or Unlock
+	msg.payload: Locked or Unlocked
 ```
 
 ## PowerController and Brightness Controller
