@@ -2,6 +2,8 @@ In order for Alexa to show the correct state within the Alexa App you need to pu
 
 If the device you are controlling has buttons/ a remote control or another interface to control it you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
 
+> Remember, if you disable the Auto Acknowledge option on the Default node you must set msg.acknowledge to true later in the flow, otherwise any command and state update will be dropped.
+
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
 ## Contents
