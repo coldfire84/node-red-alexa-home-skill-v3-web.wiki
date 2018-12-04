@@ -52,6 +52,31 @@ You will also need to reconfigure your account config in Node Red, setting the M
 #### Add State Nodes to Flows
 Drag in the new "state" node, set the target device for state updates to be applied to and, at the very least, connect the Node Red Alexa Home Skill output node for the same device.
 
+State nodes expect inbound messages to include relevant elements, formatted as below:
+
+`        msg {`
+            `acknowledge: true,`
+            `payload {`
+               `state { `
+                   `"power": ON/ OFF,`
+                   `"brightness": 0-100,`
+                   `"colorHue": 0-360,`
+                   `"colorSaturation": 0-1,`
+                   `"colorTemperature": 0-10000, `
+                   `"input": string,`
+                   `"lock": LOCKED/ UNLOCKED,`
+                   `"playback": playback,`
+                   `"thermostatMode": HEAT/ COOL,`
+                   `"thermostatSetPoint" : temp in celsius or farenheit`
+               `}`
+            `}`
+        `}`
+
+#### Review Response Nodes
+The new release is compatible with the "Response" node (used to establish, via your own logic, whether the command was actually successful).
+
+**You will need to change your logic/ command validation to use msg.acknowledge instead of msg.payload.**
+
 #### Review MQTT Interpretation Requirements
 Every environment is different. So nothing pre-canned here.
 
