@@ -5,7 +5,7 @@ Every other component is throw-away and can be recreated as above.
 
 ```
 sudo mkdir -p /var/docker/dropbox-uploader
-Browse to: https://www.dropbox.com/developers/apps/info/g862o2ksqwcijuz
+Browse to: https://www.dropbox.com/developers/apps and create an application
 Generate API key
 
 docker run -it --rm -v /var/docker/dropbox-uploader:/config peez/dropbox-uploader
