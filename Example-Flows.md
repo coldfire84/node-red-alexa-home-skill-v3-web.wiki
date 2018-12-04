@@ -4,6 +4,10 @@ If the device you are controlling has buttons/ a remote control or another inter
 
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
+## Contents
+[Default Node Outputs](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#default-node-outputs)
+[PowerController and Brightness Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#powercontroller-and-brightness-controller)
+
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
 ```
