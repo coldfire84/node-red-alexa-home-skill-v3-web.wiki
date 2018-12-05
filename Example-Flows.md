@@ -115,7 +115,7 @@ Example flow:
 ```
 
 ## InputController
-This flow shows a simple Input Controller example for a Yamaha Musiccast AV Receiver (using Yamaha AVR Nodes as endpoint). Note that you must install/ use the Yamaha AVR Node-RED nodes.
+This flow shows a simple Input Controller example for a Yamaha MusicCast AV Receiver (using Yamaha AVR Nodes as endpoint). Note that you must install/ use the Yamaha AVR Node-RED nodes.
 
 **There is no state supported by the InputController capability.**
 
