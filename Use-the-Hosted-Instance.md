@@ -7,3 +7,5 @@ To get up and running you need to complete the following actions - note I curren
 5. Discover devices in the Alexa App/ using the "Alexa, discover devices" voice command
 6. [Install Node-RED nodes for the bridge add-on](https://github.com/coldfire84/node-red-contrib-alexa-home-skill-v3)
 7. Configure Flows within Node-RED
+
+> The hosted instance is run/ funded by me personally. It's a reasonable endeavours affair in that I offer no warranty (or SLA) around its availability nor around any impact that its lack of availability may cause you. You consume this service at your own risk.
