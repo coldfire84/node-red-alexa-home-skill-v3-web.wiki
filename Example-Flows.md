@@ -99,7 +99,12 @@ if (element == 'POWER') {
 // MQTT Brightness State
 if (element == "RESULT") {
     var payloadJSON = JSON.parse(state);
-    return { "payload" : { "state" : { "power" : payloadJSON.POWER, "brightness" : payloadJSON.Dimmer } }, "acknowledge" : true }; 
+    if (payloadJSON.hasOwnProperty('Dimmer')) {
+        return { "payload" : { "state" : { "power" : payloadJSON.POWER, "brightness" : payloadJSON.Dimmer } }, "acknowledge" : true }; 
+    }
+    else {
+        return { "payload" : { "state" : { "power" : payloadJSON.POWER } }, "acknowledge" : true };    
+    }
 }
 ```
 
