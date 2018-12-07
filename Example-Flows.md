@@ -134,4 +134,4 @@ You can change this by disabling the "Auto Acknowledge" option and using a Alexa
 
 ![Auto Acknowledge](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/AutoAcknowledge.png?raw=true)
 
-You must inject **msg.acknowledge* with either a boolean **true** or **false** value into the flow prior to the response and state nodes receive the message. Without this element any state update will be discarded and Alexa will report that the device is not responding. 
+You must inject **msg.acknowledge** with either a boolean **true** or **false** value into the flow prior to the response and state nodes receive the message. Without this element any state update will be discarded and Alexa will report that the device is not responding. 
