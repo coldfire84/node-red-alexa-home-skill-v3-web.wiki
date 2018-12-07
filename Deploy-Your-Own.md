@@ -1,5 +1,5 @@
 > Note, **you do not need to build/ host your own environment to consume this service**. 
-> Follow [these instructions](https://nr-alexav3.cb-net.co.uk/docs) to get up and running.
+> Follow [these instructions](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Use-the-Hosted-Instance) to get up and running.
 
 ## Install Docker CE
 For Ubuntu 18.04 follow this [Digital Ocean guide.](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
