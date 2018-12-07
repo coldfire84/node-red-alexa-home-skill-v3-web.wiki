@@ -7,7 +7,7 @@ If the device you are controlling has buttons/ a remote control or another inter
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
 ## Contents
-* [Configuration] (https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#configuration)
+* [Configuration](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#configuration)
 * [Default Node Outputs](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#default-node-outputs)
 * [Power Controller and Brightness Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#powercontroller-and-brightnesscontroller)
 * [Playback Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#playbackcontroller)
