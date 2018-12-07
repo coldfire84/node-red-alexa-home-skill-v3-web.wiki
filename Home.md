@@ -1,3 +1,9 @@
+A device bridge for use between Alexa and Node-Red.
+
+Using the hosted instance and want to support ongoing hosting costs/ want to support the ongoing development project, donate:
+
+[<img src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif">](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=A2F2KF4GKKXT6&currency_code=GBP&source=url)
+
 ## Features
 |Alexa Interface|Supported Controls|Example Usage|Useful Links|
 |--------|----------|-------------|-------------|
