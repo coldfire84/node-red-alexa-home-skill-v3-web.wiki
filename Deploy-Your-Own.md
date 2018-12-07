@@ -3,6 +3,10 @@
 
 > I offer no warranty (or SLA) around the code/ deployment instructions below, the resulting service availability and any impact that this project may cause you. You build and run this service at your own risk.
 
+You can donate towards the ongoing development of this service:
+
+[<img src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif">](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=A2F2KF4GKKXT6&currency_code=GBP&source=url)
+
 ## Install Docker CE
 For Ubuntu 18.04 follow this [Digital Ocean guide.](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
 
