@@ -15,4 +15,4 @@ To get up and running you need to complete the following actions - **note I curr
 
 5. Discover devices in the Alexa App/ using the "Alexa, discover devices" voice command
 6. [Install Node-RED nodes for the bridge add-on](https://github.com/coldfire84/node-red-contrib-alexa-home-skill-v3)
-7. Configure Flows within Node-RED
+7. Configure Flows within Node-RED, there are examples in the Wiki
