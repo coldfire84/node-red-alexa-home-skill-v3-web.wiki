@@ -7,11 +7,19 @@ If the device you are controlling has buttons/ a remote control or another inter
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
 ## Contents
+* [Configuration] (https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#configuration)
 * [Default Node Outputs](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#default-node-outputs)
 * [Power Controller and Brightness Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#powercontroller-and-brightnesscontroller)
 * [Playback Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#playbackcontroller)
 * [Input Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#inputcontroller)
 * [Response Nodes](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#response-nodes)
+
+## Configuration
+On creating your first flow you'll need to define a configuration for the bridge. If you are using the hosted bridge, you're configuration will need to be as follows:
+
+![Config Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/eb3e7e9b93ea6f12f5cc08fb7b25ee779bd36d97/static/images/nr-config.png?raw=true)
+
+If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
 
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
