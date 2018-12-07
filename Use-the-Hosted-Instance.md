@@ -1,6 +1,6 @@
 > The hosted instance is run/ funded by me personally. It's a reasonable endeavours affair in that I offer no warranty (or SLA) around its availability nor around any impact that its lack of availability may cause you. You consume this service at your own risk.
 
-You can donate towards the running of the hosted service:
+You can donate towards the running costs of the hosted service:
 
 [<img src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif">](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=A2F2KF4GKKXT6&currency_code=GBP&source=url)
 
