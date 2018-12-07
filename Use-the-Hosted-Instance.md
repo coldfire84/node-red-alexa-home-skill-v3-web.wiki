@@ -15,4 +15,8 @@ To get up and running you need to complete the following actions - **note I curr
 
 5. Discover devices in the Alexa App/ using the "Alexa, discover devices" voice command
 6. [Install Node-RED nodes for the bridge add-on](https://github.com/coldfire84/node-red-contrib-alexa-home-skill-v3)
-7. Configure Flows within Node-RED, there are examples in the Wiki
+7. Configure Flows within Node-RED, there are examples in the Wiki - you'll need to define a configuration, ensure you use the following hostnames for Web API and MQTT:
+    * **MQTT hostname**: mq-alexav3.cb-net.co.uk
+    * **Web API hostname**: nr-alexav3.cb-net.co.uk
+
+![Config Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/eb3e7e9b93ea6f12f5cc08fb7b25ee779bd36d97/static/images/nr-config.png?raw=true)
