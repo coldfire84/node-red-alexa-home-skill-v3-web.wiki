@@ -202,11 +202,6 @@ Note it is assumed this web-app will be reverse proxied, i.e. HTTPS (NGINX) --->
 ## Nginx 
 
 ```
-cd ~
-mkdir nginx-build
-cd nginx-build
-git clone --single-branch -b release-0.4 https://github.com/coldfire84/node-red-alexa-home-skill-v3-web.git .
-
 sudo mkdir -p /var/docker/nginx/conf.d
 sudo mkdir -p /var/docker/nginx/stream_conf.d
 sudo mkdir -p /var/docker/nginx/includes
