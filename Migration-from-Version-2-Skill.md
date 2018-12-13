@@ -1,4 +1,4 @@
-The Node-RED add-ons/ nodes for the API version 2 and version 3 Home Skill can co-exist, *but your existing flows will need to be modified.* 
+The Node-RED add-ons/ nodes for the API version 2 and version 3 Home Skill can co-exist, *but your existing flows will need to be modified if you want them to use the v3 bridge*. 
 
 You are able to try new flows, using the API version 3 skill nodes alongside the API version 2 skill, prior to moving your devices.
 
