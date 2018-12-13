@@ -7,6 +7,19 @@ You can donate towards the ongoing development of this service:
 
 [<img src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif">](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=A2F2KF4GKKXT6&currency_code=GBP&source=url)
 
+Contents
+* [Install Docker CE](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#create-docker-network)
+* [Create MongoDB Instance](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#mongodb-container-account-creation)
+* [Create Certificates](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#certificate)
+* [Create Mosquitto MQTT Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#mosquitto-container)
+* [Create NodeJS Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#nodejs-webapp-container)
+* [Create NGINX Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#nginx)
+* [Configure Dynamic DNS](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#dynamic-dns)
+* [Create AWS Lambda Function](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#create-and-configure-lambda-function)
+* [Create Alexa Skill](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#create-and-configure-the-alexa-skill)
+* [Configurew OAuth](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#configure-web-service-oauth)
+* [Firewall Configuration](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Firewall-Configuration)
+
 ## Install Docker CE
 For Ubuntu 18.04 follow this [Digital Ocean guide.](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
 
@@ -297,6 +310,7 @@ From the top right of the Lambda console, copy the "ARN", i.e. arn:aws:lambda:eu
 
 ![OAuth Service definition](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/oAuthSvc.png "Exmple OAuth Service")
 
-
-## DNS/ Firewall/ HTTPS/ TLS
-Decide where you'll host this web service, configure necessary DNS, firewall and certificate activities.
+## Firewall Configuration
+Decide where you'll host this web service, you'll need to open:
+* Internet > TCP port 443 : HTTPS
+* Internet > TCP port 8338 : MQTTS
