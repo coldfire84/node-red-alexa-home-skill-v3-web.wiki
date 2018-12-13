@@ -151,7 +151,7 @@ coldfire84/mosquitto-auth:latest
 ## NodeJS WebApp Container
 A [customer container](https://hub.docker.com/r/coldfire84/nr-alexav3-web/) is created used for the NodeJS Web API.
 
-Then start the container:
+Pull/ start the container:
 ```
 export WEB_HOSTNAME=<fqdn of web service>
 export MQTT_URL=mqtt://<mqtt docker container name>
