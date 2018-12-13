@@ -149,13 +149,8 @@ coldfire84/mosquitto-auth:latest
 ```
 
 ## NodeJS WebApp Container
-A customer container is created using [nodejs-webapp.dockerfile](nodejs-webapp.dockerfile)
-```
-mkdir nodejs-webapp
-cd nodejs-webapp/
-git clone --single-branch -b release-0.4 https://github.com/coldfire84/node-red-alexa-home-skill-v3-web.git .
-sudo docker build -t nr-alexav3-web:0.2 -f nodejs-webapp.dockerfile .
-```
+A [customer container](https://hub.docker.com/r/coldfire84/nr-alexav3-web/) is created used for the NodeJS Web API.
+
 Then start the container:
 ```
 export WEB_HOSTNAME=<fqdn of web service>
@@ -187,7 +182,7 @@ sudo docker create \
 -e MAIL_SERVER=$MAIL_SERVER \
 -e MAIL_USER=$MAIL_USER \
 -e MAIL_PASSWORD=$MAIL_PASSWORD \
-nr-alexav3-webb:0.2
+coldfire84/nr-alexav3-web:latest
 ```
 Note it is assumed this web-app will be reverse proxied, i.e. HTTPS (NGINX) ---> 3000 (NodeJS)
 
