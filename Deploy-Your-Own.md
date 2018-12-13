@@ -111,9 +111,8 @@ certonly \
 ```
 
 ## Mosquitto Container
-A custom container is created using [mosquitto.dockerfile](mosquitto.dockerfile)
+A [custom mosquitto/ mosquitto-auth-plug container](https://hub.docker.com/r/coldfire84/mosquitto-auth/) is used in this deployment.
 ```
-sudo docker build -t mosquitto-auth:0.1 -f mosquitto.dockerfile .
 sudo mkdir -p /var/docker/mosquitto/config/conf.d
 sudo mkdir -p /var/docker/mosquitto/data
 sudo chown 101:root /var/docker/mosquitto/log/
@@ -145,7 +144,8 @@ sudo docker create --name mosquitto \
 -v /var/docker/ssl:/etc/letsencrypt \
 -v /var/docker/mosquitto/config:/mosquitto/config \
 -v /var/docker/mosquitto/data:/mosquitto/data \
-mosquitto-auth:0.1
+-v /var/docker/mosquitto/log:/mosquitto/log \
+coldfire84/mosquitto-auth:latest
 ```
 
 ## NodeJS WebApp Container
