@@ -1,5 +1,8 @@
 Feature development list at present includes:
 
+## User Interface
+* ~[User] Show Device Count on My Device page~
+
 ## Management Interface
 * [Device Admin] Edit
 * [Device Admin] Disable Device
