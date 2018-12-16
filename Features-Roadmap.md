@@ -11,7 +11,7 @@ Feature development list at present includes:
 * [User Admin] Reset Password
 * [User Admin] Disable Account
 * ~[User Admin] Add Total User Count~
-* [User Admin] Add User Device Count
+* ~[User Admin] Add User Device Count~
 
 ## Telemetry
 * [Analytics] Re-enable Google Analytics/ Integrate into new APIs
