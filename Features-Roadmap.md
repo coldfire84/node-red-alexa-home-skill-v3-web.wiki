@@ -14,6 +14,7 @@ Feature development list at present includes:
 * ~[User Admin] Add User Device Count~
 
 ## Telemetry
-* [Analytics] Re-enable Google Analytics/ Integrate into new APIs
-* [Device] Total API calls
-* [User] Total API calls
+* [Analytics] Re-enable Google Analytics/ Integrate into new APIs, look to cover:
+  * Total API calls
+  * Per-User Total API calls
+  * Per-Device API calls
