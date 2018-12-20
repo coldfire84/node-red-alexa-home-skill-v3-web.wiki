@@ -165,6 +165,7 @@ export MONGO_PASSWORD=<password>
 export MAIL_SERVER=<hostname/IP>
 export MAIL_USER=<username>
 export MAIL_PASSWORD=<password>
+export GOOGLE_ANALYTICS_TID=<Google Analytics ID, i.e. UA-XXXXXXXXX)
 
 sudo docker create \
 --name nr-alexav3-webb \
@@ -182,6 +183,7 @@ sudo docker create \
 -e MAIL_SERVER=$MAIL_SERVER \
 -e MAIL_USER=$MAIL_USER \
 -e MAIL_PASSWORD=$MAIL_PASSWORD \
+-e GOOGLE_ANALYTICS_TID=$GOOGLE_ANALYTICS_TID \
 coldfire84/nr-alexav3-web:latest
 ```
 Note it is assumed this web-app will be reverse proxied, i.e. HTTPS (NGINX) ---> 3000 (NodeJS)
