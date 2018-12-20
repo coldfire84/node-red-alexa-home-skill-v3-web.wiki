@@ -15,6 +15,11 @@ Feature development list at present includes:
 
 ## Telemetry
 * [Analytics] Re-enable Google Analytics/ Integrate into new APIs, look to cover:
+  * ~Page view/ web site visits/ user journey flow~
+  * ~Event logging for~
+    * ~Command API~
+    * ~Discovery API~
+    * ~Get State API~
   * Total API calls
   * Per-User Total API calls
   * Per-Device API calls
