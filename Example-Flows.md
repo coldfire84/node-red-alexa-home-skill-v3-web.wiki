@@ -1,4 +1,4 @@
-> **Regarding State** In order for Alexa to show the correct state within the Alexa App you need to put a State Node at the end of your flow. You must then generate state for it to show in the Alexa App, for example, for a PowerController (switch/ plug) you need to turn the device on/ off, then state will show correctly. If you are only using Alexa to control your devices then the default and state nodes alone are sufficient.
+> <span style="color:red"> **Regarding State** In order for Alexa to show the correct state within the Alexa App you need to put a State Node at the end of your flow. You must then generate state for it to show in the Alexa App, for example, for a PowerController (switch/ plug) you need to turn the device on/ off, then state will show correctly. If you are only using Alexa to control your devices then the default and state nodes alone are sufficient.</span>
 
 If the device you are controlling has buttons/ a remote control or another interface to control it you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
 
