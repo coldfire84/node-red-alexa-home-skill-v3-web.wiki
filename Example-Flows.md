@@ -1,4 +1,4 @@
-> **Regarding State:** In order for Alexa to show the correct state within the Alexa App you need to put a State Node at the end of your flow. You must then generate state for it to show in the Alexa App, for example, for a PowerController (switch/ plug) you need to turn the device on/ off, then state will show correctly. All state elements must have data, i.e. if a smart light bulb that support multiple colours, you need to generate power, colour and brightness state data.
+> **Regarding State:** see [this guide on generating state data.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
 
 > If you are only using Alexa to control your devices then the default and state nodes alone are sufficient.
 
