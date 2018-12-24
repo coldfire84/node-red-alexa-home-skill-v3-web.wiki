@@ -13,7 +13,7 @@ Assuming you have already configured flows (that include the State node) for you
 |Smart Switch/ Smart Plug | PowerController | On/ Off | Alexa, turn on <device name> |
 |Smart Bulb w/ Colour | PowerController, ColourController| On/ Off and Colour | Alexa, turn on <device name>, Alexa, set <device name> to green |
 |Smart Bulb w/ Colour Temperature | PowerController, ColourTemperatureController | On/ Off and Colour Temperature | Alexa, turn on <device name>, Alexa, set <device name> to warm white|
-|Thermostat | ThermostatController | Temperature, Thermostat Mode | Alexa, set <device name> to 22 degree |
+|Thermostat | ThermostatController | Temperature, Thermostat Mode | Alexa, set <device name> to 22 degrees |
 
 ## Troubleshooting State in Alexa App
 If you fail to generate all of the required state data the Alexa App will report "device is not responding" or similar errors.
