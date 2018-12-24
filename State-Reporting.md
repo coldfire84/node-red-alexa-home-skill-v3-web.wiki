@@ -6,7 +6,7 @@ Assuming you have already configured flows (that include the State node) for you
     * Using Alexa voice comamnds (easiest method)
     * Using MQTT Out/ another mechanism to input state data into the Node-RED bridge
 
-I'll reiterate, ensure you generate state for **all** capabilities you have enabled for the device, for example:
+I'll reiterate, ensure you generate state for **all** capabilities you have enabled for the device. If you only generate some of the data for the capabilities you enable, the Alexa App will still report errors for the device. Examples on how to get this working:
 
 | Device Type | Capabilities | Required State Data | Commands |
 |---|----|----|----|
