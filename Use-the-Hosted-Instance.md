@@ -15,8 +15,8 @@ To get up and running you need to complete the following actions - **note I curr
 
 5. Discover devices in the Alexa App/ using the "Alexa, discover devices" voice command
 6. Install Node-RED nodes for the bridge add-on either:
-    * Using the command: ```npm i nod-red-contrib-alexa-smart-home```
-    * Using the palette look for "nod-red-contrib-alexa-smart-home"
+    * Using the command: ```npm i node-red-contrib-alexa-smart-home```
+    * Using the palette look for "node-red-contrib-alexa-smart-home"
 7. Configure Flows within Node-RED, there are examples in the Wiki - you'll need to define a configuration, ensure you use the following hostnames for Web API and MQTT:
     * **MQTT hostname**: mq-alexav3.cb-net.co.uk
     * **Web API hostname**: nr-alexav3.cb-net.co.uk
