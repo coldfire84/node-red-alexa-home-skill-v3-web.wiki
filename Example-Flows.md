@@ -9,6 +9,7 @@ If the device you are controlling has buttons/ a remote control or another inter
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
 ## Contents
+* [Install Nodes]
 * [Configuration](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#configuration)
 * [Default Node Outputs](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#default-node-outputs)
 * [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
@@ -16,6 +17,11 @@ Have some more you'd like to include? Share the screenshots/ example function co
 * [Playback Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#playbackcontroller)
 * [Input Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#inputcontroller)
 * [Response Nodes](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#response-nodes)
+
+## Install Nodes
+Install the Alexa Smart Home Nodes by either:
+* Using the command: npm i node-red-contrib-alexa-smart-home
+* Using the palette look for "node-red-contrib-alexa-smart-home"
 
 ## Configuration
 On creating your first flow you'll need to define a configuration for the bridge. If you are using the hosted bridge, you're configuration will need to be as follows:
