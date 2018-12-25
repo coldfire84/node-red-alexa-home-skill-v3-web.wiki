@@ -19,7 +19,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
 * [Response Nodes](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#response-nodes)
 
 ## Install Nodes
-Install the Alexa Smart Home Nodes by either:
+Install the [Alexa Smart Home Nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) by either:
 * Using the command: npm i node-red-contrib-alexa-smart-home
 * Using the palette look for "node-red-contrib-alexa-smart-home"
 
