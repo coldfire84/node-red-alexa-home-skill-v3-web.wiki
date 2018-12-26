@@ -34,15 +34,17 @@ Modify getstate API endpoint, add correct State Report JSON based on short-hand 
 ```
 
 #### Web Page/ File Changes
-Modify views/pages/devices.ejs to include new checkbox for category
 
-Modify views/pages/devices.ejs checkCapability function to include necessary logic to:
+#### device-modal.ejs
+Modify to include new checkbox for category
+
+#### devices.ejs
+Modify checkCapability function to include necessary logic to:
 * Assign correct icon
 * Prohibit additional selections
 
+#### Misc
 Create 60x40 icon, with the same name as capability checkbox id/ value.
-
-Update NodeJS server via git pull/ restart NodeJS application.
 
 ### Node-Red-Contrib Changes
 Modify Command Node "command" function, specifically switch statements for directive names, look for:
