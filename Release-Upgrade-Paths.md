@@ -1,0 +1,100 @@
+## Release 0.5
+This release is still a WIP - primary changes are:
+* Admin interface extensions (useful if you are hosting)
+* ChannelController capability added
+
+Code changes:
+* For the hosted instance, update Node-RED nodes.
+* For your own instance, you need to update the lambda code, web app/ API container and the Node-RED nodes.
+
+## Release 0.4
+This version offers State Reporting of your smart devices, meaning you can see whether a light, smart plug etc. is ON or OFF, the temperature a thermostat is set to, the colour temperature or colour of a smart bulb is set to from within the Alexa App itself.
+
+![Alexa App Room View](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/AlexaApp-Groups.png)
+
+If you're using the hosted instance skip to "Re-install Node-RED Add-on" - that's all you'll need to do.
+
+If you deployed release 0.3 (which had no state reporting capability/ node) you need to update the database schema to support WebAPI version 0.4.
+
+In this release mosquitto/ mosquitto-auth plugin remain as-is from previous release.
+
+### Extend Mongo Schema
+The MongoDB Devices schema must be updated to support the "reportState" boolean element and the "state" mixed object:
+```
+sudo docker exec -it mongodb /bin/bash
+mongo mongodb://localhost --authenticationDatabase admin -u '\<admin user\>' -p '\<password\>'
+
+use users
+show collections
+
+db.devices.update({},
+{$set : {"state":{}}},
+{upsert:false,
+multi:true}) 
+
+db.devices.update({},
+{$set : {"reportState":false}},
+{upsert:false,
+multi:true}) 
+```
+### Web App/ API Upgrade
+The remaining changes are "back-end" NodeJS code changes that will be pulled when you refresh the service containers:
+1. Stop the nr-alexav3-web container
+2. Remove the nr-alexav3-web container
+3. Recreate the nr-alexav3-web container
+
+### Node-RED Upgrade
+
+#### Re-install Node-RED Add-on
+Pull files from GitHub, uninstall and re-install the add-on using the commands:
+```
+npm uninstall /<path to files>/alexa-smart-home-v3
+npm remove /<path to files>/alexa-smart-home-v3
+npm install /<path to files>/alexa-smart-home-v3
+```
+```Note, the add-on is not published in NPM.```
+
+#### Reconfigure Alexa Home Skill Account
+You will also need to reconfigure your account config in Node Red, setting the MQTT and Web API server endpoints. For the hosted version these are:
+* MQTT: mq-alexav3.cb-net.co.uk
+* Web API: nr.alexav3.cb-net.co.uk
+
+#### Add State Nodes to Flows
+Drag in the new "state" node, set the target device for state updates to be applied to and, at the very least, connect the Node-RED Alexa Home Skill output node for the same device. There is built-in logic to handle the output from the Alexa Home Skill v3 nodes.
+
+If using your own input to these nodes, the Alexa Smart Home v3 State nodes expect inbound messages to include relevant elements, formatted as below:
+```
+        msg {
+            acknowledge: true,
+            payload {
+               state { 
+                   "power": ON/ OFF,
+                   "brightness": 0-100,
+                   "colorHue": 0-360,
+                   "colorSaturation": 0-1,
+                   "colorTemperature": 0-10000, 
+                   "input": string,
+                   "lock": LOCKED/ UNLOCKED,
+                   "playback": playback,
+                   "thermostatMode": HEAT/ COOL,
+                   "thermostatSetPoint" : temp in celsius or farenheit
+               }
+            }
+        }
+```
+#### Review Response Nodes
+The new release is compatible with the "Response" node (used to establish, via your own logic, whether the command was actually successful).
+
+**You will need to change your logic/ command validation to use msg.acknowledge instead of msg.payload.**
+
+#### Review MQTT Interpretation Requirements
+Every environment is different. So nothing pre-canned here.
+
+You need to capture POWER/ POWER1/ POWER2 /POWER3 and other events, mangle them into the correct msg.payload.state format and send them into a correctly configured State Node. As above.
+
+**Ensure you include a "msg.acknowledge : true" element as well, otherwise your state update will be dropped.**
+
+### Device Changes
+Edit all of your devices that you want state reporting on via the Web App - **once completed ensure you scan for devices via the Alexa App.**
+
+![Alexa App Room View](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/release-0.4/static/images/ReportState.png)
