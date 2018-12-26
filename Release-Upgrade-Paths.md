@@ -5,7 +5,7 @@ This release is still a WIP - primary changes are:
 
 Code changes:
 * For the hosted instance, [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home).
-* For your own instance, you need to update the lambda code, web app/ API container and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home).
+* For your own instance, you need to update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda), [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home).
 
 ## Release 0.4
 This version offers State Reporting of your smart devices, meaning you can see whether a light, smart plug etc. is ON or OFF, the temperature a thermostat is set to, the colour temperature or colour of a smart bulb is set to from within the Alexa App itself.
