@@ -2,7 +2,11 @@ Feature development list at present includes:
 
 ## Release Plan
 
+### Release 0.3
+* ~Initial beta test release, no state monitoring~
+
 ### Release 0.4
+* ~[State] Show state in Alexa App~
 * ~[User] Show Device Count on My Device page~
 * ~[Device Admin] Add total device count~
 * ~[User Admin] Add Total User Count~
