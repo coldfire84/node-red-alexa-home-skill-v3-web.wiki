@@ -32,9 +32,6 @@ Modify getstate API endpoint, add correct State Report JSON based on short-hand 
 ```
 // Get State API, gets device "state" element from MongoDB, used for device status review in Alexa App
 ```
-
-#### Web Page/ File Changes
-
 #### device-modal.ejs
 Modify to include new checkbox for category
 
