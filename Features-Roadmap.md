@@ -23,6 +23,9 @@ Feature development list at present includes:
 
 ### Release 0.5
 * [Capability] Add support for Alexa.ChannelController
+    * ~Lambda updates~
+    * Node-RED Contrib updates
+    * Web Service updates
 * [Device] Create "dummy" state data on device creation, will make usability much easier
 * [Branding] Rebrand website to "Node-RED Alexa Smart Home" in-line with node-red-contrib branding
 * [Login] Display alert/ banner if account not linked with Amazon Account
