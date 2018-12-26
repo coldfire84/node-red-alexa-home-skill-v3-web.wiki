@@ -4,8 +4,8 @@ This release is still a WIP - primary changes are:
 * ChannelController capability added
 
 Code changes:
-* For the hosted instance, update Node-RED nodes.
-* For your own instance, you need to update the lambda code, web app/ API container and the Node-RED nodes.
+* For the hosted instance, [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home).
+* For your own instance, you need to update the lambda code, web app/ API container and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home).
 
 ## Release 0.4
 This version offers State Reporting of your smart devices, meaning you can see whether a light, smart plug etc. is ON or OFF, the temperature a thermostat is set to, the colour temperature or colour of a smart bulb is set to from within the Alexa App itself.
