@@ -1,25 +1,33 @@
 Feature development list at present includes:
 
-## User Interface
-* ~[User] Show Device Count on My Device page~
+## Release Plan
 
-## Management Interface
-* [Device Admin] Edit
-* [Device Admin] Disable Device
-* [Device Admin] Reset Device State Element
+### Release 0.4
+* ~[User] Show Device Count on My Device page~
 * ~[Device Admin] Add total device count~
-* [User Admin] Reset Password
-* [User Admin] Disable Account
 * ~[User Admin] Add Total User Count~
 * ~[User Admin] Add User Device Count~
-
-## Telemetry
-* [Analytics] Re-enable Google Analytics/ Integrate into new APIs, look to cover:
+* ~[Analytics] Re-enable Google Analytics/ Integrate into new APIs, look to cover~
   * ~Page view/ web site visits/ user journey flow~
   * ~Event logging for~
     * ~Command API~
     * ~Discovery API~
     * ~Get State API~
-  * Total API calls
-  * Per-User Total API calls
-  * Per-Device API calls
+  * ~Total API calls~
+  * ~Per-User Total API calls~
+  * ~Per-Device API calls~
+
+### Release 0.5
+* [Device] Create "dummy" state data on device creation, will make usability much easier
+* [Branding] Rebrand website to "Node-RED Alexa Smart Home" in-line with node-red-contrib branding
+* [Login] Display alert/ banner if account not linked with Amazon Account
+* [User "My Account" Page] Create new user page to edit/ update details, change password and delete user account
+
+### Release 0.6+
+* [Device Admin] Edit
+* [Device Admin] Disable Device
+* [Device Admin] Reset Device State Element
+* [User Admin] Reset Password
+* [User Admin] Disable Account
+
+
