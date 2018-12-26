@@ -6,7 +6,10 @@ You can donate towards the running costs of the hosted service:
 
 To get up and running you need to complete the following actions - **note I currently need your email address to add access to the skill, this is simply because the skill is still in development.**
 
-1. [Request extension of the v3 skill to your Amazon account](mailto:node-red@cb-net.co.uk) - please ensure you supply the email address that you use with your Amazon account/ Echo devices
+1. [Request extension of the v3 skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you supply the email address that you use with your Amazon account/ Echo devices. Once you have received confirmation the skill has been extended to your account:
+    * Open Alexa App
+    * Browse to Skills and Games
+    * Under "Your Skills" move the carousel along to "Dev" / or where it shows "Enabled" hit the down arrow and select "Dev" - you should find the "Node-RED Smart Home Control" skill listed there
 2. [Create an account on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/newuser)
 3. Link the skill with your Amazon account via the Alexa App
 4. [Define devices on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/devices), for example:
