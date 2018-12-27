@@ -29,7 +29,8 @@ Feature development list at present includes:
 * [Device] Create "dummy" state data on device creation, will make usability much easier
 * ~[Branding] Rebrand website to "Node-RED Alexa Smart Home" in-line with node-red-contrib branding~
 * ~[Login] Display alert/ banner if account not linked with Amazon Account~
-* [User "My Account" Page] Create new user page to edit/ update details, change password and delete user account
+* ~[User "My Account" Page] Create new user page to edit/ update details, change password and delete user account~
+* ~[Superuser] Change post-login behaviour to go to management interface, disable My Devices/ My Account~
 
 ### Release 0.6+
 * [Device Admin] Edit
