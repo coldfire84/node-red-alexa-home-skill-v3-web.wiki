@@ -147,6 +147,16 @@ sudo docker create --name mosquitto \
 -v /var/docker/mosquitto/log:/mosquitto/log \
 coldfire84/mosquitto-auth:latest
 ```
+## Redis Container
+Redis server container is used by express-limiter.
+```
+sudo mkdir -p /var/docker/redis/data
+sudo docker create --name some-redis \
+--net nr-alexav3 \
+-v /var/docker/redis/data:/data \
+--restart always \
+redis
+```
 
 ## NodeJS WebApp Container
 A [customer container](https://hub.docker.com/r/coldfire84/nr-alexav3-web/) is created used for the NodeJS Web API.
