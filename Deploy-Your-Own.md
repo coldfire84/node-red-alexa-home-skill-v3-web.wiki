@@ -12,6 +12,7 @@ You can donate towards the ongoing development of this service:
 * [Create MongoDB Instance](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#mongodb-container-account-creation)
 * [Create Certificates](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#certificate)
 * [Create Mosquitto MQTT Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#mosquitto-container)
+* [Create Redis Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#redis-container)
 * [Create NodeJS Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#nodejs-webapp-container)
 * [Create NGINX Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#nginx)
 * [Configure Dynamic DNS](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#dynamic-dns)
