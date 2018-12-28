@@ -2,7 +2,7 @@
 This release is still a WIP - primary changes are:
 * Admin interface extensions (useful if you are hosting)
 * ChannelController capability added (supporting number and name)
-* Introduce rate limiting (**requires new redis server)
+* Introduce rate limiting on getstate API (**requires new redis server**)
 
 Code changes:
 * **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
