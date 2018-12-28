@@ -9,7 +9,7 @@ Code changes:
 * **For your own instance**, you need to update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda), [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). You'll also need to create a redis server instance on your hosting environment:
 ```
 sudo mkdir -p /var/docker/redis/data
-sudo docker create --name some-redis \
+sudo docker create --name redis \
 --net nr-alexav3 \
 -v /var/docker/redis/data:/data \
 --restart always \
