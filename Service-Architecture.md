@@ -10,6 +10,7 @@ All WebApp traffic passes via Cloud Flare.
 |---------|-------|-----------|
 |Database|Mongodb|users db contains all application data|
 |Database|Mongodb|sessions db contains all webapp session data|
+|Database|Redis|Used for rate limiter tracking|
 |Application|Mosquitto MQTT|With mosquitto-auth-plug|
 |Application|Passport Authentication|Providing OAuth w/ Amazon for account linking|
 |Application|AWS Lambda Function|Skill Endpoint|
