@@ -24,3 +24,6 @@ To resolve this:
 3. Ensure you have generated state data for **all** of the enabled capabilities
 
 Still not working? [Raise an issue.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/issues)
+
+## Request Limiting
+The State Reporting API is rate limited as the Alexa App will poll an endpoint every 3 seconds when open. To minimise impact to the service and its running costs a rate limit is in effect on the state reporting API. This limit will not impact the **gross-majority** of users.
