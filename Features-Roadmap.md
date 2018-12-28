@@ -22,6 +22,7 @@ Feature development list at present includes:
   * ~Per-Device API calls~
 
 ### Release 0.5
+* [API] Addition of [API Rate Limiter](https://www.npmjs.com/package/express-limiter)
 * ~[Capability] Add support for Alexa.ChannelController~
     * ~Lambda updates~
     * ~Node-RED Contrib updates~
