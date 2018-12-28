@@ -151,7 +151,7 @@ coldfire84/mosquitto-auth:latest
 Redis server container is used by express-limiter.
 ```
 sudo mkdir -p /var/docker/redis/data
-sudo docker create --name some-redis \
+sudo docker create --name redis \
 --net nr-alexav3 \
 -v /var/docker/redis/data:/data \
 --restart always \
