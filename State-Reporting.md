@@ -4,7 +4,7 @@
 Assuming you have already configured flows (that include the State node) for your devices, state reporting requires that you:
 1. Enable State Reporting on the device(s) you have defined on the Node-RED Bridge
 2. Re-run device discovery (via the command "Alexa, discover devices")
-3. "Dummy" state data is created against all devices, you'll need to execute commands/ update the device state to reflect the actual state.
+3. "Dummy" state data is created against all devices, you'll need to execute commands/ update the device state to reflect the actual state of your device.
 
 ***
 This section no longer applies.
