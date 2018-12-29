@@ -285,7 +285,7 @@ zone=<DNS zone>
 ```
 
 ## Create and Configure Lambda Function
-Create a new AWS Lambda function in either of:
+Create a new AWS Lambda function in **both**:
 * eu-west-1
 * us-east-1
 
@@ -297,6 +297,10 @@ Set options as below:
 
 From the top right of the Lambda console, copy the "ARN", i.e. arn:aws:lambda:eu-west-1:`<number>`:function:node-red-alexa-smart-home-v3-lambda - you will need this for the Alexa skill definition.
 
+Finally, define an environment variable:
+```
+WEB_API_HOSTNAME : set this to your web API hostname, i.e. "nr-alexav3.cb-net.co.uk"
+```
 ## Create and Configure the Alexa Skill
 * Authorization URI: https://`<hostname>`/auth/start
 * Access Token URI: https://`<hostname>`/auth/exchange
