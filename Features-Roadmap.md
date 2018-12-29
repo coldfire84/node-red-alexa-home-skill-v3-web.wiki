@@ -22,6 +22,7 @@ Feature development list at present includes:
   * ~Per-Device API calls~
 
 ### Release 0.5
+* ~[Device] Create "dummy" state data on device creation, will make usability much easier~
 * ~[Alexa Skill] Availability in en-US, en-CA, en-IN, en-AU markets~
 * ~[Lambda] Define function in East US 1 region~
 * ~[API] Addition of [API Rate Limiter](https://www.npmjs.com/package/express-limiter)~
@@ -37,7 +38,6 @@ Feature development list at present includes:
 * ~[Superuser] Change post-login behaviour to go to management interface, disable My Devices/ My Account~
 
 ### Release 0.6
-* [Device] Create "dummy" state data on device creation, will make usability much easier
 * [Alexa Skill Marketplace] translations for:
     * Spanish es-ES
     * German de-DE
