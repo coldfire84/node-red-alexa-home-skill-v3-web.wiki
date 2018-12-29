@@ -22,6 +22,8 @@ Feature development list at present includes:
   * ~Per-Device API calls~
 
 ### Release 0.5
+* ~[Alexa Skill] Availability in en-US, en-CA, en-IN, en-AU markets~
+* ~[Lambda] Define function in East US 1 region~
 * ~[API] Addition of [API Rate Limiter](https://www.npmjs.com/package/express-limiter)~
     * ~getstate Web API limiter~
     * ~Lambda RATE_LIMIT_EXCEEDED event handler~
@@ -29,17 +31,25 @@ Feature development list at present includes:
     * ~Lambda updates~
     * ~Node-RED Contrib updates~
     * ~Web Service updates~
-* [Device] Create "dummy" state data on device creation, will make usability much easier
 * ~[Branding] Rebrand website to "Node-RED Alexa Smart Home" in-line with node-red-contrib branding~
 * ~[Login] Display alert/ banner if account not linked with Amazon Account~
 * ~[User "My Account" Page] Create new user page to edit/ update details, change password and delete user account~
 * ~[Superuser] Change post-login behaviour to go to management interface, disable My Devices/ My Account~
 
-### Release 0.6+
+### Release 0.6
+* [Device] Create "dummy" state data on device creation, will make usability much easier
+* [Alexa Skill Marketplace] translations for:
+    * Spanish es-ES
+    * German de-DE
+    * Japanese jp-JP
+* [Lambda] Define function in Asia Pacific Tokyo region
+* [API] Define throttling on a per-router basis
+
+### Release 0.7+
 * [Device Admin] Edit
 * [Device Admin] Disable Device
 * [Device Admin] Reset Device State Element
 * [User Admin] Reset Password
 * [User Admin] Disable Account
-
-
+* [Website] Translations for supported skill languages
+* [Node-RED Nodes] Translations for supported skill languages
