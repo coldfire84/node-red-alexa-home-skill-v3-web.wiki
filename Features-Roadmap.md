@@ -22,7 +22,7 @@ Feature development list at present includes:
   * ~Per-Device API calls~
 
 ### Release 0.5
-* [Capability] Add support for Alexa.TemperatureSensor
+* ~[Capability] Add support for Alexa.TemperatureSensor~
 * ~[Device] Create "dummy" state data on device creation, will make usability much easier~
 * ~[Alexa Skill] Availability in en-US, en-CA, en-IN, en-AU markets~
 * ~[Lambda] Define function in East US 1 region~
