@@ -17,6 +17,7 @@ Using the hosted instance and want to support ongoing hosting costs/ want to sup
 |Power Control|On, Off|MQTT Out|Any MQTT-enabled switch, Socket etc|
 |Scene Control|Turn On|Multiple|String together a number of nodes for your scene, i.e. lighting, TV on, ACR on|
 |Speaker (Step)|+/- volume|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
+|Temperature Sensor|No commands|N/A|View/ query temperature in any room by voice or Alexa App|
 |Thermostats Control (Single setpoint only)|Set specific temp**, increase/ decrease|MQTT Out|Any MQTT connected thermostat/HVAC|
 
 \* *Scene Control and Thermostat Control cannot co-exist with other capabilities.*
