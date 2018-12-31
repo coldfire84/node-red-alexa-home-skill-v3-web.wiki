@@ -33,6 +33,33 @@ If you are hosting your own, then be sure to set the correct Web API and MQTT ho
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
 ```
+BrightnessController
+	msg.command: SetBrightness
+	msg.payload: Percentage
+
+	msg.command: AdjustBrightness
+	msg.payload: Brightness Delta
+
+ChannelController
+	msg.command: ChangeChannel
+	msg.payload: <Channel Name or Number>
+
+ColorController
+	msg.command: SetColor
+	msg.payload: Color
+
+ColorTemperatureController
+	msg.command: SetColorTemperature
+	msg.payload: Color Temperature In Kelvin
+
+InputController
+	msg.command: SelectInput
+	msg.payload = Input Name
+
+LockController
+	msg.command: Lock or Unlock
+	msg.payload: Lock or Unlock
+
 PowerController
 	msg.command: TurnOn or TurnOff
 	msg.payload: ON or OFF
@@ -44,10 +71,6 @@ StepSpeakerController
 	msg.command: SetMute
 	msg.payload: ON or OFF
 
-InputController
-	msg.command: SelectInput
-	msg.payload = Input Name
-
 ThermostatController
 	msg.command: SetTargetTemperature
 	msg.payload: Desired Temperature
@@ -55,25 +78,6 @@ ThermostatController
 
 	msg.command: SetThermostatMode
 	msg.payload: HEAT, COOL               
-
-BrightnessController
-	msg.command: SetBrightness
-	msg.payload: Percentage
-
-	msg.command: AdjustBrightness
-	msg.payload: Brightness Delta
-
-ColorController
-	msg.command: SetColor
-	msg.payload: Color
-
-ColorTemperatureController
-	msg.command: SetColorTemperature
-	msg.payload: Color Temperature In Kelvin
-
-LockController
-	msg.command: Lock or Unlock
-	msg.payload: Lock or Unlock
 ```
 
 ## PowerController and BrightnessController
