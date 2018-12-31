@@ -40,6 +40,7 @@ PowerController
 StepSpeakerController
 	msg.command: AdjustVolume
 	msg.payload: Volume adjustment steps (+/- 10)
+
 	msg.command: SetMute
 	msg.payload: ON or OFF
 
@@ -51,12 +52,14 @@ ThermostatController
 	msg.command: SetTargetTemperature
 	msg.payload: Desired Temperature
 	msg.temperatureScale:  Farenheit or Celsius
+
 	msg.command: SetThermostatMode
 	msg.payload: HEAT, COOL               
 
 BrightnessController
 	msg.command: SetBrightness
 	msg.payload: Percentage
+
 	msg.command: AdjustBrightness
 	msg.payload: Brightness Delta
 
