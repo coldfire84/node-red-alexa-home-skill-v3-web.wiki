@@ -58,7 +58,7 @@ InputController
 
 LockController
 	msg.command: Lock or Unlock
-	msg.payload: Lock or Unlock
+	msg.payload: LOCKED or UNLOCKED
 
 PowerController
 	msg.command: TurnOn or TurnOff
