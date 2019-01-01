@@ -22,6 +22,7 @@ Feature development list at present includes:
   * ~Per-Device API calls~
 
 ### Release 0.5
+* ~[Capability] Add support for Alexa.PercentageController~
 * ~[Capability] Break-out state data for colorBrightness and brightness~
 * ~[Capability] Add support for Alexa.Speaker~
 * ~[PlaybackController] Add support for FastForward, Next, Previous, Rewind, StartOver~
