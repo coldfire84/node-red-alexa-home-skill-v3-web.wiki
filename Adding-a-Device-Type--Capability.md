@@ -33,15 +33,31 @@ Modify getstate API endpoint, add correct State Report JSON based on short-hand 
 // Get State API, gets device "state" element from MongoDB, used for device status review in Alexa App
 ```
 #### device-modal.ejs
-Modify to include new checkbox for category
+Modify to include new checkbox for capability:
+```
+<div class="row" align="justify">
+	<div class="col-sm">
+		<fieldset class="form-group" id="capabilityType">
+			<legend>Capabilities</legend>
+```
+Modify to include new Alexa App Icon (if necessary):
+```
+<div class="col-sm">
+<fieldset class="form-group">
+	<legend>Alexa App Icon</legend>
+```
 
 #### devices.ejs
 Modify checkCapability function to include necessary logic to:
-* Assign correct icon
-* Prohibit additional selections
-
+* Auto-assign correct icon (based on Capability Name)
+* Prohibit additional selections (if necessary)
+```
+function checkCapability(check) {
+```
 Modify generateState function if this capability has a retrievable state
-
+```
+function generateState(deviceState) {
+```
 #### Misc
 Create 60x40 icon, with the same name as capability checkbox id/ value.
 
