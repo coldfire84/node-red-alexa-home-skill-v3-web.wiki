@@ -136,6 +136,40 @@ if (element == "RESULT") {
 ## PercentageController
 You **must** include a State node on a PercentageController device. State is used to calculate the actual value following an AdjustPercentage command (which will return with minus 25 or plus 25, nothe the actual percentage of the device).
 
+### Example Outputs
+
+AdjustPercentage
+```
+msg : Object
+object
+topic: ""
+name: "Test Fan"
+_messageId: "80708daa-a56e-4ed9-8394-7d725d2796c7"
+_endpointId: "104"
+_confId: "bfd0fcf4.bc90e"
+command: "AdjustPercentage"
+extraInfo: object
+empty
+payload: -25
+acknowledge: true
+_msgid: "34bf582c.901a68"
+```
+
+SetPercentage
+```
+msg : Object
+object
+topic: ""
+name: "Test Fan"
+_messageId: "ef87c33a-209b-487e-b883-ff18204936aa"
+_endpointId: "104"
+_confId: "bfd0fcf4.bc90e"
+command: "SetPercentage"
+extraInfo: object
+payload: 25
+acknowledge: true
+_msgid: "e88837e.c1733c8"
+```
 
 ## PlaybackController
 This flow shows a simple Playback Controller example for a Kodi RPC endpoint (used as a Plex client). Note that you must install the json-cec plugin on your KODI client for this flow to work.
