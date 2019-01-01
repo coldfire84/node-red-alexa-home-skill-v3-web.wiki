@@ -29,6 +29,9 @@ Feature development list at present includes:
 * ~[Capability] Add support for Alexa.TemperatureSensor~
 * ~[Device] Create "dummy" state data on device creation, will make usability much easier~
 * ~[Alexa Skill] Availability in en-US, en-CA, en-IN, en-AU markets~
+* ~[Alexa Skill Marketplace] translations for:~
+    ~* Spanish es-ES~
+    ~* German de-DE~
 * ~[Lambda] Define function in East US 1 region~
 * ~[API] Addition of [API Rate Limiter](https://www.npmjs.com/package/express-limiter)~
     * ~getstate Web API limiter~
@@ -47,8 +50,6 @@ Feature development list at present includes:
 * [Capability] Add Alexa.ModeController
 * [Capability] Add Alexa.RangeController (looks like a pain!)
 * [Alexa Skill Marketplace] translations for:
-    * Spanish es-ES
-    * German de-DE
     * Japanese jp-JP
 * [Lambda] Define function in Asia Pacific Tokyo region
 * [API] Define throttling on a per-router basis
