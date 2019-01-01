@@ -40,6 +40,8 @@ Modify checkCapability function to include necessary logic to:
 * Assign correct icon
 * Prohibit additional selections
 
+Modify generateState function if this capability has a retrievable state
+
 #### Misc
 Create 60x40 icon, with the same name as capability checkbox id/ value.
 
