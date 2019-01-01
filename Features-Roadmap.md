@@ -30,8 +30,8 @@ Feature development list at present includes:
 * ~[Device] Create "dummy" state data on device creation, will make usability much easier~
 * ~[Alexa Skill] Availability in en-US, en-CA, en-IN, en-AU markets~
 * ~[Alexa Skill Marketplace] translations for:~
-    ~* Spanish es-ES~
-    ~* German de-DE~
+    * ~Spanish es-ES~
+    * ~German de-DE~
 * ~[Lambda] Define function in East US 1 region~
 * ~[API] Addition of [API Rate Limiter](https://www.npmjs.com/package/express-limiter)~
     * ~getstate Web API limiter~
