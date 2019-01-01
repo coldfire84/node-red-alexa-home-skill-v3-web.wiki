@@ -16,7 +16,8 @@ Using the hosted instance and want to support ongoing hosting costs/ want to sup
 |Playback Control|Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous|Kodi RPC|Http Response Node with [Kodi RPC Commands](https://kodi.wiki/view/JSON-RPC_API/Examples)|
 |Power Control|On, Off|MQTT Out|Any MQTT-enabled switch, Socket etc|
 |Scene Control|Turn On|Multiple|String together a number of nodes for your scene, i.e. lighting, TV on, ACR on|
-|Speaker (Step)|+/- volume|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
+|Speaker|+/- volume, set to specific number, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
+|Speaker (Step)|+/- volume, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
 |Temperature Sensor|No commands|N/A|View/ query temperature in any room by voice or Alexa App|
 |Thermostats Control (Single setpoint only)|Set specific temp**, increase/ decrease|MQTT Out|Any MQTT connected thermostat/HVAC|
 
