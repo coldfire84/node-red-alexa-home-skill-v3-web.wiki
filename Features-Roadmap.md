@@ -6,6 +6,7 @@ Feature development list at present includes:
 * ~Initial beta test release, no state monitoring~
 
 ### Release 0.4
+* ~[PlaybackController] Add support for FastForward, Next, Previous, Rewind, StartOver~
 * ~[State] Show state in Alexa App~
 * ~[User] Show Device Count on My Device page~
 * ~[Device Admin] Add total device count~
