@@ -13,7 +13,7 @@ Using the hosted instance and want to support ongoing hosting costs/ want to sup
 |Color Temperature Control|Warm, Warm White, Incandescent, Soft White, White, Daylight, Daylight White, Cool, Cool White***|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Input Control|HDMI1, HDMI2, HDMI3, HDMI4, phono, audio1, audio2 and "chromecast"|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
 |Lock Control|Lock, Unlock|MQTT Out|Any MQTT connected Lock|
-|Playback Control|Play, Pause, Stop|Kodi RPC|Http Response Node with [Kodi RPC Commands](https://kodi.wiki/view/JSON-RPC_API/Examples)|
+|Playback Control|Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous|Kodi RPC|Http Response Node with [Kodi RPC Commands](https://kodi.wiki/view/JSON-RPC_API/Examples)|
 |Power Control|On, Off|MQTT Out|Any MQTT-enabled switch, Socket etc|
 |Scene Control|Turn On|Multiple|String together a number of nodes for your scene, i.e. lighting, TV on, ACR on|
 |Speaker (Step)|+/- volume|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
