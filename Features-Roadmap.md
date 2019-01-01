@@ -43,6 +43,9 @@ Feature development list at present includes:
 * ~[Superuser] Change post-login behaviour to go to management interface, disable My Devices/ My Account~
 
 ### Release 0.6
+* [Capability] Add Alexa.ToggleController
+* [Capability] Add Alexa.ModeController
+* [Capability] Add Alexa.RangeController (looks like a pain!)
 * [Alexa Skill Marketplace] translations for:
     * Spanish es-ES
     * German de-DE
