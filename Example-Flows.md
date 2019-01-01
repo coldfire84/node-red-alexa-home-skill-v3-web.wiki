@@ -134,7 +134,7 @@ if (element == "RESULT") {
 ```
 
 ## PercentageController
-You **must** include a State node on a PercentageController device. State is used to calculate the actual value following an AdjustPercentage command (which will return with minus 25 or plus 25, nothe the actual percentage of the device).
+For AdjustPercentage commands to function you **must include a State node on any device with a PercentageController capability**. Whilst PercentageController state is not shown in the Alexa App, the state data is used to calculate the actual value following an AdjustPercentage command (which will return with minus 25 or plus 25, nothe the actual percentage of the device).
 
 ### Example Outputs
 
