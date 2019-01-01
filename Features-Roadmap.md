@@ -6,7 +6,6 @@ Feature development list at present includes:
 * ~Initial beta test release, no state monitoring~
 
 ### Release 0.4
-* ~[PlaybackController] Add support for FastForward, Next, Previous, Rewind, StartOver~
 * ~[State] Show state in Alexa App~
 * ~[User] Show Device Count on My Device page~
 * ~[Device Admin] Add total device count~
@@ -23,6 +22,9 @@ Feature development list at present includes:
   * ~Per-Device API calls~
 
 ### Release 0.5
+* ~[Capability] Break-out state data for colorBrightness and brightness~
+* ~[Capability] Add support for Alexa.Speaker~
+* ~[PlaybackController] Add support for FastForward, Next, Previous, Rewind, StartOver~
 * ~[Capability] Add support for Alexa.TemperatureSensor~
 * ~[Device] Create "dummy" state data on device creation, will make usability much easier~
 * ~[Alexa Skill] Availability in en-US, en-CA, en-IN, en-AU markets~
