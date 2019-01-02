@@ -4,7 +4,7 @@ This release is still a WIP - primary changes are:
 * ChannelController capability added (supporting number and name, **not SkipChannels**)
 * PercentageController capability added
 * SpeakerController capability added
-* TemperatureSensor capability added (requires node-red-contrib from 31/12 onwards)
+* TemperatureSensor capability added (requires [node-red-contrib](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) 0.4.14 onwards)
 * Introduce rate limiting on getstate API (**requires new redis server**)
 * "Dummy" state data generated on device creation, to improve usability/ adoption of state reporting
 
