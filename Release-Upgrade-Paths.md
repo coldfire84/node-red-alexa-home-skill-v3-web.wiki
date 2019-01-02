@@ -8,6 +8,7 @@ This release is still a WIP - primary changes are:
   * TemperatureSensor
 * Introduce rate limiting on getstate API (**requires new redis server**)
 * "Dummy" state data generated on device creation, to improve usability/ adoption of state reporting
+* "\<Device Name\> doesn't support that" feedback now provided on unsupported command/ directive
 
 Code changes:
 * **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
