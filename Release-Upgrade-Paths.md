@@ -1,7 +1,9 @@
 ## Release 0.5
 This release is still a WIP - primary changes are:
 * Admin interface extensions (useful if you are hosting)
-* ChannelController capability added (supporting number and name)
+* ChannelController capability added (supporting number and name, **not SkipChannels**)
+* PercentageController capability added
+* SpeakerController capability added
 * TemperatureSensor capability added (requires node-red-contrib from 31/12 onwards)
 * Introduce rate limiting on getstate API (**requires new redis server**)
 * "Dummy" state data generated on device creation, to improve usability/ adoption of state reporting
