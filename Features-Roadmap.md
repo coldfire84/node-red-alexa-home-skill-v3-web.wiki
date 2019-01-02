@@ -44,6 +44,7 @@ Feature development list at present includes:
 * ~[Login] Display alert/ banner if account not linked with Amazon Account~
 * ~[User "My Account" Page] Create new user page to edit/ update details, change password and delete user account~
 * ~[Superuser] Change post-login behaviour to go to management interface, disable My Devices/ My Account~
+* ~[Capability]"\<Device Name\> doesn't support that" feedback now provided on unsupported command/ directive~
 
 ### Release 0.6
 * [Capability] Add Alexa.ToggleController
