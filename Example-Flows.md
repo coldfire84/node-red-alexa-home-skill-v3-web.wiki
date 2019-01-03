@@ -16,6 +16,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [ChannelController](#channelcontroller)
     * [ColorController](#colorcontroller)
     * [InputController](#inputcontroller)
+    * [LockController](#lockcontroller)
     * [SceneController](#scenecontroller)
     * [Speaker](#speaker)
     * [PercentageController](#percentagecontroller)
@@ -137,7 +138,22 @@ msg : {
 	_msgid: "74f61e13.34871"
 }
 ```
-
+### LockController
+#### Lock
+```
+msg : {
+	topic: ""
+	name: "Door Lock"
+	_messageId: "5a15c0c4-1e05-4ca6-bf40-fca4393c2ec4"
+	_endpointId: "128"
+	_confId: "bfd0fcf4.bc90e"
+	command: "Lock"
+	extraInfo: object
+	payload: "Lock"
+	acknowledge: true
+	_msgid: "7ce7f0e3.e96bd"
+}
+```
 ### PlaybackController
 **No msg.payload**, command will change between Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous.
 
