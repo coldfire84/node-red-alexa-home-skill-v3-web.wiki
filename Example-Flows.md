@@ -13,7 +13,11 @@ Have some more you'd like to include? Share the screenshots/ example function co
 * [Configuration](#configuration)
 * [Default Node Outputs](#default-node-outputs)
     * [BrightnessController](#brightnesscontroller)
+    * [ChannelController](#channelcontroller)
     * [ColorController](#colorcontroller)
+    * [InputController](#inputcontroller)
+    * [SceneController](#scenecontroller)
+    * [Speaker](#speaker)
     * [PowerController](#powercontroller)
 * [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
 * [Percentage Controller](#percentagecontroller)
@@ -67,6 +71,38 @@ msg : {
 	_msgid: "87891d99.acdbb"
 }
 ```
+### ChannelController
+#### ChangeChannel (Numerical)
+```
+msg : {
+	topic: ""
+	name: "Lounge TV"
+	_messageId: "01843371-f3e1-429c-9a68-199b77ffe577"
+	_endpointId: "11"
+	_confId: "bfd0fcf4.bc90e"
+	command: "ChangeChannel"
+	extraInfo: object
+	payload: "101"
+	acknowledge: true
+	_msgid: "bd3268f0.742d98"
+}
+```
+
+#### ChangeChannel (Name)
+```
+msg : {
+	topic: ""
+	name: "Lounge TV"
+	_messageId: "c3f8fb2d-5882-491f-b0ce-7aa79eaad2fe"
+	_endpointId: "11"
+	_confId: "bfd0fcf4.bc90e"
+	command: "ChangeChannel"
+	extraInfo: object
+	payload: "BBC 1"
+	acknowledge: true
+	_msgid: "db9cc171.e30de"
+}
+```
 ### ColorController
 #### SetColor
 ```
@@ -82,6 +118,22 @@ extraInfo: object
 payload: object
 acknowledge: true
 _msgid: "334fa7b2.f8d148"
+```
+### InputController
+#### SelectInput
+```
+msg : {
+	topic: ""
+	name: "Lounge TV"
+	_messageId: "4e12b3dd-c5a0-457a-ad8b-db1799e10398"
+	_endpointId: "11"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SelectInput"
+	extraInfo: object
+	payload: "HDMI 2"
+	acknowledge: true
+	_msgid: "74f61e13.34871"
+}
 ```
 ### PowerController
 #### TurnOn command
@@ -114,7 +166,38 @@ msg : {
 	_msgid: "ca26cee2.12a86"
 }
 ```
-
+### SceneController
+#### Activate
+```
+msg : {
+	topic: ""
+	name: "Movie Night"
+	_messageId: "3b6f7aa1-38c3-45a4-a94d-96e488c6d5ad"
+	_endpointId: "7"
+	_confId: "bfd0fcf4.bc90e"
+	command: "Activate"
+	extraInfo: object
+	empty
+	acknowledge: true
+	_msgid: "c3f50a98.9e0b08"
+}
+```
+### Speaker
+#### SetVolume
+```
+msg : {
+	topic: ""
+	name: "Lounge TV"
+	_messageId: "0bfd0aac-8dd1-4c8c-a341-9cfb14fa06d6"
+	_endpointId: "11"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetVolume"
+	extraInfo: object
+	payload: 50
+	acknowledge: true
+	_msgid: "aa31e847.2da6e8"
+}
+```
 ```
 BrightnessController
 	msg.command: SetBrightness
