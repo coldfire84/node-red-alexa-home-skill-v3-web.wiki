@@ -12,6 +12,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
 * [Install Nodes](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#install-nodes)
 * [Configuration](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#configuration)
 * [Default Node Outputs](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#default-node-outputs)
+    * [BrightnessController](#brightnesscontroller)
 * [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
 * [Percentage Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#percentagecontroller)
 * [Power Controller and Brightness Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#powercontroller-and-brightnesscontroller)
@@ -33,6 +34,85 @@ If you are hosting your own, then be sure to set the correct Web API and MQTT ho
 
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
+### BrightnessController
+#### SetBrightness
+```
+msg : {
+	topic: ""
+	name: "Bedroom Light"
+	_messageId: "9c289ee2-fd71-4222-ad55-8a894f70b319"
+	_endpointId: "29"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetBrightness"
+	extraInfo: object
+	payload: 80
+	acknowledge: true
+	_msgid: "c484148c.0aa918"
+}
+```
+#### AdjustBrightness
+```
+msg : {
+	topic: ""
+	name: "Bedroom Light"
+	_messageId: "8cbe1407-34f1-4eef-97c9-007b4b4edcfd"
+	_endpointId: "29"
+	_confId: "bfd0fcf4.bc90e"
+	command: "AdjustBrightness"
+	extraInfo: object
+	payload: -25
+	acknowledge: true
+	_msgid: "87891d99.acdbb"
+}
+```
+### ColorController
+#### SetColor
+```
+msg : Object
+object
+topic: ""
+name: "Test Smartlight"
+_messageId: "245ae0ea-40cb-4a44-8618-fdea822de1bf"
+_endpointId: "99"
+_confId: "bfd0fcf4.bc90e"
+command: "SetColor"
+extraInfo: object
+payload: object
+acknowledge: true
+_msgid: "334fa7b2.f8d148"
+```
+### PowerController
+#### TurnOn command
+```
+msg : {
+	topic: ""
+	name: "Study Light"
+	_messageId: "0791c4b3-c874-4192-a5ac-4c4b643c36ab"
+	_endpointId: "17"
+	_confId: "bfd0fcf4.bc90e"
+	command: "TurnOn"
+	extraInfo: object
+	payload: "ON"
+	acknowledge: true
+	_msgid: "c94c43fa.41d31"
+}
+```
+#### TurnOff Command
+```
+msg : {
+	topic: ""
+	name: "Study Light"
+	_messageId: "912cc5c0-4014-4fbf-9178-22bff9f55ef2"
+	_endpointId: "17"
+	_confId: "bfd0fcf4.bc90e"
+	command: "TurnOff"
+	extraInfo: object
+	payload: "OFF"
+	acknowledge: true
+	_msgid: "ca26cee2.12a86"
+}
+```
+
 ```
 BrightnessController
 	msg.command: SetBrightness
