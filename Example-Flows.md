@@ -18,12 +18,13 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [ColorTemperatureController](#colortemperaturecontroller)
     * [InputController](#inputcontroller)
     * [LockController](#lockcontroller)
-    * [SceneController](#scenecontroller)
-    * [Speaker](#speaker)
-    * [StepSpeaker](#stepspeaker)
     * [PercentageController](#percentagecontroller)
     * [PlaybackController](#playbackcontroller)
     * [PowerController](#powercontroller)
+    * [SceneController](#scenecontroller)
+    * [Speaker](#speaker)
+    * [StepSpeaker](#stepspeaker)
+    * [ThermostatController](#thermostatcontroller)
 * [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
 * [Percentage Controller](#percentagecontroller)
 * [Power Controller and Brightness Controller](#powercontroller-and-brightnesscontroller)
@@ -337,6 +338,57 @@ msg : {
 	payload: "ON"
 	acknowledge: true
 	_msgid: "8fcd1348.907e1"
+}
+```
+
+### ThermostatController
+#### SetTargetTemperature
+```
+msg : {
+	topic: ""
+	name: "Thermostat"
+	_messageId: "67ebfd1b-dd16-4681-afb3-e0d0f3152865"
+	_endpointId: "91"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetTargetTemperature"
+	extraInfo: object
+	payload: 22
+	temperatureScale: "CELSIUS"
+	acknowledge: true
+	_msgid: "b8afdc95.b06fe"
+	}
+```
+#### AdjustTargetTemperature
+Message msg.payload will be either 1 (increase) or -1 (decrease).
+```
+msg : {
+	topic: ""
+	name: "Thermostat"
+	_messageId: "3b618e03-f112-4e54-a291-62953467a1f3"
+	_endpointId: "91"
+	_confId: "bfd0fcf4.bc90e"
+	command: "AdjustTargetTemperature"
+	extraInfo: object
+	payload: 1
+	temperatureScale: "CELSIUS"
+	acknowledge: true
+	_msgid: "26950952.9183b6"
+}
+```
+#### SetThermostatMode
+Message msg.payload will be either ON, OFF, HEAT, COOL:
+```
+msg : {
+	topic: ""
+	name: "Thermostat"
+	_messageId: "7f5b0559-f015-4e75-9443-3feac8fe6ac5"
+	_endpointId: "91"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetThermostatMode"
+	extraInfo: object
+	payload: "OFF"
+	acknowledge: true
+	_msgid: "6a879991.5d6d38"
 }
 ```
 ```
