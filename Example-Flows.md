@@ -9,16 +9,18 @@ If the device you are controlling has buttons/ a remote control or another inter
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
 ## Contents
-* [Install Nodes](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#install-nodes)
-* [Configuration](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#configuration)
-* [Default Node Outputs](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#default-node-outputs)
+* [Install Nodes](#install-nodes)
+* [Configuration](#configuration)
+* [Default Node Outputs](#default-node-outputs)
     * [BrightnessController](#brightnesscontroller)
+    * [ColorController] (#colorcontroller)
+    * [PowerController] (#powercontroller)
 * [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
-* [Percentage Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#percentagecontroller)
-* [Power Controller and Brightness Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#powercontroller-and-brightnesscontroller)
-* [Playback Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#playbackcontroller)
-* [Input Controller](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#inputcontroller)
-* [Response Nodes](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Example-Flows#response-nodes)
+* [Percentage Controller](#percentagecontroller)
+* [Power Controller and Brightness Controller](#powercontroller-and-brightnesscontroller)
+* [Playback Controller](#playbackcontroller)
+* [Input Controller](#inputcontroller)
+* [Response Nodes](#response-nodes)
 
 ## Install Nodes
 Install the [Alexa Smart Home Nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) by either:
