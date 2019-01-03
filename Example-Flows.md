@@ -18,6 +18,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [InputController](#inputcontroller)
     * [SceneController](#scenecontroller)
     * [Speaker](#speaker)
+    * [PlaybackController](#playbackcontroller)
     * [PowerController](#powercontroller)
 * [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
 * [Percentage Controller](#percentagecontroller)
@@ -135,6 +136,24 @@ msg : {
 	_msgid: "74f61e13.34871"
 }
 ```
+
+### PlaybackController
+**No msg.payload**, command will change between Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous.
+
+#### Play
+```
+msg : {
+	topic: ""
+	name: "Lounge TV"
+	_messageId: "f4379dcb-f431-4662-afdc-dc0452d313a0"
+	_endpointId: "11"
+	_confId: "bfd0fcf4.bc90e"
+	command: "Play"
+	extraInfo: object
+	acknowledge: true
+	_msgid: "fda4a47c.e79c08"
+}
+```
 ### PowerController
 #### TurnOn command
 ```
@@ -196,6 +215,22 @@ msg : {
 	payload: 50
 	acknowledge: true
 	_msgid: "aa31e847.2da6e8"
+}
+```
+#### SetMute
+Payload will change from "ON" for "mute" command, to "OFF" for "unmute" command.
+```
+msg : {
+	topic: ""
+	name: "Lounge TV"
+	_messageId: "7fd278b4-1e9f-4195-9dc9-40e378a5f24b"
+	_endpointId: "11"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetMute"
+	extraInfo: object
+	payload: "ON"
+	acknowledge: true
+	_msgid: "8fcd1348.907e1"
 }
 ```
 ```
