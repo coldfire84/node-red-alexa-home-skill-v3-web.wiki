@@ -15,10 +15,12 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [BrightnessController](#brightnesscontroller)
     * [ChannelController](#channelcontroller)
     * [ColorController](#colorcontroller)
+    * [ColorTemperatureController](#colortemperaturecontroller)
     * [InputController](#inputcontroller)
     * [LockController](#lockcontroller)
     * [SceneController](#scenecontroller)
     * [Speaker](#speaker)
+    * [StepSpeaker](#stepspeaker)
     * [PercentageController](#percentagecontroller)
     * [PlaybackController](#playbackcontroller)
     * [PowerController](#powercontroller)
@@ -121,6 +123,28 @@ extraInfo: object
 payload: object
 acknowledge: true
 _msgid: "334fa7b2.f8d148"
+```
+### ColorTemperatureController
+#### SetColorTemperature
+Message msg.payload will vary based on requested color temperature:
+* warm || warmwhite: 2200
+* incandescent || soft white: 2700
+* white: 4000
+* daylight || daylight white:5500
+* cool || cool white: 7000
+```
+msg : {
+	topic: ""
+	name: "Bedroom Light"
+	_messageId: "d506edb8-29a4-4009-9882-b17fe18e982d"
+	_endpointId: "99"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetColorTemperature"
+	extraInfo: object
+	payload: 2200
+	acknowledge: true
+	_msgid: "47f1c84f.65f138"
+}
 ```
 ### InputController
 #### SelectInput
@@ -264,6 +288,39 @@ msg : {
 	payload: 50
 	acknowledge: true
 	_msgid: "aa31e847.2da6e8"
+}
+```
+#### SetMute
+Payload will change from "ON" for "mute" command, to "OFF" for "unmute" command.
+```
+msg : {
+	topic: ""
+	name: "Lounge TV"
+	_messageId: "7fd278b4-1e9f-4195-9dc9-40e378a5f24b"
+	_endpointId: "11"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetMute"
+	extraInfo: object
+	payload: "ON"
+	acknowledge: true
+	_msgid: "8fcd1348.907e1"
+}
+```
+### StepSpeaker
+#### AdjustVolume
+Message msg.payload will be either 10 (volume up/ increase volume) or -10 (volume down/ decrease volume).
+```
+msg : {
+	topic: ""
+	name: "Study Speaker"
+	_messageId: "14ece61e-d8e9-4de1-a927-76cea0795f12"
+	_endpointId: "127"
+	_confId: "bfd0fcf4.bc90e"
+	command: "AdjustVolume"
+	extraInfo: object
+	payload: 10
+	acknowledge: true
+	_msgid: "95fa4219.7f2f"
 }
 ```
 #### SetMute
