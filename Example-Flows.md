@@ -18,6 +18,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [InputController](#inputcontroller)
     * [SceneController](#scenecontroller)
     * [Speaker](#speaker)
+    * [PercentageController](#percentagecontroller)
     * [PlaybackController](#playbackcontroller)
     * [PowerController](#powercontroller)
 * [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
@@ -152,6 +153,38 @@ msg : {
 	extraInfo: object
 	acknowledge: true
 	_msgid: "fda4a47c.e79c08"
+}
+```
+### PercentageController
+#### SetPercentage
+```
+msg : {
+	topic: ""
+	name: "Test Fan"
+	_messageId: "6851dbbf-e826-41f9-89ee-7cd4c9699a17"
+	_endpointId: "104"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetPercentage"
+	extraInfo: object
+	payload: 25
+	acknowledge: true
+	_msgid: "a9433270.f9ea8"
+}
+```
+#### AdjustPercentage
+Message msg.payload will contain +/- adjustment value. Example below is for a 25% increase.
+```
+msg : {
+	topic: ""
+	name: "Test Fan"
+	_messageId: "ffa95808-dc09-4c50-a242-d166acb05d1b"
+	_endpointId: "104"
+	_confId: "bfd0fcf4.bc90e"
+	command: "AdjustPercentage"
+	extraInfo: object
+	payload: 25
+	acknowledge: true
+	_msgid: "68eadf30.4f1a4"
 }
 ```
 ### PowerController
