@@ -19,6 +19,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [StepSpeaker](#stepspeaker)
     * [ThermostatController](#thermostatcontroller)
 * [State Reporting](#state-reporting)
+    * [Expected state Payload](#expected-state-payload)
     * [Capabilities that Support State](#capabilities-that-support-state)
 * [Percentage Controller](#percentagecontroller)
 * [Power Controller and Brightness Controller](#powercontroller-and-brightnesscontroller)
@@ -428,6 +429,44 @@ Generally speaking, if you want to be able to view device state in the Alexa App
 
 For some commands (increment/ decrement %, temperature, volume), *irrespective of your requirement to use the Alexa App* you will also require an "alexa-smart-home-v3-state" node.
 
+### Expected State Payload
+State payload format is *very specific* - as a minimum you must include msg.acknowledge set to ```true``` and a state element update that is relevant for the device.
+```
+msg {
+	"acknowledge" : true,
+	"state" : {
+		"power" : "ON"
+	}
+}
+```
+
+> Remember, if you disable the Auto Acknowledge option on the Default node you must set msg.acknowledge to true later in the flow, otherwise any command and state update will be dropped.
+```
+msg {
+    acknowledge: true,
+    payload {
+        state { 
+            "brightness": 0-100,
+            "colorbrightness": 0-1,
+            "colorHue": 0-360,
+            "colorSaturation": 0-1,
+            "colorTemperature": 0-10000, 
+            "input": string,
+            "lock": "LOCKED" || "UNLOCKED",
+            "percentage": number,
+            "percentageDelta": number,
+            "playback": playback,
+            "power": "ON" || "OFF",
+            "temperature": number,
+            "thermostatMode": "HEAT" || "COOL",
+            "thermostatSetPoint" : number,
+            "targetSetpointDelta": number,
+            "volume": number,
+            "volumeDelta": number
+        }
+    }
+}
+```
 ### Capabilities that Support State
 |Capability|Alexa App State Supported|
 |---|---|
@@ -447,8 +486,6 @@ For some commands (increment/ decrement %, temperature, volume), *irrespective o
 |ThermostatController|YES|
 
 See [here](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting) for more information on generating state data.
-
-> Remember, if you disable the Auto Acknowledge option on the Default node you must set msg.acknowledge to true later in the flow, otherwise any command and state update will be dropped.
 
 ## PowerController and BrightnessController
 Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc. The example below controls a Tasmota flashed smart light switch that supports PowerController and BrightnessController functionality.
