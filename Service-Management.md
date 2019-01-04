@@ -83,7 +83,23 @@ mosquitto_sub -h <mqtt-server> --username '<username>' --pw '<password>' -t comm
 ```
 
 ## Databases
-
+### Cleanup OAUTH2 Access Tokens
+```
+db.accesstokens.deleteMany({
+	"expires" : {
+		$lt: new Date(new Date().setDate(new Date().getDate()-1))
+	}
+})
+```
+Filter for a specific user:
+```
+db.accesstokens.count({
+	"user" : ObjectId("<_id>"),
+	"expires" : {
+		$lt: new Date(new Date().setDate(new Date().getDate()-1))
+	}
+})
+```
 ### Remove a Database
 ```
 mongod
@@ -100,7 +116,7 @@ use users
 show collections
 ```
 
-## Change MongoDB User Password
+### Change MongoDB User Password
 ```
 db.changeUserPassword("<username>", "<new password>")
 ```
