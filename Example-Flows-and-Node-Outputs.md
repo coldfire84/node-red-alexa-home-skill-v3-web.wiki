@@ -1,11 +1,3 @@
-> **Regarding State:** see [this guide on generating state data.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
-
-> If you are only using Alexa to control your devices then the default and state nodes alone are sufficient.
-
-If the device you are controlling has buttons/ a remote control or another interface to control it you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
-
-> Remember, if you disable the Auto Acknowledge option on the Default node you must set msg.acknowledge to true later in the flow, otherwise any command and state update will be dropped.
-
 Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
 
 ## Contents
@@ -25,7 +17,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [Speaker](#speaker)
     * [StepSpeaker](#stepspeaker)
     * [ThermostatController](#thermostatcontroller)
-* [State Reporting](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting)
+* [State Reporting](#state-reporting)
 * [Percentage Controller](#percentagecontroller)
 * [Power Controller and Brightness Controller](#powercontroller-and-brightnesscontroller)
 * [Playback Controller](#playbackcontroller)
@@ -45,8 +37,6 @@ On creating your first flow you'll need to define a configuration for the bridge
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
 
 ## Default Node Outputs
-> Generally speaking, you should be using an "alexa-smart-home-v3" and "alexa-smart-home-v3-state" node on every flow.
-
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
 
 ### BrightnessController
@@ -410,6 +400,35 @@ msg : {
 	_msgid: "6a879991.5d6d38"
 }
 ```
+## State Reporting
+> If you are only using Alexa to control your devices then the default and state nodes alone are sufficient.
+
+If the device you are controlling has buttons/ a remote control or another interface to control it you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
+
+Generally speaking, if you want to be able to view device state in the Alexa App, you should be using an "alexa-smart-home-v3" and an "alexa-smart-home-v3-state" node on every flow - most capabilities support state reporting.
+
+For some commands (increment/ decrement %, temperature, volume), *irrespective of your requirement to use the Alexa App* you will also require an "alexa-smart-home-v3-state" node.
+
+|Capability|Alexa App State Supported|
+|---|---|
+|BrightnessController|YES|
+|ChannelController|NO|
+|ColorController|YES|
+|ColorTemperatureController|YES|
+|InputController|NO|
+|LockController|YES|
+|PercentageController|YES|
+|PlaybackController|NO|
+|PowerController|YES|
+|SceneController|NO|
+|Speaker|YES|
+|StepSpeaker|NO|
+|ThermostatController|YES|
+
+See [here](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting) for more information on generating state data.
+
+> Remember, if you disable the Auto Acknowledge option on the Default node you must set msg.acknowledge to true later in the flow, otherwise any command and state update will be dropped.
+
 ## PowerController and BrightnessController
 Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc. The example below controls a Tasmota flashed smart light switch that supports PowerController and BrightnessController functionality.
 
@@ -461,7 +480,6 @@ if (element == "RESULT") {
     }
 }
 ```
-
 ## PercentageController
 For AdjustPercentage commands to function you **must include a State node on any device with a PercentageController capability**. Whilst PercentageController state is not shown in the Alexa App, the state data is used to calculate the actual value following an AdjustPercentage command (which will return with minus 25 or plus 25, nothe the actual percentage of the device).
 
