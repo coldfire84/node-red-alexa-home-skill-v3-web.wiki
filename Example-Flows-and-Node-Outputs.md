@@ -1,5 +1,5 @@
 ## Contents
-* [Install Nodes](#install-nodes)
+* [Install Node-RED Nodes](#install-nodes)
 * [Basic Configuration](#configuration)
 * [Concept Flow](#concept-flow)
 * [Default Node Outputs](#default-node-outputs)
@@ -26,7 +26,7 @@
     * [Input Controller](#inputcontroller)
 * [Response Nodes](#response-nodes)
 
-## Install Nodes
+## Install Node-RED Nodes
 Install the [Alexa Smart Home Nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) by either:
 * Using the command: ```npm i node-red-contrib-alexa-smart-home```
 * Using the palette look for "node-red-contrib-alexa-smart-home"
