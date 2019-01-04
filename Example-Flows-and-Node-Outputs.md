@@ -430,7 +430,7 @@ Generally speaking, if you want to be able to view device state in the Alexa App
 For some commands (increment/ decrement %, temperature, volume), *irrespective of your requirement to use the Alexa App* you will also require an "alexa-smart-home-v3-state" node.
 
 ### Expected State Payload
-State payload format is *very specific* - as a minimum you must include msg.acknowledge set to ```true``` and a state element update that is relevant for the device.
+State payload format is *very specific* - as a minimum you must include msg.acknowledge set to ```true``` and a state element update that is relevant for the device. For example, a device that has a PowerController capability can have it's state set if the following is passed to the "alexa-smart-home-v3-state" node:
 ```
 msg {
 	"acknowledge" : true,
@@ -439,7 +439,6 @@ msg {
 	}
 }
 ```
-
 > Remember, if you disable the Auto Acknowledge option on the Default node you must set msg.acknowledge to true later in the flow, otherwise any command and state update will be dropped.
 ```
 msg {
