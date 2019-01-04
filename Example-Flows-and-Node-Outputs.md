@@ -423,6 +423,7 @@ For some commands (increment/ decrement %, temperature, volume), *irrespective o
 |SceneController|NO|
 |Speaker|YES|
 |StepSpeaker|NO|
+|TemperatureSensor|YES|
 |ThermostatController|YES|
 
 See [here](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting) for more information on generating state data.
