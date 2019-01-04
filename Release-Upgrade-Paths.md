@@ -1,5 +1,4 @@
 ## Release 0.5
-This release is still a WIP - primary changes are:
 * Admin interface extensions (useful if you are hosting)
 * New capabilities (require [node-red-contrib](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) 0.4.14 onwards):
   * ChannelController capability added (supporting number and name, **not SkipChannels**)
