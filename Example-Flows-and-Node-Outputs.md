@@ -19,7 +19,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [StepSpeaker](#stepspeaker)
     * [ThermostatController](#thermostatcontroller)
 * [State Reporting](#state-reporting)
-    * [Expected state Payload](#expected-state-payload)
+    * [Expected State Payload](#expected-state-payload)
     * [Capabilities that Support State](#capabilities-that-support-state)
 * [Percentage Controller](#percentagecontroller)
 * [Power Controller and Brightness Controller](#powercontroller-and-brightnesscontroller)
