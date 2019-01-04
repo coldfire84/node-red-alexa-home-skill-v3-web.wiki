@@ -32,7 +32,9 @@ Feature development list at present includes:
 * ~[Alexa Skill Marketplace] translations for:~
     * ~Spanish es-ES~
     * ~German de-DE~
+    * ~Japanese jp-JP~
 * ~[Lambda] Define function in East US 1 region~
+* ~[Lambda] Define function in Asia Pacific Tokyo region~
 * ~[API] Addition of [API Rate Limiter](https://www.npmjs.com/package/express-limiter)~
     * ~getstate Web API limiter~
     * ~Lambda RATE_LIMIT_EXCEEDED event handler~
@@ -50,9 +52,6 @@ Feature development list at present includes:
 * [Capability] Add Alexa.ToggleController
 * [Capability] Add Alexa.ModeController
 * [Capability] Add Alexa.RangeController (looks like a pain!)
-* [Alexa Skill Marketplace] translations for:
-    * Japanese jp-JP
-* [Lambda] Define function in Asia Pacific Tokyo region
 * [API] Define throttling on a per-router basis
 
 ### Release 0.7+
