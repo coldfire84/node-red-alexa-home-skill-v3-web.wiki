@@ -49,10 +49,20 @@ Feature development list at present includes:
 * ~[Capability]"\<Device Name\> doesn't support that" feedback now provided on unsupported command/ directive~
 
 ### Release 0.6
+* [Web UI] Add tooltips to each capability to help with user selection
 * [Capability] Add Alexa.ToggleController
 * [Capability] Add Alexa.ModeController
 * [Capability] Add Alexa.RangeController (looks like a pain!)
 * [API] Define throttling on a per-router basis
+* [Service Management] New Timer for maintenance functions
+    * AccessToken cleanup
+    * ? MongoDB Sessions
+    * MongoDB backup
+* [Response/ State Node] Review possibility to merge
+    * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
+* [Command API] Consider move of JSON response construction to NodeJS instance as opposed to Lambda
+    * Review performance impact
+* [Capability] Review SkipChannels "dummy" response
 
 ### Release 0.7+
 * [Device Admin] Edit
@@ -62,3 +72,4 @@ Feature development list at present includes:
 * [User Admin] Disable Account
 * [Website] Translations for supported skill languages
 * [Node-RED Nodes] Translations for supported skill languages
+* [Google Assistant] ???
