@@ -1,5 +1,3 @@
-Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki!
-
 ## Contents
 * [Install Nodes](#install-nodes)
 * [Configuration](#configuration)
@@ -488,6 +486,8 @@ msg {
 See [here](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting) for more information on generating state data.
 
 ## Example Flows
+Have some more you'd like to include? Share the screenshots/ example function code and I'll add them to the Wiki! Better still, contribute to the Wiki yourself!
+
 ### PowerController and BrightnessController
 Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc. The example below controls a Tasmota flashed smart light switch that supports PowerController and BrightnessController functionality.
 
