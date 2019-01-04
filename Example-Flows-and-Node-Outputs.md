@@ -3,6 +3,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
 ## Contents
 * [Install Nodes](#install-nodes)
 * [Configuration](#configuration)
+* [Concept Flow](#concept-flow)
 * [Default Node Outputs](#default-node-outputs)
     * [BrightnessController](#brightnesscontroller)
     * [ChannelController](#channelcontroller)
@@ -18,6 +19,7 @@ Have some more you'd like to include? Share the screenshots/ example function co
     * [StepSpeaker](#stepspeaker)
     * [ThermostatController](#thermostatcontroller)
 * [State Reporting](#state-reporting)
+    * [Capabilities that Support State](#capabilities-that-support-state)
 * [Percentage Controller](#percentagecontroller)
 * [Power Controller and Brightness Controller](#powercontroller-and-brightnesscontroller)
 * [Playback Controller](#playbackcontroller)
@@ -35,6 +37,23 @@ On creating your first flow you'll need to define a configuration for the bridge
 ![Config Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/eb3e7e9b93ea6f12f5cc08fb7b25ee779bd36d97/static/images/nr-config.png?raw=true)
 
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
+
+## Concept Flow
+Essentially, to use this Node-RED <> Alexa bridge your flows will require:
+* An "alexa-smart-home-v3" node
+* A function node (with your own code) to format [command output](#default-node-outputs) appropriately for your chosen endpoint
+* A receiving node for commands, such as MQTT out/ publishing
+* An "alexa-smart-home-v3-state" node
+* A sending node for state data, such as MQTT in/ subscription
+* A function node (with your own code) to format [state input](#state-reporting) appropriately for your chosen endpoint
+
+Both the "alexa-smart-home-v3" and "alexa-smart-home-v3-state" nodes must be configured for the same bridge device that you have defined.
+
+A concept flow is shown below:
+
+![Concept Flow Diagram](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/development/static/images/ConceptFlow.PNG?raw=true)
+
+Refer to [this table](#capabilities-that-support-state) for capabilities that support state
 
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
@@ -409,6 +428,7 @@ Generally speaking, if you want to be able to view device state in the Alexa App
 
 For some commands (increment/ decrement %, temperature, volume), *irrespective of your requirement to use the Alexa App* you will also require an "alexa-smart-home-v3-state" node.
 
+### Capabilities that Support State
 |Capability|Alexa App State Supported|
 |---|---|
 |BrightnessController|YES|
