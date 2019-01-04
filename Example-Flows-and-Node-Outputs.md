@@ -56,7 +56,7 @@ A concept flow is shown below:
 Refer to [this table](#capabilities-that-support-state) for capabilities that support state
 
 ## Default Node Outputs
-Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
+Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc. **It is highly likely you'll need to "massage" the output to fit your flow/ target endpoint.**
 
 ### BrightnessController
 #### SetBrightness
