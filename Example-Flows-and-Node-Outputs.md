@@ -276,6 +276,22 @@ msg : {
 }
 ```
 ### Speaker
+#### AdjustVolume
+If no value specified message msg.payload will be +/- 10.
+```
+msg : {
+	topic: ""
+	name: "Test Speaker"
+	_messageId: "77c8161c-8935-446a-9087-2ee0b9b90cdc"
+	_endpointId: "98"
+	_confId: "bfd0fcf4.bc90e"
+	command: "AdjustVolume"
+	extraInfo: object
+	payload: 10
+	acknowledge: true
+	_msgid: "9f95ad7e.c2574"
+}
+```
 #### SetVolume
 ```
 msg : {
@@ -391,54 +407,6 @@ msg : {
 	_msgid: "6a879991.5d6d38"
 }
 ```
-```
-BrightnessController
-	msg.command: SetBrightness
-	msg.payload: Percentage
-
-	msg.command: AdjustBrightness
-	msg.payload: Brightness Delta
-
-ChannelController
-	msg.command: ChangeChannel
-	msg.payload: <Channel Name or Number>
-
-ColorController
-	msg.command: SetColor
-	msg.payload: Color
-
-ColorTemperatureController
-	msg.command: SetColorTemperature
-	msg.payload: Color Temperature In Kelvin
-
-InputController
-	msg.command: SelectInput
-	msg.payload = Input Name
-
-LockController
-	msg.command: Lock or Unlock
-	msg.payload: LOCKED or UNLOCKED
-
-PowerController
-	msg.command: TurnOn or TurnOff
-	msg.payload: ON or OFF
-
-StepSpeakerController
-	msg.command: AdjustVolume
-	msg.payload: Volume adjustment steps (+/- 10)
-
-	msg.command: SetMute
-	msg.payload: ON or OFF
-
-ThermostatController
-	msg.command: SetTargetTemperature
-	msg.payload: Desired Temperature
-	msg.temperatureScale:  Farenheit or Celsius
-
-	msg.command: SetThermostatMode
-	msg.payload: HEAT, COOL               
-```
-
 ## PowerController and BrightnessController
 Use to control Smart Switches, Plugs, Bulbs and other devices that need to be turned on and off. You need to include this capability on Smart Bulbs, AVRs etc. The example below controls a Tasmota flashed smart light switch that supports PowerController and BrightnessController functionality.
 
