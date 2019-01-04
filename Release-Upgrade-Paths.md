@@ -3,7 +3,7 @@
 * New capabilities (require [node-red-contrib](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) 0.4.14 onwards):
   * ChannelController capability added (supporting number and name, **not SkipChannels**)
   * PercentageController
-  * SpeakerController
+  * Speaker interface
   * TemperatureSensor
 * Introduce rate limiting on getstate API (**requires new redis server**)
 * "Dummy" state data generated on device creation, to improve usability/ adoption of state reporting
