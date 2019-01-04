@@ -1,6 +1,6 @@
 ## Contents
 * [Install Nodes](#install-nodes)
-* [Configuration](#configuration)
+* [Basic Configuration](#configuration)
 * [Concept Flow](#concept-flow)
 * [Default Node Outputs](#default-node-outputs)
     * [BrightnessController](#brightnesscontroller)
@@ -28,10 +28,10 @@
 
 ## Install Nodes
 Install the [Alexa Smart Home Nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) by either:
-* Using the command: npm i node-red-contrib-alexa-smart-home
+* Using the command: ```npm i node-red-contrib-alexa-smart-home```
 * Using the palette look for "node-red-contrib-alexa-smart-home"
 
-## Configuration
+## Basic Configuration
 On creating your first flow you'll need to define a configuration for the bridge. If you are using the hosted bridge, you're configuration will need to be as follows:
 
 ![Config Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/eb3e7e9b93ea6f12f5cc08fb7b25ee779bd36d97/static/images/nr-config.png?raw=true)
