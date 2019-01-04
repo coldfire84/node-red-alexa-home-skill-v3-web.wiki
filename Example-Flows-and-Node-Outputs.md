@@ -45,7 +45,10 @@ On creating your first flow you'll need to define a configuration for the bridge
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
 
 ## Default Node Outputs
+> Generally speaking, you should be using an "alexa-smart-home-v3" and "alexa-smart-home-v3-state" node on every flow.
+
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc.
+
 ### BrightnessController
 #### SetBrightness
 ```
