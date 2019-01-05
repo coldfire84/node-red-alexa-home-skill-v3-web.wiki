@@ -33,6 +33,7 @@ Feature development list at present includes:
     * ~Spanish es-ES~
     * ~German de-DE~
     * ~Japanese jp-JP~
+    * ~Italian it-IT~
 * ~[Lambda] Define function in East US 1 region~
 * ~[Lambda] Define function in Asia Pacific Tokyo region~
 * ~[API] Addition of [API Rate Limiter](https://www.npmjs.com/package/express-limiter)~
