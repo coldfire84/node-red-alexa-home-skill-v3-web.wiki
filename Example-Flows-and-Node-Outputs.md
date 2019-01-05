@@ -61,6 +61,8 @@ A concept flow is shown below:
 ### With Response Node
 To use the response node, simply disable auto-acknowledge in the "alexa-smart-home-v3" node and ensure you state function node sets msg.acknowledge to true.
 
+***Note that your state command must inject msg._endpointId with the correct endpointId (use debug node to capture this from a "alexa-smart-home-v3" node).***
+
 ![Concept Flow Diagram](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/development/static/images/ConceptFlowResponse.PNG)
 
 ## Default Node Outputs
