@@ -3,7 +3,6 @@
 * [Basic Configuration](#configuration)
 * [Concept Flow](#concept-flow)
     * [Auto-Acknowledge](#auto-acknowledge)
-    * [With Response Node](#with-response-node)
 * [Default Node Outputs](#default-node-outputs)
     * [BrightnessController](#brightnesscontroller)
     * [ChannelController](#channelcontroller)
@@ -57,13 +56,6 @@ Both the "alexa-smart-home-v3" and "alexa-smart-home-v3-state" nodes must be con
 A concept flow is shown below:
 
 ![Concept Flow Diagram](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/development/static/images/ConceptFlow.PNG?raw=true)
-
-### With Response Node
-To use the response node, simply disable auto-acknowledge in the "alexa-smart-home-v3" node and ensure you state function node sets msg.acknowledge to true.
-
-***Note that your state command must inject msg._endpointId with the correct endpointId (use debug node to capture this from a "alexa-smart-home-v3" node).***
-
-![Concept Flow Diagram](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/development/static/images/ConceptFlowResponse.PNG)
 
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc. 
