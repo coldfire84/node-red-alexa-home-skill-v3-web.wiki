@@ -126,18 +126,18 @@ msg : {
 ### ColorController
 #### SetColor
 ```
-msg : Object
-object
-topic: ""
-name: "Test Smartlight"
-_messageId: "245ae0ea-40cb-4a44-8618-fdea822de1bf"
-_endpointId: "99"
-_confId: "bfd0fcf4.bc90e"
-command: "SetColor"
-extraInfo: object
-payload: object
-acknowledge: true
-_msgid: "334fa7b2.f8d148"
+msg : {
+	topic: ""
+	name: "Test Smartlight"
+	_messageId: "245ae0ea-40cb-4a44-8618-fdea822de1bf"
+	_endpointId: "99"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetColor"
+	extraInfo: object
+	payload: object
+	acknowledge: true
+	_msgid: "334fa7b2.f8d148"
+	}
 ```
 ### ColorTemperatureController
 #### SetColorTemperature
