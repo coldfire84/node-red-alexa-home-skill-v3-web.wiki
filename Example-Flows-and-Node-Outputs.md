@@ -445,10 +445,12 @@ For some commands (increment/ decrement %, temperature, volume), *irrespective o
 ### Expected State Payload
 State payload format is *very specific* - as a minimum you must include msg.acknowledge set to ```true``` and a state element update that is relevant for the device. For example, a device that has a PowerController capability can have it's state set if the following is passed to the "alexa-smart-home-v3-state" node:
 ```
-msg {
-	"acknowledge" : true,
-	"state" : {
-		"power" : "ON"
+msg : {
+	"acknowledge":true,
+	"payload" : {
+	   "state" : {
+		   "power": "ON"
+	   }
 	}
 }
 ```
