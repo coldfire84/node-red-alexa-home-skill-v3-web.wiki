@@ -1,6 +1,6 @@
 ## Contents
 * [Install Node-RED Nodes](#install-nodes)
-* [Basic Configuration](#configuration)
+* [Basic Configuration](#basic-configuration)
 * [Concept Flow](#concept-flow)
     * [Auto-Acknowledge](#auto-acknowledge)
     * [With Response Node](#with-response-node)
