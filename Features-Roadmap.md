@@ -64,7 +64,7 @@ Feature development list at present includes:
     * Review performance impact
 * [Capability] Review SkipChannels "dummy" response
 
-### Release 0.7+
+### Release 0.7++++
 * [Device Admin] Edit
 * [Device Admin] Disable Device
 * [Device Admin] Reset Device State Element
