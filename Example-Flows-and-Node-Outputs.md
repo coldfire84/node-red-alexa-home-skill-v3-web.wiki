@@ -2,6 +2,8 @@
 * [Install Node-RED Nodes](#install-nodes)
 * [Basic Configuration](#configuration)
 * [Concept Flow](#concept-flow)
+    * [Auto-Acknowledge](#auto-acknowledge)
+    * [With Response Node](#with-response-node)
 * [Default Node Outputs](#default-node-outputs)
     * [BrightnessController](#brightnesscontroller)
     * [ChannelController](#channelcontroller)
@@ -39,6 +41,9 @@ On creating your first flow you'll need to define a configuration for the bridge
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
 
 ## Concept Flow
+Refer to [this table](#capabilities-that-support-state) for capabilities that support state
+
+### Auto-Acknowledge
 Essentially, to use this Node-RED <> Alexa bridge your flows will require:
 * An "alexa-smart-home-v3" node
 * A function node (with your own code) to format [command output](#default-node-outputs) appropriately for your chosen endpoint
@@ -53,7 +58,10 @@ A concept flow is shown below:
 
 ![Concept Flow Diagram](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/development/static/images/ConceptFlow.PNG?raw=true)
 
-Refer to [this table](#capabilities-that-support-state) for capabilities that support state
+### With Response Node
+To use the response node, simply disable auto-acknowledge in the "alexa-smart-home-v3" node and ensure you state function node sets msg.acknowledge to true.
+
+![Concept Flow Diagram](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/development/static/images/ConceptFlowResponse.PNG)
 
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc. 
