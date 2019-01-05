@@ -441,6 +441,11 @@ msg {
 }
 ```
 > Remember, if you disable the Auto Acknowledge option on the Default node you must set msg.acknowledge to true later in the flow, otherwise any command and state update will be dropped.
+
+Message msg.state.playback can be one of: "Play", "Pause", "Stop", "FastForward", "Rewind", "StartOver", "Next", "Previous"
+
+Where "||" is listed this implies "OR" - do not include this in your state responses, they will be dropped.
+
 ```
 msg {
     acknowledge: true,
@@ -455,7 +460,7 @@ msg {
             "lock": "LOCKED" || "UNLOCKED",
             "percentage": number,
             "percentageDelta": number,
-            "playback": playback,
+            "playback": "Play",
             "power": "ON" || "OFF",
             "temperature": number,
             "thermostatMode": "HEAT" || "COOL",
@@ -548,35 +553,35 @@ For AdjustPercentage commands to function you **must include a State node on any
 
 AdjustPercentage
 ```
-msg : Object
-object
-topic: ""
-name: "Test Fan"
-_messageId: "80708daa-a56e-4ed9-8394-7d725d2796c7"
-_endpointId: "104"
-_confId: "bfd0fcf4.bc90e"
-command: "AdjustPercentage"
-extraInfo: object
-empty
-payload: -25
-acknowledge: true
-_msgid: "34bf582c.901a68"
+msg : {
+	topic: ""
+	name: "Test Fan"
+	_messageId: "80708daa-a56e-4ed9-8394-7d725d2796c7"
+	_endpointId: "104"
+	_confId: "bfd0fcf4.bc90e"
+	command: "AdjustPercentage"
+	extraInfo: object
+	empty
+	payload: -25
+	acknowledge: true
+	_msgid: "34bf582c.901a68"
+}
 ```
 
 SetPercentage
 ```
-msg : Object
-object
-topic: ""
-name: "Test Fan"
-_messageId: "ef87c33a-209b-487e-b883-ff18204936aa"
-_endpointId: "104"
-_confId: "bfd0fcf4.bc90e"
-command: "SetPercentage"
-extraInfo: object
-payload: 25
-acknowledge: true
-_msgid: "e88837e.c1733c8"
+msg : {
+	topic: ""
+	name: "Test Fan"
+	_messageId: "ef87c33a-209b-487e-b883-ff18204936aa"
+	_endpointId: "104"
+	_confId: "bfd0fcf4.bc90e"
+	command: "SetPercentage"
+	extraInfo: object
+	payload: 25
+	acknowledge: true
+	_msgid: "e88837e.c1733c8"
+}
 ```
 
 ### PlaybackController
