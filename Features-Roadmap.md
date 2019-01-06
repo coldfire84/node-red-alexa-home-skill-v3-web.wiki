@@ -53,12 +53,12 @@ Feature development list at present includes:
 * ~[Web API] Deprecate rotating-file-system logs in favour of Winston logging to console / Docker logs (container-based architecture favours this)~
 * ~[Terms of Service] TOS updated/ links configured on login and register pages, modal code added for ease of consumption. Alexa Skill updated in each market with TOS link~
 * ~[Privacy Policy] Links configured on login and register pages, modal code added for ease of consumption~
-* [API] Define throttling on a per-router basis (**in progress**)
+* ~[API] Define throttling on a per-router basis~
     * ~getstate (in-place as of release 0.5)~
     * ~login~
     * ~newuser~
     * ~devices~
-    * catch-all
+    * ~catch-all~
 * [Web UI] Add tooltips to each capability to help with user selection
 * [Capability] Add Alexa.ToggleController
 * [Capability] Add Alexa.ModeController
