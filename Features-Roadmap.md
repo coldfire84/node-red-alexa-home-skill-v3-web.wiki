@@ -64,12 +64,12 @@ Feature development list at present includes:
     * AccessToken cleanup
     * ~MongoDB Sessions (not needed)~
     * MongoDB backup
-* [Response/ State Node] Review possibility to merge
-    * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
 * [Command API] Consider move of JSON response construction to NodeJS instance as opposed to Lambda
     * Review performance impact
 
 ### Release 0.7++++
+* [Response/ State Node] Review possibility to merge
+    * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
 * [Device Admin] Disable Device
 * [Device Admin] Reset Device State Element
