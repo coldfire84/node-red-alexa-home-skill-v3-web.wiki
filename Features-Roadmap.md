@@ -60,9 +60,6 @@ Feature development list at present includes:
     * ~devices~
     * ~catch-all~
 * [Web UI] Add tooltips to each capability to help with user selection
-* [Capability] Add Alexa.ToggleController
-* [Capability] Add Alexa.ModeController
-* [Capability] Add Alexa.RangeController (looks like a pain!)
 * [Service Management] New Timer for maintenance functions
     * AccessToken cleanup
     * ? MongoDB Sessions
@@ -72,6 +69,9 @@ Feature development list at present includes:
 * [Command API] Consider move of JSON response construction to NodeJS instance as opposed to Lambda
     * Review performance impact
 * [Capability] Review SkipChannels "dummy" response
+* [Capability] Add Alexa.ToggleController
+* [Capability] Add Alexa.ModeController
+* [Capability] Add Alexa.RangeController (looks like a pain!)
 
 ### Release 0.7++++
 * [Device Admin] Edit
