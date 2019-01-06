@@ -62,7 +62,7 @@ Feature development list at present includes:
 * [Web UI] Add tooltips to each capability to help with user selection
 * [Service Management] New Timer for maintenance functions
     * AccessToken cleanup
-    * ? MongoDB Sessions
+    * ~MongoDB Sessions (not needed)~
     * MongoDB backup
 * [Response/ State Node] Review possibility to merge
     * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
