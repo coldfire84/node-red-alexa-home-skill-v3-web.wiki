@@ -1,3 +1,7 @@
+## Release 0.6
+* Rate-limiting now in-place on more API and Web endpoints
+* Revised TOS and Privacy Policy in-place, with new links on login and register pages
+
 ## Release 0.5
 * Admin interface extensions (useful if you are hosting)
 * New capabilities (require [node-red-contrib](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) 0.4.14 onwards):
