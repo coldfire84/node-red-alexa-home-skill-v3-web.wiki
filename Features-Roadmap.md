@@ -50,11 +50,16 @@ Feature development list at present includes:
 * ~[Capability]"\<Device Name\> doesn't support that" feedback now provided on unsupported command/ directive~
 
 ### Release 0.6
+* [API] Define throttling on a per-router basis (**in progress**)
+    * ~getstate (in-place as of release 0.5)~
+    * ~login~
+    * ~newuser~
+    * ~devices~
+    * catch-all
 * [Web UI] Add tooltips to each capability to help with user selection
 * [Capability] Add Alexa.ToggleController
 * [Capability] Add Alexa.ModeController
 * [Capability] Add Alexa.RangeController (looks like a pain!)
-* [API] Define throttling on a per-router basis
 * [Service Management] New Timer for maintenance functions
     * AccessToken cleanup
     * ? MongoDB Sessions
