@@ -68,10 +68,6 @@ Feature development list at present includes:
     * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
 * [Command API] Consider move of JSON response construction to NodeJS instance as opposed to Lambda
     * Review performance impact
-* [Capability] Review SkipChannels "dummy" response
-* [Capability] Add Alexa.ToggleController
-* [Capability] Add Alexa.ModeController
-* [Capability] Add Alexa.RangeController (looks like a pain!)
 
 ### Release 0.7++++
 * [Device Admin] Edit
