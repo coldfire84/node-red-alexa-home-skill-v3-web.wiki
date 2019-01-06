@@ -50,7 +50,7 @@ Feature development list at present includes:
 * ~[Capability]"\<Device Name\> doesn't support that" feedback now provided on unsupported command/ directive~
 
 ### Release 0.6
-* [Web API] Deprecate rotating-file-system logs in favour of Winston logging to console and AWS (container-based architecture favours this) **(in progress)**
+* ~[Web API] Deprecate rotating-file-system logs in favour of Winston logging to console / Docker logs (container-based architecture favours this)~
 * ~[Terms of Service] TOS updated/ links configured on login and register pages, modal code added for ease of consumption. Alexa Skill updated in each market with TOS link~
 * ~[Privacy Policy] Links configured on login and register pages, modal code added for ease of consumption~
 * [API] Define throttling on a per-router basis (**in progress**)
