@@ -10,7 +10,7 @@ To get up and running you need to complete the following actions - **note I curr
     * Open Alexa App
     * Browse to Skills and Games
     * Under "Your Skills" move the carousel along to "Dev" / or where it shows "Enabled" hit the down arrow and select "Dev" - you should find the "Node-RED Smart Home Control" skill listed there
-    * Can't find an email form Amazon with your invite? [Use this link on your mobile device.](https://skills-store.amazon.com/deeplink/tvt/dda8f0e01b0be96d5a855b537a2c80ca195471b2c09b2f94d8edcd64d7a897cd28f27739049ed2496d703aa35cf7ca81232719b985489646cc01afa61beb82e6bb0f3d5848260d39e8193ebcece33a23f4ef03230a030e56022596000624b4c24856b2f3319bb575a63098)
+    * Can't find an email from Amazon with your invite? [Use this link on your mobile device.](https://skills-store.amazon.com/deeplink/tvt/dda8f0e01b0be96d5a855b537a2c80ca195471b2c09b2f94d8edcd64d7a897cd28f27739049ed2496d703aa35cf7ca81232719b985489646cc01afa61beb82e6bb0f3d5848260d39e8193ebcece33a23f4ef03230a030e56022596000624b4c24856b2f3319bb575a63098)
 2. [Create an account on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/newuser)
 3. Link the skill with your Amazon account via the Alexa App
 4. [Define devices on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/devices), for example:
