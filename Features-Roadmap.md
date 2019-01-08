@@ -81,7 +81,9 @@ Feature development list at present includes:
                 * Modify getstate, setstate, device creation to use new elements
                 * Create new element attributes.availableModes (mixed)
                 * Create new element attributes.availableToggles (mixed)
+                * Create new element attributes.availableFanSpeeds (mixed)
                 * Create new element attributes.sceneSupportsDeactivation (boolean)
+                * Add attribute element "translation" for Google Home and Alexa
             * Create new "room" element (string)
         * Account:
             * Create new "gAccountLinked" (boolean) element
@@ -92,12 +94,15 @@ Feature development list at present includes:
         * EXEC
         * QUERY
         * DISCONNECT (disable account/ state updates - use gAccountLinked)
+    * API add Google Home Traits
+        * Mode
+        * FanSpeed
     * UI Changes
         * On device modal add option for Alexa (default) and Google Home
             * Restrict device types / capabilities for Google Home
         * Add Google Home specific option for 'hsv' or 'rgb' colorModel
 * [Response/ State Node] Review possibility to merge
-    * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
+    * [State] ? move to conf node and offer checkbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
 * [Device Admin] Disable Device
 * [Device Admin] Reset Device State Element
