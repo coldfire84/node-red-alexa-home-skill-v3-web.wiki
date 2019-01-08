@@ -59,7 +59,7 @@ Feature development list at present includes:
     * ~newuser~
     * ~devices~
     * ~catch-all~
-* [Web UI] Add tooltips to each capability to help with user selection
+* ~[Web UI] Add tooltips to each capability to help with user selection~
 * [Service Management] New Timer for maintenance functions
     * AccessToken cleanup
     * ~MongoDB Sessions (not needed)~
