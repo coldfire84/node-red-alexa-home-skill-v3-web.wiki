@@ -78,7 +78,8 @@ Feature development list at present includes:
                 * Create new element attributes.thermostatModes
                 * Move existing validRange values for temperature
                 * Modify getstate, setstate, device creation to use new elements
-                * Create new element attributes.modes (mixed)
+                * Create new element attributes.availableModes (mixed)
+                * Create new element attributes.availableToggles (mixed)
             * Create new "room" element (string)
         * Account:
             * Create new "gAccountLinked" (boolean) element
