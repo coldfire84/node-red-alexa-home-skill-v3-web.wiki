@@ -101,6 +101,7 @@ Feature development list at present includes:
         * On device modal add option for Alexa (default) and Google Home
             * Restrict device types / capabilities for Google Home
         * Add Google Home specific option for 'hsv' or 'rgb' colorModel
+        * Add checkbox for Scene Reversible
 * [Response/ State Node] Review possibility to merge
     * [State] ? move to conf node and offer checkbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
