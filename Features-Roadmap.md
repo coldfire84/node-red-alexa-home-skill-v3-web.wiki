@@ -72,10 +72,11 @@ Feature development list at present includes:
     * MongoDB Schema  Changes:
         * Device: 
             * Create new "attributes" element (mixed):
-                * Create new element attributes.colorTemperatureRange : {temperatureMinK, temperatureMaxK}
+                * Create new attributes.colorModel element (string)
+                * Create new element attributes.colorTemperatureRange : {temperatureMinK (number), temperatureMaxK (number)}
                 * Move existing validRange values for colorTemperature
-                * Create new element attributes.temperatureRange : {temperatureMin, temperatureMax, scale}
-                * Create new element attributes.thermostatModes
+                * Create new element attributes.temperatureRange : {temperatureMin (number), temperatureMax (number), scale (string}
+                * Create new element attributes.thermostatModes (array of strings)
                 * Move existing validRange values for temperature
                 * Modify getstate, setstate, device creation to use new elements
                 * Create new element attributes.availableModes (mixed)
@@ -93,9 +94,7 @@ Feature development list at present includes:
     * UI Changes
         * On device modal add option for Alexa (default) and Google Home
             * Restrict device types / capabilities for Google Home
-
-
-
+        * Add Google Home specific option for 'hsv' or 'rgb' colorModel
 * [Response/ State Node] Review possibility to merge
     * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
