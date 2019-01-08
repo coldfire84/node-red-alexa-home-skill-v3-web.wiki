@@ -68,6 +68,33 @@ Feature development list at present includes:
     * Review performance impact
 
 ### Release 0.7++++
+* [Google Assistant] Enable use of **both** Alexa and Google Home services - high-level plan:
+    * MongoDB Schema  Changes:
+        * Device: 
+            * Create new "attributes" element (mixed):
+                * Create new element attributes.colorTemperatureRange : {temperatureMinK, temperatureMaxK}
+                * Move existing validRange values for colorTemperature
+                * Create new element attributes.temperatureRange : {temperatureMin, temperatureMax, scale}
+                * Create new element attributes.thermostatModes
+                * Move existing validRange values for temperature
+                * Modify getstate, setstate, device creation to use new elements
+                * Create new element attributes.modes (mixed)
+            * Create new "room" element (string)
+        * Account:
+            * Create new "gAccountLinked" (boolean) element
+    * API Add new routers for
+        * SYNC
+            * Add ReplaceCapability function to translate stored capabilities for Google Home
+            * Add gHomeReplaceType function to translate stored types for Google Home
+        * EXEC
+        * QUERY
+        * DISCONNECT (disable account/ state updates - use gAccountLinked)
+    * UI Changes
+        * On device modal add option for Alexa (default) and Google Home
+            * Restrict device types / capabilities for Google Home
+
+
+
 * [Response/ State Node] Review possibility to merge
     * [State] ? move to conf node and offer tickbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
@@ -77,4 +104,4 @@ Feature development list at present includes:
 * [User Admin] Disable Account
 * [Website] Translations for supported skill languages
 * [Node-RED Nodes] Translations for supported skill languages
-* [Google Assistant] ???
+
