@@ -81,6 +81,7 @@ Feature development list at present includes:
                 * Modify getstate, setstate, device creation to use new elements
                 * Create new element attributes.availableModes (mixed)
                 * Create new element attributes.availableToggles (mixed)
+                * Create new element attributes.sceneSupportsDeactivation (boolean)
             * Create new "room" element (string)
         * Account:
             * Create new "gAccountLinked" (boolean) element
