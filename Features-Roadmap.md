@@ -1,4 +1,10 @@
-Feature development list at present includes:
+Feature development list / progress as below.
+
+
+***
+Key Feature in development: **Google Home Integration**
+***
+
 
 ## Release Plan
 
