@@ -60,29 +60,24 @@ Feature development list at present includes:
     * ~devices~
     * ~catch-all~
 * ~[Web UI] Add tooltips to each capability to help with user selection~
-* [Service Management] New Timer for maintenance functions
-    * AccessToken cleanup
-    * ~MongoDB Sessions (not needed)~
-    * MongoDB backup
-* [Command API] Consider move of JSON response construction to NodeJS instance as opposed to Lambda
-    * Review performance impact
 
-### Release 0.7++++
+### Google Home Integration
 * [Google Assistant] Enable use of **both** Alexa and Google Home services - high-level plan:
     * MongoDB Schema  Changes:
-        * Device: 
-            * Create new "attributes" element (mixed):
-                * Create new attributes.colorModel element (string)
-                * Create new element attributes.colorTemperatureRange : {temperatureMinK (number), temperatureMaxK (number)}
-                * Move existing validRange values for colorTemperature
-                * Create new element attributes.temperatureRange : {temperatureMin (number), temperatureMax (number), scale (string}
-                * Create new element attributes.thermostatModes (array of strings)
-                * Move existing validRange values for temperature
-                * Modify getstate, setstate, device creation to use new elements
+        * Google Home device data staging (**available via /admin/update-schema**): 
+            * ~Create new "attributes" element (mixed):~
+                * ~Create new attributes.colorModel element (string)~
+                * ~Create new element attributes.colorTemperatureRange : {temperatureMinK (number), temperatureMaxK (number)}~
+                * ~Move existing validRange values for colorTemperature~
+                * ~Create new element attributes.temperatureRange : {temperatureMin (number), temperatureMax (number)}~
+                * ~Create new element attributes.temperatureScale (string)~
+                * ~Create new element attributes.thermostatModes (array of strings)~
+                * ~Move existing validRange values for temperature~
+                * Modify getstate, setstate, device creation to use new elements~
                 * Create new element attributes.availableModes (mixed)
                 * Create new element attributes.availableToggles (mixed)
                 * Create new element attributes.availableFanSpeeds (mixed)
-                * Create new element attributes.sceneSupportsDeactivation (boolean)
+                * Create new element attributes.sceneReversible(boolean~
                 * Add attribute element "translation" for Google Home and Alexa
             * Create new "room" element (string)
         * Account:
@@ -102,6 +97,14 @@ Feature development list at present includes:
             * Restrict device types / capabilities for Google Home
         * Add Google Home specific option for 'hsv' or 'rgb' colorModel
         * Add checkbox for Scene Reversible
+
+### Release 0.7++++
+* [Service Management] New Timer for maintenance functions
+    * AccessToken cleanup
+    * ~MongoDB Sessions (not needed)~
+    * MongoDB backup
+* [Command API] Consider move of JSON response construction to NodeJS instance as opposed to Lambda
+    * Review performance impact
 * [Response/ State Node] Review possibility to merge
     * [State] ? move to conf node and offer checkbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
