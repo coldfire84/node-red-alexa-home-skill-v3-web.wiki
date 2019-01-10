@@ -79,7 +79,7 @@ Key Feature in development: **Google Home Integration**
                 * ~Create new element attributes.temperatureScale (string)~
                 * ~Create new element attributes.thermostatModes (array of strings)~
                 * ~Move existing validRange values for temperature~
-                * Modify getstate, setstate, device creation to use new elements~
+                * ~Modify getstate, setstate, device creation to use new elements~
                 * Create new element attributes.availableModes (mixed)
                 * Create new element attributes.availableToggles (mixed)
                 * Create new element attributes.availableFanSpeeds (mixed)
