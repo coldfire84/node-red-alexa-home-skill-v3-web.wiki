@@ -101,8 +101,8 @@ Key Feature in development: **Google Home Integration**
     * UI Changes
         * On device modal add option for Alexa (default) and Google Home
             * Restrict device types / capabilities for Google Home
-        * Add Google Home specific option for 'hsv' or 'rgb' colorModel
-        * Add checkbox for Scene Reversible
+        * ~Add Google Home specific option for 'hsv' or 'rgb' colorModel - always set to hsv on device creationm will work with Alexa updates~
+        * ~Add checkbox for Scene Reversible - always set to false on device creation~
 
 ### Release 0.7++++
 * [Service Management] New Timer for maintenance functions
