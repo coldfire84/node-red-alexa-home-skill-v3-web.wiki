@@ -68,6 +68,9 @@ Key Feature in development: **Google Home Integration**
 * ~[Web UI] Add tooltips to each capability to help with user selection~
 
 ### Google Home Integration
+* ~[Branding] Website branding changed to Node-RED Smart Home~
+* ~[Branding] Logo created, updated across Alexa Skill and Google Home Skill~
+* [Branding] Change to nr-smarthome.cb-net.co.uk (inc SSL/ NGINX conf etc - leaving existing hostnames for Web API and MQTT in-play)
 * [Google Assistant] Enable use of **both** Alexa and Google Home services - high-level plan:
     * MongoDB Schema  Changes:
         * Google Home device data staging (**available via /admin/update-schema**): 
