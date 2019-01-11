@@ -3,6 +3,11 @@ Feature development list / progress as below.
 
 ***
 Key Feature in development: **Google Home Integration**
+* SYNC (WIP, discovery/ sync working for OnOff trait)
+* QUERY (Not started)
+* EXEC (Not started)
+* DISCONNECT (Not started)
+
 ***
 
 
@@ -92,9 +97,21 @@ Key Feature in development: **Google Home Integration**
         * Account:
             * Create new "gAccountLinked" (boolean) element
     * API Add new routers for
-        * SYNC
-            * Add ReplaceCapability function to translate stored capabilities for Google Home
-            * Add gHomeReplaceType function to translate stored types for Google Home
+        * SYNC **(working for OnOff only by design, will extend)**
+            * Add ReplaceCapability function to translate stored capabilities for Google Home:
+                * ~PowerController >> action.devices.traits.OnOff~
+                * ~BrightnessController >> action.devices.traits.Brightness~
+                * ~ColorController & ColorTemperatureController >> action.devices.traits.ColorSetting~
+                * ~SceneController >> action.devices.traits.Scene~
+                * ThermostatController >> action.devices.traits.TemperatureSetting && action.devices.traits.TemperatureControl
+            * ~Add gHomeReplaceType function to translate stored types for Google Home~
+                * ~ACTIVITY_TRIGGER >> action.devices.types.SCENE~
+                * ~LIGHT >> action.devices.types.LIGHT~
+                * ~SMARTPLUG >> action.devices.types.OUTLET~
+                * ~SWITCH >> action.devices.types.SWITCH~
+                * ~THERMOSTAT >> action.devices.types.THERMOSTAT~
+
+
         * EXEC
         * QUERY
         * DISCONNECT (disable account/ state updates - use gAccountLinked)
