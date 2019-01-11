@@ -97,7 +97,7 @@ Key Feature in development: **Google Home Integration**
         * Account:
             * Create new "gAccountLinked" (boolean) element
     * API Add new routers for
-        * SYNC **(working for OnOff only by design, will extend)**
+        * SYNC **(working for OnOff, scene, colorsetting, brightness, by design, will extend)**
             * Add ReplaceCapability function to translate stored capabilities for Google Home:
                 * ~PowerController >> action.devices.traits.OnOff~
                 * ~BrightnessController >> action.devices.traits.Brightness~
