@@ -69,7 +69,7 @@ Key Feature in development: **Google Home Integration** - if you want access con
     * ~catch-all~
 * ~[Web UI] Add tooltips to each capability to help with user selection~
 
-### Google Home Integration
+### Release 0.7 == Google Home Integration
 * ~[Branding] Website branding changed to Node-RED Smart Home~
 * ~[Branding] Logo created, updated across Alexa Skill and Google Home Skill~
 * [Branding] Change to nr-smarthome.cb-net.co.uk (inc SSL/ NGINX conf etc - leaving existing hostnames for Web API and MQTT in-play)
@@ -107,7 +107,7 @@ Key Feature in development: **Google Home Integration** - if you want access con
         * ~QUERY~
         * DISCONNECT (disable account/ state updates - use gAccountLinked)
 
-### Release 0.7++++
+### Release 0.8++++
 * [Google Home] add Traits
         * Mode
         * FanSpeed
