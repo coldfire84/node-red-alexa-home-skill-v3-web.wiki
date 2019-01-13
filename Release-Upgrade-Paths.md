@@ -1,12 +1,20 @@
 See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Features-Roadmap) for detail of roadmap/ release progress.
 
 ## Release 0.7
-* Added Google Assistant / Google Home support
+* Added Google Assistant / Google Home support, requires [node-red-contrib v0.4.20](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) or newer.
+
+Code changes:
+* **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
+* **For your own instance**, you need to update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda), [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). You'll also need to create a redis server instance on your hosting environment:
 
 ## Release 0.6
 * Rate-limiting now in-place on more API and Web endpoints
 * Revised TOS and Privacy Policy in-place, with new links on login and register pages
 * Web-UI usability enhancements; tool-tips on device capabilities, banner on landing page notifying user of need to contact for extension of the beta
+
+Code changes:
+* **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
+* **For your own instance**, you need to update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda), [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). You'll also need to create a redis server instance on your hosting environment:
 
 ## Release 0.5
 * Admin interface extensions (useful if you are hosting)
