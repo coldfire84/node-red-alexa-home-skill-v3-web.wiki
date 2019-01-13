@@ -1,15 +1,12 @@
 Feature development list / progress as below.
 
-
 ***
-Key Feature in development: **Google Home Integration**
+Key Feature in development: **Google Home Integration** - if you want access contact me via node-red@cb-net.co.uk
 * ~SYNC~ (complete)
 * ~QUERY~ (complete)
-* EXEC (WIP)
-* DISCONNECT (Not started)
-
+* ~EXEC (complete)~
+* DISCONNECT (WIP)
 ***
-
 
 ## Release Plan
 
@@ -76,7 +73,7 @@ Key Feature in development: **Google Home Integration**
 * ~[Branding] Website branding changed to Node-RED Smart Home~
 * ~[Branding] Logo created, updated across Alexa Skill and Google Home Skill~
 * [Branding] Change to nr-smarthome.cb-net.co.uk (inc SSL/ NGINX conf etc - leaving existing hostnames for Web API and MQTT in-play)
-* [Google Assistant] Enable use of **both** Alexa and Google Home services - high-level plan:
+* ~[Google Assistant] Enable use of **both** Alexa and Google Home services - high-level plan:~
     * ~MongoDB Schema  Changes:~
         * ~Google Home device data staging (**available via /admin/update-schema**):~
             * ~Create new "attributes" element (mixed):~
@@ -90,12 +87,11 @@ Key Feature in development: **Google Home Integration**
                 * ~Modify getstate, setstate, device creation to use new elements~
                 * ~Create new element attributes.sceneReversible(boolean)~
                 * ~Add attribute element "translation" for Google Home and Alexa~
-            * Create new "room" element (string)
         * Account:
             * Create new "gAccountLinked" (boolean) element
     * API Add new routers for
-        * SYNC **(working for OnOff, scene, colorsetting, brightness, by design, will extend)**
-            * Add ReplaceCapability function to translate stored capabilities for Google Home:
+        * ~SYNC~
+            * ~Add ReplaceCapability function to translate stored capabilities for Google Home:~
                 * ~PowerController >> action.devices.traits.OnOff~
                 * ~BrightnessController >> action.devices.traits.Brightness~
                 * ~ColorController & ColorTemperatureController >> action.devices.traits.ColorSetting~
@@ -107,19 +103,15 @@ Key Feature in development: **Google Home Integration**
                 * ~SMARTPLUG >> action.devices.types.OUTLET~
                 * ~SWITCH >> action.devices.types.SWITCH~
                 * ~THERMOSTAT >> action.devices.types.THERMOSTAT~
-        * EXEC **(WIP)**
+        * ~EXEC~
         * ~QUERY~
         * DISCONNECT (disable account/ state updates - use gAccountLinked)
-    * API add Google Home Traits
-        * Mode
-        * FanSpeed
-    * UI Changes
-        * On device modal add option for Alexa (default) and Google Home
-            * Restrict device types / capabilities for Google Home
-        * ~Add Google Home specific option for 'hsv' or 'rgb' colorModel - always set to hsv on device creationm will work with Alexa updates~
-        * ~Add checkbox for Scene Reversible - always set to false on device creation~
 
 ### Release 0.7++++
+* [Google Home] add Traits
+        * Mode
+        * FanSpeed
+* [Google Home] add 'roomHint' (string) attribute/ text box on device creation to populate
 * [Service Management] New Timer for maintenance functions
     * AccessToken cleanup
     * ~MongoDB Sessions (not needed)~
