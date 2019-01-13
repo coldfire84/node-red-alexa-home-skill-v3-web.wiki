@@ -1,7 +1,9 @@
 See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Features-Roadmap) for more detail of roadmap/ progress.
 
+## Release 0.7
+* Added Google Assistant / Google Home support
+
 ## Release 0.6
-This release is still a work in progress:
 * Rate-limiting now in-place on more API and Web endpoints
 * Revised TOS and Privacy Policy in-place, with new links on login and register pages
 
