@@ -23,13 +23,13 @@ Collections under Mongodb users database:
 
 | Collection| Purpose|
 |--------|---------|
-|accesstokens||
+|accesstokens|Contains short-lived (10 mins) OAuth2 access-tokens|
 |accounts|Contains all user account information*|
 |applications|Contains OAuth Service definitions|
 |counters||
 |devices|Contains all user devices|
 |grantcodes||
-|lostpasswords||
+|lostpasswords|Contains one-time link-codes for use password resets|
 |refreshtokens||
 |topics|Contains user MQTT topics used with mosquitto-auth-plug|
 
