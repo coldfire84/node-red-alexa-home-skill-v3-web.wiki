@@ -3,9 +3,9 @@ Feature development list / progress as below.
 
 ***
 Key Feature in development: **Google Home Integration**
-* SYNC (WIP, discovery/ sync working for OnOff trait)
-* QUERY (Not started)
-* EXEC (Not started)
+* ~SYNC~ (complete)
+* ~QUERY~ (complete)
+* EXEC (WIP)
 * DISCONNECT (Not started)
 
 ***
@@ -88,11 +88,8 @@ Key Feature in development: **Google Home Integration**
                 * ~Create new element attributes.thermostatModes (array of strings)~
                 * ~Move existing validRange values for temperature~
                 * ~Modify getstate, setstate, device creation to use new elements~
-                * Create new element attributes.availableModes (mixed)
-                * Create new element attributes.availableToggles (mixed)
-                * Create new element attributes.availableFanSpeeds (mixed)
-                * Create new element attributes.sceneReversible(boolean~
-                * Add attribute element "translation" for Google Home and Alexa
+                * ~Create new element attributes.sceneReversible(boolean)~
+                * ~Add attribute element "translation" for Google Home and Alexa~
             * Create new "room" element (string)
         * Account:
             * Create new "gAccountLinked" (boolean) element
@@ -103,17 +100,15 @@ Key Feature in development: **Google Home Integration**
                 * ~BrightnessController >> action.devices.traits.Brightness~
                 * ~ColorController & ColorTemperatureController >> action.devices.traits.ColorSetting~
                 * ~SceneController >> action.devices.traits.Scene~
-                * ThermostatController >> action.devices.traits.TemperatureSetting && action.devices.traits.TemperatureControl
+                * ~ThermostatController >> action.devices.traits.TemperatureSetting~
             * ~Add gHomeReplaceType function to translate stored types for Google Home~
                 * ~ACTIVITY_TRIGGER >> action.devices.types.SCENE~
                 * ~LIGHT >> action.devices.types.LIGHT~
                 * ~SMARTPLUG >> action.devices.types.OUTLET~
                 * ~SWITCH >> action.devices.types.SWITCH~
                 * ~THERMOSTAT >> action.devices.types.THERMOSTAT~
-
-
-        * EXEC
-        * QUERY
+        * EXEC **(WIP)**
+        * ~QUERY~
         * DISCONNECT (disable account/ state updates - use gAccountLinked)
     * API add Google Home Traits
         * Mode
