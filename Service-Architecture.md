@@ -44,6 +44,7 @@ MongoDB and Mosquitto container names are **critical** for deployment to be succ
 |---|---|---|
 |mongodb|MongoDB Server|TCP 27017|
 |mosquitto|Mopsquitto Server|TCP 1883:1883*, 8338:8338|
+|redis|Redis server|TCP 6379:6379|
 |nr-alexav3-web|Node.JS App|TCP 3000:3000|
 |nginx|NGINX Proxy|TCP 443:443, 80:80|
 
@@ -65,7 +66,14 @@ MQTT database account (used with mosquitto-auth-plug for mosquitto/ MQTT access)
 * **role**: read on users db
 
 ## Data Flow
+### Alexa
 * Discovery: Alexa Skill --> Lambda --> Web App --> Lambda --> Alexa Skill
 * Command: Alexa Skill --> Lambda --> Web App (Command API) --> MQTT (Command) --> Node-RED Add-In --> MQTT (Ack) --> Web App (Command API) --> Lambda --> Alexa Skill
 * Set State: Node-RED --> MQTT (State) --> Web App (Set State) --> MongoDB
 * Get State: Alexa Skill --> Lambda --> Web App (State API) --> Lambda
+
+### Google Assistant
+* SYNC: Google Home --> Web App --> MongoDB --> Google Home
+* QUERY (get State equiv): Google Home --> Web App --> MongoDB --> Google Home
+* EXEC: Google Home --> Web App --> MQTT (Command) --> Node-RED Add-In --> MQTT (Ack) --> Web App (Command API) --> Google Home
+* Set State: Node-RED --> MQTT (State) --> Web App (Set State) --> MongoDB
