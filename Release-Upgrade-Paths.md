@@ -1,6 +1,7 @@
 See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Features-Roadmap) for detail of roadmap/ release progress.
 
 ## Release 0.7
+************* Still a WIP, use development branch for features below *****************
 * Added Google Assistant / Google Home support, requires [node-red-contrib v0.4.20](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) or newer.
 
 Code changes:
