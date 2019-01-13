@@ -6,7 +6,20 @@ You can donate towards the running costs of the hosted service:
 
 To get up and running you need to complete the following actions - **note I currently need your email address to add access to the skill, this is simply because the skill is still in development.**
 
-1. [Request extension of the v3 skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you supply the email address that you use with your Amazon account/ Echo devices. **Once you have received confirmation the skill has been extended to your account**:
+## Google Assistant
+1. [Request extension of the skill to your Google account](mailto:node-red@cb-net.co.uk)
+2. [Create an account on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/newuser)
+3. Link your account Node-RED Smart Home Control account with your Google account via Google Home App
+4. [Define devices on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/devices)
+5. Install [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) for the bridge add-on either:
+    * Using the command: ```npm i node-red-contrib-alexa-smart-home```
+    * Using the palette look for "node-red-contrib-alexa-smart-home"
+6. Configure Flows within Node-RED, there are examples in the Wiki - you'll need to define a configuration, ensure you use the following hostnames for Web API and MQTT:
+    * **MQTT hostname**: mq-alexav3.cb-net.co.uk
+    * **Web API hostname**: nr-alexav3.cb-net.co.uk
+
+## Alexa
+1. [Request extension of the skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you supply the email address that you use with your Amazon account/ Echo devices. **Once you have received confirmation the skill has been extended to your account**:
     * Open Alexa App
     * Browse to Skills and Games
     * Under "Your Skills" move the carousel along to "Dev" / or where it shows "Enabled" hit the down arrow and select "Dev" - you should find the "Node-RED Smart Home Control" skill listed there
