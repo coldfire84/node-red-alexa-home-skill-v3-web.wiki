@@ -7,7 +7,7 @@ You can donate towards the running costs of the hosted service:
 To get up and running you need to complete the following actions - **note I currently need your email address to add access to the skill, this is simply because the skill is still in development.**
 
 ## Google Assistant
-1. [Request extension of the skill to your Google account](mailto:node-red@cb-net.co.uk)
+1. [Request extension of the skill to your Google account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively.
 2. [Create an account on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/newuser)
 3. Link your account Node-RED Smart Home Control account with your Google account via Google Home App
 4. [Define devices on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/devices)
@@ -19,17 +19,14 @@ To get up and running you need to complete the following actions - **note I curr
     * **Web API hostname**: nr-alexav3.cb-net.co.uk
 
 ## Alexa
-1. [Request extension of the skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you supply the email address that you use with your Amazon account/ Echo devices. **Once you have received confirmation the skill has been extended to your account**:
+1. [Request extension of the skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively. **Once you have received confirmation the skill has been extended to your account**:
     * Open Alexa App
     * Browse to Skills and Games
     * Under "Your Skills" move the carousel along to "Dev" / or where it shows "Enabled" hit the down arrow and select "Dev" - you should find the "Node-RED Smart Home Control" skill listed there
     * Can't find an email from Amazon with your invite? [Use this link on your mobile device.](https://skills-store.amazon.com/deeplink/tvt/dda8f0e01b0be96d5a855b537a2c80ca195471b2c09b2f94d8edcd64d7a897cd28f27739049ed2496d703aa35cf7ca81232719b985489646cc01afa61beb82e6bb0f3d5848260d39e8193ebcece33a23f4ef03230a030e56022596000624b4c24856b2f3319bb575a63098)
 2. [Create an account on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/newuser)
 3. Link the skill with your Amazon account via the Alexa App
-4. [Define devices on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/devices), for example:
-
-![Device List Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/DevicesExample.png)
-
+4. [Define devices on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/devices)
 5. Discover devices in the Alexa App/ using the "Alexa, discover devices" voice command
 6. Install [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) for the bridge add-on either:
     * Using the command: ```npm i node-red-contrib-alexa-smart-home```
