@@ -78,7 +78,7 @@ Key Feature in development: **Google Home Integration**
 * [Branding] Change to nr-smarthome.cb-net.co.uk (inc SSL/ NGINX conf etc - leaving existing hostnames for Web API and MQTT in-play)
 * [Google Assistant] Enable use of **both** Alexa and Google Home services - high-level plan:
     * ~MongoDB Schema  Changes:~
-        * ~Google Home device data staging (**available via /admin/update-schema**): ~
+        * ~Google Home device data staging (**available via /admin/update-schema**):~
             * ~Create new "attributes" element (mixed):~
                 * ~Create new attributes.colorModel element (string)~
                 * ~Create new element attributes.colorTemperatureRange : {temperatureMinK (number), temperatureMaxK (number)}~
