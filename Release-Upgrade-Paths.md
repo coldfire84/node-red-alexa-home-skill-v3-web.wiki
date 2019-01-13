@@ -6,7 +6,7 @@ See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3
 
 Code changes:
 * **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
-* **For your own instance**, you need to update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda), [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). You'll also need to create a redis server instance on your hosting environment:
+* **For your own instance**, you need to update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda), [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). Finally, uncomment '/admin/update-schema' endpoint and browse to this location as superuser, this will prepare schema / copy data to new elements to support Google Home.
 
 ## Release 0.6
 * Rate-limiting now in-place on more API and Web endpoints
