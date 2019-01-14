@@ -9,7 +9,13 @@ To get up and running you need to complete the following actions - **note I curr
 ## Google Assistant
 1. [Request extension of the skill to your Google account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively.
 2. [Create an account on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/newuser)
-3. Link your account Node-RED Smart Home Control account with your Google account via Google Home App
+3. Link your account Node-RED Smart Home Control account with your Google account via Google Home App:
+    * Open the Google Home App
+    * Hit Account icon (bottom right)
+    * Under Account go to Settings
+    * Under Settings go to Assistant
+    * Under Assistant go to Home Control
+    * Under Home Control open top-left menu and select "Manage account"
 4. [Define devices on the Node-RED bridge](https://nr-alexav3.cb-net.co.uk/devices)
 5. Install [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) for the bridge add-on either:
     * Using the command: ```npm i node-red-contrib-alexa-smart-home```
