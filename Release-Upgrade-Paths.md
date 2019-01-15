@@ -10,7 +10,7 @@ Code changes:
 
   * Update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda)
   * Update [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). 
-  * Uncomment '/admin/update-schema' endpoint and browse to this location as superuser, this will prepare schema / copy data to new elements to support Google Home.
+  * Uncomment '/admin/update-schema' router and browse to this location as superuser, this will prepare schema / copy data to new elements to support Google Home.
   * Create a new Google Service OAuth Application via '/admin/services'
   * Setup your Google Action with correct OAuth account linking endpoints (same as Alexa Config)
 
