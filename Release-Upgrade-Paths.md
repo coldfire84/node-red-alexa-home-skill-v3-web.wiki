@@ -4,7 +4,7 @@ See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3
 **Still a WIP, use development branch for features below**
 * Added Google Assistant / Google Home support, requires [node-red-contrib v0.4.20](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) or newer.
 
-Code changes:
+Upgrade steps/ path:
 * **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
 * **For your own instance**, you need to:
 
