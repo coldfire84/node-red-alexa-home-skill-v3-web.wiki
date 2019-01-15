@@ -1,12 +1,18 @@
 See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Features-Roadmap) for detail of roadmap/ release progress.
 
 ## Release 0.7
-************* Still a WIP, use development branch for features below *****************
+**Still a WIP, use development branch for features below**
 * Added Google Assistant / Google Home support, requires [node-red-contrib v0.4.20](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) or newer.
 
 Code changes:
 * **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
-* **For your own instance**, you need to update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda), [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). Finally, uncomment '/admin/update-schema' endpoint and browse to this location as superuser, this will prepare schema / copy data to new elements to support Google Home.
+* **For your own instance**, you need to:
+
+  * Update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda)
+  * Update [web app/ API container](https://cloud.docker.com/repository/docker/coldfire84/nr-alexav3-web) and the [Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home). 
+  * Uncomment '/admin/update-schema' endpoint and browse to this location as superuser, this will prepare schema / copy data to new elements to support Google Home.
+  * Create a new Google Service OAuth Application via '/admin/services'
+  * Setup your Google Action with correct OAuth account linking endpoints (same as Alexa Config)
 
 ## Release 0.6
 * Rate-limiting now in-place on more API and Web endpoints
