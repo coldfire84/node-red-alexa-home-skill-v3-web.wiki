@@ -35,8 +35,8 @@ Install the [Alexa Smart Home Nodes](https://www.npmjs.com/package/node-red-cont
 
 ## Basic Configuration
 On creating your first flow you'll need to define a configuration for the bridge. If you are using the hosted bridge, you're configuration will need to be as follows:
-
-![Config Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/eb3e7e9b93ea6f12f5cc08fb7b25ee779bd36d97/static/images/nr-config.png?raw=true)
+    * MQTT hostname: mq-red.cb-net.co.uk
+    * Web API hostname: red.cb-net.co.uk
 
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
 
