@@ -1,4 +1,4 @@
-A device bridge for use between Alexa, **Google Home** and Node-Red.
+A device bridge for use between **Alexa**, **Google Home** and Node-Red.
 * **Alexa Skill status**: ```development (support case raised with Amazon ref state polling frequency)```
 * **Google Home status**: ```submitted/ under review```
 
