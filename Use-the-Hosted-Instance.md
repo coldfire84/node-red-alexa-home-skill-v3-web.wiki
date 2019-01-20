@@ -11,6 +11,8 @@ Please ensure your Node-RED nodes are configured to use the following hostnames 
   * **MQTT hostname**: mq-red.cb-net.co.uk
   * **Web API hostname**: red.cb-net.co.uk
 
+You'll need to use the latest [node-red-contrib](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) to make this change.
+
 ## Google Assistant
 1. [Request extension of the skill to your Google account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively.
 2. [Create an account on the Node-RED bridge](https://red.cb-net.co.uk/newuser)
