@@ -1,6 +1,6 @@
 A device bridge for use between Alexa, **Google Home** and Node-Red.
-* **Alexa Skill status**: development (you need to request access)
-* **Google Home status**: development (you need to request access)
+* **Alexa Skill status**: ```development (support case raised with Amazon ref state polling frequency)```
+* **Google Home status**: ```submitted/ under review```
 
 All device types are supported by Alexa, only specific devices-types are supported by Google Home. The API manages supported devices for you via respective smart home device discovery requests. More details below.
 
