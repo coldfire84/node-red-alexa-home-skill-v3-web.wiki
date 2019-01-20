@@ -11,6 +11,10 @@ Please ensure your Node-RED nodes are configured to use the following hostnames 
   * **MQTT hostname**: mq-red.cb-net.co.uk
   * **Web API hostname**: red.cb-net.co.uk
 
+![Edit Account](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/raw/development/static/images/modify-hostnames1.png)
+
+![Edit Hostnames](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/development/static/images/modify-hostnames2.png?raw=true)
+
 You'll need to use the latest [node-red-contrib](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) to make this change.
 
 ## Google Assistant
