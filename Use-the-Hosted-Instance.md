@@ -21,10 +21,8 @@ To get up and running you need to complete the following actions - **note I curr
     * Using the command: ```npm i node-red-contrib-alexa-smart-home```
     * Using the palette look for "node-red-contrib-alexa-smart-home"
 6. Configure Flows within Node-RED, there are examples in the Wiki - you'll need to define a configuration, ensure you use the following hostnames for Web API and MQTT:
-    * **MQTT hostname**: mq-alexav3.cb-net.co.uk
-    * **Web API hostname**: nr-alexav3.cb-net.co.uk
-
-![Config Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/eb3e7e9b93ea6f12f5cc08fb7b25ee779bd36d97/static/images/nr-config.png?raw=true)
+    * **MQTT hostname**: mq-red.cb-net.co.uk
+    * **Web API hostname**: red.cb-net.co.uk
 
 ## Alexa
 1. [Request extension of the skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively. **Once you have received confirmation the skill has been extended to your account**:
@@ -40,7 +38,5 @@ To get up and running you need to complete the following actions - **note I curr
     * Using the command: ```npm i node-red-contrib-alexa-smart-home```
     * Using the palette look for "node-red-contrib-alexa-smart-home"
 7. Configure Flows within Node-RED, there are examples in the Wiki - you'll need to define a configuration, ensure you use the following hostnames for Web API and MQTT:
-    * **MQTT hostname**: mq-alexav3.cb-net.co.uk
-    * **Web API hostname**: nr-alexav3.cb-net.co.uk
-
-![Config Example](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/eb3e7e9b93ea6f12f5cc08fb7b25ee779bd36d97/static/images/nr-config.png?raw=true)
+    * **MQTT hostname**: mq-red.cb-net.co.uk
+    * **Web API hostname**: red.cb-net.co.uk
