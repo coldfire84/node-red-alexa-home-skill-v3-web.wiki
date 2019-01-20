@@ -5,7 +5,10 @@ See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3
 * Added Google Assistant / Google Home support, requires [node-red-contrib v0.4.20](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) or newer.
 
 Upgrade steps/ path:
-* **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) and you are done.
+* **For the hosted instance**, simply [update Node-RED nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) then change your mqtt and web API hostnames to:
+    * **Web API hostname**: red.cb-net.co.uk
+    * **MQTT hostname**: mq-red.cb-net.co.uk
+
 * **For your own instance**, you need to:
 
   * Update the [AWS Lambda code](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda)
