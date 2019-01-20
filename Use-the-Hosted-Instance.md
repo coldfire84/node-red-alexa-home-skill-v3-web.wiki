@@ -6,6 +6,11 @@ You can donate towards the running costs of the hosted service:
 
 To get up and running you need to complete the following actions - **note I currently need your email address to add access to the skill, this is simply because the skill is still in development.**
 
+## Service Hostnames are Changing
+Please ensure your Node-RED nodes are configured to use the following hostnames for Web API and MQTT:
+  * **MQTT hostname**: mq-red.cb-net.co.uk
+  * **Web API hostname**: red.cb-net.co.uk
+
 ## Google Assistant
 1. [Request extension of the skill to your Google account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively.
 2. [Create an account on the Node-RED bridge](https://red.cb-net.co.uk/newuser)
