@@ -69,10 +69,10 @@ Key Feature in development: **Google Home Integration** - if you want access con
     * ~catch-all~
 * ~[Web UI] Add tooltips to each capability to help with user selection~
 
-### Release 0.7 == Google Home Integration
+### Release 0.7 == Google Home Integration - being tested under "development" branch.
 * ~[Branding] Website branding changed to Node-RED Smart Home~
 * ~[Branding] Logo created, updated across Alexa Skill and Google Home Skill~
-* [Branding] Change to nr-smarthome.cb-net.co.uk (inc SSL/ NGINX conf etc - leaving existing hostnames for Web API and MQTT in-play)
+* ~[Branding] Change to red.cb-net.co.uk (inc SSL/ NGINX conf etc - leaving existing hostnames for Web API and MQTT in-play)~
 * ~[Google Assistant] Enable use of **both** Alexa and Google Home services - high-level plan:~
     * ~MongoDB Schema  Changes:~
         * ~Google Home device data staging (**available via /admin/update-schema**):~
@@ -87,9 +87,7 @@ Key Feature in development: **Google Home Integration** - if you want access con
                 * ~Modify getstate, setstate, device creation to use new elements~
                 * ~Create new element attributes.sceneReversible(boolean)~
                 * ~Add attribute element "translation" for Google Home and Alexa~
-        * Account:
-            * Create new "gAccountLinked" (boolean) element
-    * API Add new routers for
+    * ~API Add new routers for~
         * ~SYNC~
             * ~Add ReplaceCapability function to translate stored capabilities for Google Home:~
                 * ~PowerController >> action.devices.traits.OnOff~
@@ -105,9 +103,14 @@ Key Feature in development: **Google Home Integration** - if you want access con
                 * ~THERMOSTAT >> action.devices.types.THERMOSTAT~
         * ~EXEC~
         * ~QUERY~
-        * DISCONNECT (disable account/ state updates - use gAccountLinked)
+        * ~DISCONNECT~
 
-### Release 0.8++++
+### Release 0.8 - currently being tested under "modular" branch.
+* ~[Web API] Change service to modular architecture, based on express.router to better divide up code. Single monolithic index.js is too difficult to maintain~
+
+
+
+### Release 0.9++++
 * [Google Home] add Traits
         * Mode
         * FanSpeed
