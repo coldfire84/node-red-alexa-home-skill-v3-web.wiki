@@ -1,11 +1,7 @@
 Feature development list / progress as below.
 
 ***
-Key Feature in development: **Google Home Integration** - if you want access contact me via node-red@cb-net.co.uk
-* ~SYNC~ (complete)
-* ~QUERY~ (complete)
-* ~EXEC (complete)~
-* DISCONNECT (WIP)
+**Google Home Integration now complete, testing underway** - if you want access contact me via node-red@cb-net.co.uk
 ***
 
 ## Release Plan
