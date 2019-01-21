@@ -54,6 +54,7 @@ This project is based **extensively** on Ben Hardill's Alexa Smart Home API v2 p
 With the main changes being:
 * Google Assistant support, alongside Alexa
 * State Reporting within the Alexa App/ Google Home App itself (see screenshots above for examples)
+* Modular NodeJS architecture
 * Upgrade to Alexa Home Skill "API v3" (enables Play, Pause, Stop, Volume etc. control)
 * Web app/ site upgrade to Bootstrap v4 (with *minor* UI changes)
 * All NodeJS web-app pre-reqs being upgraded to vCurrent (at time of publication)
