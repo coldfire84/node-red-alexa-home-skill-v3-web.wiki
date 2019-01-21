@@ -29,7 +29,7 @@
 * [Response Nodes](#response-nodes)
 
 ## Install Node-RED Nodes
-Install the [Alexa Smart Home Nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) by either:
+Install the [Node-RED Smart Home Nodes](https://www.npmjs.com/package/node-red-contrib-alexa-smart-home) by either:
 * Using the command: ```npm i node-red-contrib-alexa-smart-home```
 * Using the palette look for "node-red-contrib-alexa-smart-home"
 
