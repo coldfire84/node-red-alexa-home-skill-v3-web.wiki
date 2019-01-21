@@ -1,5 +1,5 @@
 ## Contents
-* [Install Node-RED Nodes](#install-nodes)
+* [Install Node-RED Nodes](#install-node-red-nodes)
 * [Basic Configuration](#basic-configuration)
 * [Concept Flow](#concept-flow)
     * [Auto-Acknowledge](#auto-acknowledge)
@@ -69,6 +69,8 @@ Command Function Node output will need to match the node outputs listed below in
 
 ## Default Node Outputs
 Output varies based upon capability, as below, use these outputs to control your MQTT publishing, HTTP(S), Yamaha AVR nodes etc. 
+
+Note that Node output is **the same** for both Alexa and Google Home initiated commands.
 
 **It is highly likely you'll need to "massage" the output to fit your flow/ target endpoint.**
 
