@@ -7,6 +7,8 @@ You can donate towards the running costs of the hosted service:
 To get up and running you need to complete the following actions - **note I currently need your email address to add access to the skill, this is simply because the skill is still in development.**
 
 ## Service Hostnames are Changing
+You need to ensure that un-link and re-link your Amazon Account if you used the service prior to 20/01/2019.
+
 Please ensure your Node-RED nodes are configured to use the following hostnames for Web API and MQTT:
   * **MQTT hostname**: mq-red.cb-net.co.uk
   * **Web API hostname**: red.cb-net.co.uk
