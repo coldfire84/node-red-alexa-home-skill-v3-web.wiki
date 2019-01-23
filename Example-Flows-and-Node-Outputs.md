@@ -436,7 +436,7 @@ msg : {
 }
 ```
 ## State Reporting
-> If you are only using Alexa to control your devices then the default and state nodes alone are sufficient.
+> If you are only using Alexa or Google Home to control your devices, i.e. there are no physical buttons/ interactions, then a simple flow taht includes a "default" and "state" node is sufficient.
 
 If the device you are controlling has buttons/ a remote control or another interface to control it you will need to find out how to capture those state changes and feed them into the state node. Every automation / endpoint is different, but I have included some examples below.
 
