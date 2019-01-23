@@ -489,23 +489,24 @@ msg {
 }
 ```
 ### Capabilities that Support State
-|Capability|Alexa App State Supported|
-|---|---|
-|BrightnessController|YES|
-|ChannelController|NO|
-|ColorController|YES|
-|ColorTemperatureController|YES|
-|InputController|NO|
-|LockController|YES|
-|PercentageController|YES|
-|PlaybackController|NO|
-|PowerController|YES|
-|SceneController|NO|
-|Speaker|YES|
-|StepSpeaker|NO|
-|TemperatureSensor|YES|
-|ThermostatController|YES|
+|Capability|Alexa App| Google Home|
+|---|---|---|
+|BrightnessController|YES|YES|
+|ChannelController|NO|N/A|
+|ColorController|YES|YES*|
+|ColorTemperatureController|YES|YES*|
+|InputController|NO|N/A|
+|LockController|YES|N/A|
+|PercentageController|YES|N/A|
+|PlaybackController|NO|N/A|
+|PowerController|YES|YES|
+|SceneController|NO|NO|
+|Speaker|YES|N/A|
+|StepSpeaker|NO|N/A|
+|TemperatureSensor|YES|N/A|
+|ThermostatController|YES|YES|
 
+* Google Home support for these states is platform specific (namely, and ironically, iOS support these states)
 See [here](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/State-Reporting) for more information on generating state data.
 
 ## Example Flows
