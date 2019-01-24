@@ -13,13 +13,13 @@ Assuming you have already configured flows (that include the State node) for you
 |Smart Bulb w/ Colour Temperature | PowerController, ColourTemperatureController | On/ Off and Colour Temperature | Alexa, turn on \<device name\>, Alexa, set \<device name\> to warm white|
 |Thermostat | ThermostatController | Temperature, Thermostat Mode | Alexa, set \<device name\> to 22 degrees |
 
-## Troubleshooting State in Alexa App
-If you fail to generate all of the required state data the Alexa App will report "device is not responding" or similar errors.
+## Troubleshooting State in Smart Home App
+If you fail to generate all of the required state data the Alexa and Google Home apps will report "device is/ not responding" or similar errors.
 
 To resolve this:
 1. Confirm you have enabled state reporting
 2. Review the capabilities you have enabled for the device
-3. Ensure you have generated state data for **all** of the enabled capabilities
+3. Ensure you have generated state data for enabled capabilities, by executing commands
 
 Still not working? [Raise an issue.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/issues)
 
