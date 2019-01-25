@@ -1,6 +1,7 @@
 ## Contents
 * [Install Node-RED Nodes](#install-node-red-nodes)
 * [Basic Configuration](#basic-configuration)
+* [Google Home vs Alexa](#google-home-vs-alexa)
 * [Concept Flow](#concept-flow)
     * [Start Simple](#start-simple)
     * [Auto-Acknowledge](#auto-acknowledge)
@@ -40,6 +41,11 @@ On creating your first flow you'll need to define a configuration for the bridge
  * **Web API hostname**: red.cb-net.co.uk
 
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
+
+## Google Home vs Alexa
+Not all capabilities are supported by Google Home, the device creation wizard highlights which capabilities/ traits are supported. To remove the need to define Google or Alexa-specific devices the API itself will automatically only expose a devices' supported capabilities/ actions to Google Home.
+
+Flow message output is **the same** irrespective of whether you interact with the service using Alexa or Google Home. The API was engineered this way in order to avoid the need to re-engineer Flows/ create separate flows for both Alexa and Google Home command processing.
 
 ## Concept Flow
 Refer to [this table](#capabilities-that-support-state) for capabilities that support state
