@@ -1,3 +1,9 @@
+## This Section Needs Refreshing
+**Following release of GHome API this section is due an overhaul.**
+
+***
+
+
 ### AWS Lambda Function Changes
 Extend command directive to include new namespace, look for:
 ```
