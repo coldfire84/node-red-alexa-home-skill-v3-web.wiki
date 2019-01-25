@@ -2,6 +2,7 @@
 * [Install Node-RED Nodes](#install-node-red-nodes)
 * [Basic Configuration](#basic-configuration)
 * [Concept Flow](#concept-flow)
+    * [Start Simple](#start-simple)
     * [Auto-Acknowledge](#auto-acknowledge)
     * [With Response Node](#with-response-node)
 * [Default Node Outputs](#default-node-outputs)
@@ -42,6 +43,8 @@ If you are hosting your own, then be sure to set the correct Web API and MQTT ho
 
 ## Concept Flow
 Refer to [this table](#capabilities-that-support-state) for capabilities that support state
+### Start Simple
+If you are only planning to use voice control you only need a default and a state node. This is a good starting point for any flow, you can then extend the flow to enable external state updates, or to perform other functions as outlined below.
 
 ### Auto-Acknowledge
 Essentially, to use this Node-RED <> Alexa bridge your flows will require:
