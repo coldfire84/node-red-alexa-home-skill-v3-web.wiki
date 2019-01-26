@@ -45,7 +45,7 @@ Note there are 3 component parts to this service:
 
 At present this skill is pre-production, but I can extend it to you (alternatively deploy the component parts!).
 
-This project is based **extensively** on Ben Hardill's Alexa Smart Home API v2 project:
+This project is forked from Ben Hardill's Alexa Smart Home API v2 project:
 * https://github.com/hardillb/node-red-alexa-home-skill-web
 * https://github.com/hardillb/node-red-alexa-home-skill-lambda
 * https://github.com/hardillb/node-red-alexa-home-skill-web
