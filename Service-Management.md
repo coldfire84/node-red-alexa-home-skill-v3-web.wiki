@@ -125,3 +125,16 @@ db.changeUserPassword("<username>", "<new password>")
 use admin
 db.dropUser("mqtt-user")
 ```
+
+### Reset Users OAuth
+```
+db.grantcodes.find({user: ObjectId("<id>"), application: ObjectId("<id>") })
+db.grantcodes.deleteOne({user: ObjectId("<id>"), application: ObjectId("<id>") })
+
+db.refreshtokens.find({user: ObjectId("<id>"), application: ObjectId("<id>") })
+db.refreshtokens.deletOne({user: ObjectId("<id>"), application: ObjectId("<id>")})
+
+db.accesstokens.find({user: ObjectId("<id>"), application: ObjectId("<id>")})
+db.accesstokens.deleteMany({user: ObjectId("<id>"), application: ObjectId("<id>")})
+```
+
