@@ -28,9 +28,9 @@ Collections under Mongodb users database:
 |applications|Contains OAuth Service definitions|
 |counters||
 |devices|Contains all user devices|
-|grantcodes||
+|grantcodes|Contains service-generated OAuth2 grant codes|
 |lostpasswords|Contains one-time link-codes for use password resets|
-|refreshtokens||
+|refreshtokens|Contains service-generated OAuth2 refresh tokens|
 |topics|Contains user MQTT topics used with mosquitto-auth-plug|
 
 \* *Username/ email address and salted/ hashed password.*
