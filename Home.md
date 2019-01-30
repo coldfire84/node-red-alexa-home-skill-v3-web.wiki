@@ -12,6 +12,8 @@ Using the hosted instance and want to support ongoing hosting costs/ want to sup
 
 **All interfaces/ capabilities are supported by Alexa whereas only a sub-set are supported by Google Assistant.**
 
+> **Note that there are restrictions based on region/ locale, [Amazon publish and update their region-specific restrictions here.](https://developer.amazon.com/it/docs/device-apis/list-of-interfaces.html)**
+
 The API manages supported devices for you via respective smart home device discovery requests, as a result Node-RED payloads are the same for both Alexa and Google Assistant.
 
 |Alexa Interface|Google Trait|Supported Controls|Example Usage|Useful Links|
