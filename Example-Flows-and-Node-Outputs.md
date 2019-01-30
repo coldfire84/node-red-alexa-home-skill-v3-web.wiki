@@ -1,6 +1,7 @@
 ## Contents
 * [Install Node-RED Nodes](#install-node-red-nodes)
 * [Basic Configuration](#basic-configuration)
+* [Account Linking](#account-linking)
 * [Google Home vs Alexa](#google-home-vs-alexa)
 * [Concept Flow](#concept-flow)
     * [Start Simple](#start-simple)
@@ -41,6 +42,9 @@ On creating your first flow you'll need to define a configuration for the bridge
  * **Web API hostname**: red.cb-net.co.uk
 
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
+
+## Account Linking
+You'll need to link your Amazon and/ or Google account with your bridge account in order to control the devices ytou define. Follow [these instructions](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Use-the-Hosted-Instance) to complete this steo.
 
 ## Google Home vs Alexa
 > **Note that there are restrictions based on region/ locale, [Amazon publish and update their region-specific restrictions here.](https://developer.amazon.com/it/docs/device-apis/list-of-interfaces.html)**
