@@ -43,6 +43,8 @@ On creating your first flow you'll need to define a configuration for the bridge
 If you are hosting your own, then be sure to set the correct Web API and MQTT host names.
 
 ## Google Home vs Alexa
+> **Note that there are restrictions based on region/ locale, [Amazon publish and update their region-specific restrictions here.](https://developer.amazon.com/it/docs/device-apis/list-of-interfaces.html)**
+
 Not all capabilities are supported by Google Home, the device creation wizard highlights which capabilities/ traits are supported. To remove the need to define Google or Alexa-specific devices the API itself will automatically only expose a devices' supported capabilities/ actions to Google Home. You can see a [comparison between the two services here](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki#features).
 
 Flow message output is **the same** irrespective of whether you interact with the service using Alexa or Google Home. The API was engineered this way in order to avoid the need to re-engineer Flows/ create separate flows for both Alexa and Google Home command processing.
