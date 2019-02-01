@@ -495,7 +495,7 @@ msg {
             "power": "ON" || "OFF",
             "temperature": number,
             "thermostatMode": "HEAT" || "COOL",
-            "thermostatSetPoint" : number,
+            "targetSetPoint" : number,
             "targetSetpointDelta": number,
             "volume": number,
             "volumeDelta": number
