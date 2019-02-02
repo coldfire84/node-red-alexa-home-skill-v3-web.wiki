@@ -25,6 +25,9 @@ Collections under Mongodb users database:
 |--------|---------|
 |accesstokens|Contains short-lived (10 mins) OAuth2 access-tokens|
 |accounts|Contains all user account information*|
+|alexaauthgrantcodes|Grant codes for Alexa Authorization/ Async state updates|
+|alexaauthrefreshtokens|Refresh Tokens for Alexa Authorization/ Async state updates|
+|alexaauthaccesstokens|Access Tokens for Alexa Authorization/ Async state updates|
 |applications|Contains OAuth Service definitions|
 |counters||
 |devices|Contains all user devices|
