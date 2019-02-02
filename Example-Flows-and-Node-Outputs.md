@@ -477,6 +477,8 @@ Message msg.state.playback can be one of: "Play", "Pause", "Stop", "FastForward"
 
 Where "||" is listed this implies "OR" - do not include this in your state responses, they will be dropped.
 
+> Finally, **ensure you use the correct object type in your state updates.** For example, where a numerical range or 'number' is specified below ensure you do not supply a string!
+
 ```
 msg {
     acknowledge: true,
