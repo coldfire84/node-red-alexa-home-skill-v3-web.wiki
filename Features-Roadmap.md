@@ -108,17 +108,16 @@ Feature development list / progress as below.
     * ~Review performance impact~
 * ~[Google Home] Add support for Async State Updates~
 * ~[Alexa] Add support for Async state updates/ Alexa Authorization~
+* ~[Service Management] maintenance functions for:~
+    * ~AccessToken cleanup (handled via TTL index)~
+    * ~MongoDB Sessions (not needed)~
 
 ### Release 0.9++++
 * [Google Home] add Traits
         * Mode
         * FanSpeed
-
 * [Service Management] New Timer for maintenance functions
-    * AccessToken cleanup
-    * ~MongoDB Sessions (not needed)~
     * MongoDB backup
-
 * [Response/ State Node] Review possibility to merge
     * [State] ? move to conf node and offer checkbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
