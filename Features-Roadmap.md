@@ -104,13 +104,13 @@ Feature development list / progress as below.
 ### Release 0.8 - currently being tested under "modular" branch.
 * ~[Web API] Change service to modular architecture, based on express.router to better divide up code. Single monolithic index.js is too difficult to maintain~
 * ~[Google Home] add 'roomHint' (string) attribute/ text box on device creation to populate~
-* ~[Command API] Consider move of JSON response construction to NodeJS instance as opposed to Lambda~
-    * ~Review performance impact~
+* ~[Command API] Moved response construction to NodeJS instance as opposed to Lambda~
 * ~[Google Home] Add support for Async State Updates~
-* ~[Alexa] Add support for Async state updates/ Alexa Authorization~
+* ~[Alexa] Add support for Async state updates/ Alexa Authorization directive~
 * ~[Service Management] maintenance functions for:~
     * ~AccessToken cleanup (handled via TTL index)~
     * ~MongoDB Sessions (not needed)~
+* ~[Logging] Introduced Cludwatch support for logs~
 
 ### Release 0.9++++
 * [Google Home] add Traits
