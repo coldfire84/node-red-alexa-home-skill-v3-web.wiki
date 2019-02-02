@@ -84,6 +84,12 @@ mosquitto_sub -h <mqtt-server> --username '<username>' --pw '<password>' -t comm
 
 ## Databases
 ### Cleanup OAUTH2 Access Tokens
+This is **automated** using a [MongoDB TTL index](https://docs.mongodb.com/manual/tutorial/expire-data/#expire-data-from-collections-by-setting-ttl).
+```
+db.accesstokens.createIndex( { "expires": 1 }, { expireAfterSeconds: 0 } )
+```
+#### Manual Cleanup
+To manually remove access tokens follow the stpes below
 ```
 db.accesstokens.deleteMany({
 	"expires" : {
