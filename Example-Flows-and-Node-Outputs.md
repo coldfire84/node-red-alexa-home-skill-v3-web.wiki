@@ -58,6 +58,8 @@ Refer to [this table](#capabilities-that-support-state) for capabilities that su
 ### Start Simple
 If you are only planning to use voice control you only need a default and a state node. This is a good starting point for any flow, you can then extend the flow to enable external state updates, or to perform other functions as outlined below.
 
+**You should only include a single default and state node per device.**
+
 ### Auto-Acknowledge
 Essentially, to use this Node-RED <> Alexa bridge your flows will require:
 * An "alexa-smart-home-v3" node
