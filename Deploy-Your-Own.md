@@ -177,6 +177,11 @@ export MAIL_SERVER=<hostname/IP>
 export MAIL_USER=<username>
 export MAIL_PASSWORD=<password>
 export GOOGLE_ANALYTICS_TID=<Google Analytics ID, i.e. UA-XXXXXXXXX)
+export COOKIE_SECRET=<secret used for HTTPS cookies>
+export ALEXA_CLIENTID=<skill send events client id>
+export ALEXA_CLIENTSECRET=<skill send events client secret>
+export HOMEGRAPH_APIKEY=<Google Home Graph API Key>
+export GHOMEJWT='<JSON JWT for Home Graph API>'
 
 sudo docker create \
 --name nr-alexav3-webb \
@@ -195,6 +200,12 @@ sudo docker create \
 -e MAIL_USER=$MAIL_USER \
 -e MAIL_PASSWORD=$MAIL_PASSWORD \
 -e GOOGLE_ANALYTICS_TID=$GOOGLE_ANALYTICS_TID \
+-e COOKIE_SECRET=$COOKIE_SECRET \
+-e ALEXA_CLIENTID=$ALEXA_CLIENTID \
+-e ALEXA_CLIENTSECRET=$ALEXA_CLIENTSECRET \
+-e HOMEGRAPH_APIKEY=$HOMEGRAPH_APIKEY \
+-e "GHOMEJWT=$GHOMEJWT" \
+--restart always \
 coldfire84/nr-alexav3-web:latest
 ```
 Note it is assumed this web-app will be reverse proxied, i.e. HTTPS (NGINX) ---> 3000 (NodeJS)
