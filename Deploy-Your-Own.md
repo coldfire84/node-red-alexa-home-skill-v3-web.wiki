@@ -321,3 +321,20 @@ WEB_API_HOSTNAME : set this to your web API hostname, i.e. "nr-alexav3.cb-net.co
 Decide where you'll host this web service, you'll need to open:
 * Internet > TCP port 443 : HTTPS
 * Internet > TCP port 8338 : MQTTS
+
+
+## Configure Cloudwatch Logs
+### Create a Identity/ Group
+* Add a user: node-red-logger
+* Add a group: grp-node-red-log
+* Assign 'AmazonAPIGatewayPushToCloudWatchLogs' managed policy to the group.
+
+### Generate and Save API Key/ Secret
+Create a file that you can pass-through to docker container as ``/root/.aws/credentials```
+
+This file should contain:
+```
+[default]
+aws_access_key_id = <YOUR_ACCESS_KEY_ID>
+aws_secret_access_key = <YOUR_SECRET_ACCESS_KEY>
+```
