@@ -19,7 +19,7 @@ The API manages supported devices for you via respective smart home device disco
 |Alexa Interface|Google Trait|Supported Controls|Example Usage|Useful Links|
 |--------|----------|----------|-------------|-------------|
 |Brightness Control|Brightness|0-100%, increase, reduce, dim|MQTT Out|Any MQTT-enabled bulb/ smart light|
-|Channel Control|Not Supported| Any number or name, i.e. 101, BBC 1, Channel 4|HTTP Out|Any HTTP-enabled endpoint|
+|Channel Control|Experimental (number only)| Any number or name, i.e. 101, BBC 1, Channel 4|HTTP Out|Any HTTP-enabled endpoint|
 |Color Control|ColorSetting|Red, Green, Blue, Purple, Yellow etc.|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Color Temperature Control|ColorSetting|Warm, Warm White, Incandescent, Soft White, White, Daylight, Daylight White, Cool, Cool White***|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Input Control|Not Supported|HDMI1, HDMI2, HDMI3, HDMI4, phono, audio1, audio2 and "chromecast"|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
