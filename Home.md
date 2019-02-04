@@ -23,7 +23,7 @@ The API manages supported devices for you via respective smart home device disco
 |Color Control|ColorSetting|Red, Green, Blue, Purple, Yellow etc.|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Color Temperature Control|ColorSetting|Warm, Warm White, Incandescent, Soft White, White, Daylight, Daylight White, Cool, Cool White***|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Input Control|Not Supported|HDMI1, HDMI2, HDMI3, HDMI4, phono, audio1, audio2 and "chromecast"|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
-|Lock Control|Not Supported|Lock, Unlock|MQTT Out|Any MQTT connected Lock|
+|Lock Control|Experimental|Lock, Unlock|MQTT Out|Any MQTT connected Lock|
 |Playback Control|Experimental|Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous|Kodi RPC|Http Response Node with [Kodi RPC Commands](https://kodi.wiki/view/JSON-RPC_API/Examples)|
 |Percentage Controller|Not Supported|0-100%, increase %, decrease %|HTTP Out, MQTT Out|Fans, AC Unit|
 |Power Control|OnOff|On, Off|MQTT Out|Any MQTT-enabled switch, Socket etc|
