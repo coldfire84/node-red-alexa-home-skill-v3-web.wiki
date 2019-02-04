@@ -110,7 +110,9 @@ Feature development list / progress as below.
 * ~[Service Management] maintenance functions for:~
     * ~AccessToken cleanup (handled via TTL index)~
     * ~MongoDB Sessions (not needed)~
-* ~[Logging] Introduced Cludwatch support for logs~
+* ~[Logging] Introduced Cloudwatch support for logs~
+* ~[Google Home] add support for mediaState trait (Alexa equiv. PlaybackController) / TV device type (experimental)~
+* ~[Google Home] add support for volume trait (Alexa equiv. Speaker)/ Speaker device type (experimental)~
 
 ### Release 0.9++++
 * [Google Home] add Traits
