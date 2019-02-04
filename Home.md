@@ -24,11 +24,11 @@ The API manages supported devices for you via respective smart home device disco
 |Color Temperature Control|ColorSetting|Warm, Warm White, Incandescent, Soft White, White, Daylight, Daylight White, Cool, Cool White***|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Input Control|Not Supported|HDMI1, HDMI2, HDMI3, HDMI4, phono, audio1, audio2 and "chromecast"|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
 |Lock Control|Not Supported|Lock, Unlock|MQTT Out|Any MQTT connected Lock|
-|Playback Control|Not Supported|Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous|Kodi RPC|Http Response Node with [Kodi RPC Commands](https://kodi.wiki/view/JSON-RPC_API/Examples)|
+|Playback Control|Experimental|Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous|Kodi RPC|Http Response Node with [Kodi RPC Commands](https://kodi.wiki/view/JSON-RPC_API/Examples)|
 |Percentage Controller|Not Supported|0-100%, increase %, decrease %|HTTP Out, MQTT Out|Fans, AC Unit|
 |Power Control|OnOff|On, Off|MQTT Out|Any MQTT-enabled switch, Socket etc|
 |Scene Control|Scene|Turn On|Multiple|String together a number of nodes for your scene, i.e. lighting, TV on, ACR on|
-|Speaker|Not Supported|+/- volume, set to specific number, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
+|Speaker|Experimental|+/- volume, set to specific number, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
 |Speaker (Step)|Not Supported|+/- volume, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
 |Temperature Sensor|Not Supported|No commands|N/A|View/ query temperature in any room by voice or Alexa App|
 |Thermostats Control (Single setpoint only)|TemperatureSetting|Set specific temp**, increase/ decrease|MQTT Out|Any MQTT connected thermostat/HVAC|
