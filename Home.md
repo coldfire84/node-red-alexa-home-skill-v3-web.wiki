@@ -29,7 +29,7 @@ The API manages supported devices for you via respective smart home device disco
 |Power Control|OnOff|On, Off|MQTT Out|Any MQTT-enabled switch, Socket etc|
 |Scene Control|Scene|Turn On|Multiple|String together a number of nodes for your scene, i.e. lighting, TV on, ACR on|
 |Speaker|Experimental|+/- volume, set to specific number, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
-|Speaker (Step)|Not Supported|+/- volume, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
+|Speaker (Step)|Not Supported (use Speaker)|+/- volume, mute|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
 |Temperature Sensor|Not Supported|No commands|N/A|View/ query temperature in any room by voice or Alexa App|
 |Thermostats Control (Single setpoint only)|TemperatureSetting|Set specific temp**, increase/ decrease|MQTT Out|Any MQTT connected thermostat/HVAC|
 
