@@ -138,7 +138,8 @@ Add handler new state objects, plus review whether there is any validation you n
 if (payload.state.hasOwnProperty('brightness')) {dev.state.brightness = payload.state.brightness};
 ```
 
-
+Below this line ignore
+---
 
 ### Web Service Changes
 
