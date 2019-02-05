@@ -4,24 +4,141 @@
 ***
 
 
+## State Data Model
+Consider what state object the device will store, see devices.js model for information on current state elements, at time of writing this is as-is:
+```
+// attributes : {
+//     colorModel: String,
+//     colorTemperatureRange: {
+//         temperatureMinK: Number,
+//         temperatureMaxK: Number
+//     },
+//     temperatureRange: {
+//         temperatureMin: Number,
+//         temperatureMax: Number,    
+//     },
+//     temperatureScale: String,
+//     thermostatModes: [],
+//     availableModes: Schema.Types.Mixed,
+//     availableToggles: Schema.Types.Mixed,
+//     availableFanSpeeds: Schema.Types.Mixed,
+//     sceneReversible: Boolean,
+//     roomHint: String,
+//     require2FA: boolean,
+//     type2FA: String,
+//     pin: String
+// }
+```
+
+## Alexa Specific
+### alexa.js
+Modify replaceCapability function to return correct format discovery response for new capability:
+```
+// BrightnessController
+if(capability == "BrightnessController")  {
+	return {
+			"type": "AlexaInterface",
+			"interface": "Alexa.BrightnessController",
+			"version": "3",
+			"properties": {
+				"supported": [{
+					"name": "brightness"
+				}],
+				"proactivelyReported": reportState,
+				"retrievable": reportState
+			}
+		};
+}
+```
+
+### alexa-func.js
+Add state handler to queryDeviceState function, for example:
+```
+case "BrightnessController":
+	// Return brightness percentage
+	if (deviceJSON.state.hasOwnProperty('brightness') && deviceJSON.state.hasOwnProperty('time')) {
+		properties.push({
+				"namespace": "Alexa.BrightnessController",
+				"name": "brightness",
+				"value": deviceJSON.state.brightness,
+				"timeOfSample": deviceJSON.state.time,
+				"uncertaintyInMilliseconds": 1000
+			});
+	}
+	break;
+```
 ### AWS Lambda Function Changes
 Extend command directive to include new namespace, look for:
 ```
 // Device-specific directives
 ```
-Consider if there is any pre-evaluation you want to take place, such as comparing current vs new temperature, look for:
+## Web Interface Specific
+
+### device-modal.js
+Add new Interface/ Capability option, for example:
 ```
-// Pre-evaluation checks
+<div class="form-check">
+	<input title="Brightness Control" type="checkbox" class="form-check-input" name="capabilities" id="BrightnessController" value="BrightnessController">
+	<label class="form-check-label" for="BrightnessController"> 
+		<a data-toggle="tooltip" data-placement="right" title="Set percentage, increase, decrease, dim">Brightness <img class="octicon octicon-question" src="octicons/question.svg"></img></a>  
+	</label>
+	<br />
+</div>
 ```
-Modify the discover function to return the correct JSON code, as-per the Amazon specification, look for:
+
+### devices.ejs
+Modify existing device type or add a new one, with necessary validation to enable/ disable interface/ capability. Edit/ augment the checkCapability function, for example:
 ```
-// Discover Function
+else if (type.id== "LIGHT" && type.checked &&  !$('#OTHER').prop('checked')) {
+	$('#simpleOptions').show();
+	$('#ReportState').prop('checked', true);
+	$('#stateReporting').show(); 
+	$("#PowerController").prop('checked',true);
+	//$('#validRangeOptions').show();
+	$('input[name=appType]').each(function(index){if ($(this).attr("id") != "LIGHT") {$('input[id^='+$(this).attr("id")+']').prop("checked", false)}});
+	$('input[name=capabilities]').each(function(index){
+		if ($(this).attr("id") != "PowerController" && $(this).attr("id") != "BrightnessController" && $(this).attr("id") != "ColorController" && $(this).attr("id") != "ColorTemperatureController"){
+			$('input[id^='+$(this).attr("id")+']').prop("checked", false);
+			$('input[id^='+$(this).attr("id")+']').attr("disabled", "disabled");
+		}
+		else {
+			if ($(this).attr("id") == "PowerController"){$('input[id^='+$(this).attr("id")+']').prop("checked", true)}
+			else {$('input[id^='+$(this).attr("id")+']').prop("checked", false)}
+			$('input[id^='+$(this).attr("id")+']').removeAttr("disabled"); 
+		}
+	});
+}
 ```
-Modify the command function to return the correct JSON code, as-per the Amazon specification, look for:
+You also need to consider whether further validation is required on this capability (i.e. are new modal elements used), workout the show/ hide logic and apply to:
+* clearDevice function
+* edit function
+
+Modify generateState function to create dummy state on new device:
 ```
-// Command Function
+case "BrightnessController":
+	dummyState.brightness = 75;
+	break;
 ```
-Update Lambda code/ save on AWS.
+
+Modify generateState function to  create dummy state on edit existing device:
+```
+case "BrightnessController":
+		if (deviceState.hasOwnProperty('brightness')) {
+			if (typeof deviceState.brightness == 'number' && (deviceState.brightness >= 0 || deviceState.brightness <= 100)) {
+				dummyState.brightness = deviceState.brightness;
+			}
+		}
+		else {dummyState.brightness = 75}
+		break;
+```
+## State API
+### state.js
+Add handler new state objects, plus review whether there is any validation you need to do for a delta payload (range controller, thermostat and percentage use a delta payload for any "Adjust" command. For example:
+```
+if (payload.state.hasOwnProperty('brightness')) {dev.state.brightness = payload.state.brightness};
+```
+
+
 
 ### Web Service Changes
 
