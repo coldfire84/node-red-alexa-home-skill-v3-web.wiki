@@ -113,6 +113,7 @@ Feature development list / progress as below.
 * ~[Logging] Introduced Cloudwatch support for logs~
 * ~[Google Home] add support for mediaState trait (Alexa equiv. PlaybackController) / TV device type (experimental)~
 * ~[Google Home] add support for volume trait (Alexa equiv. Speaker)/ Speaker device type (experimental)~
+* ~[Google Home] add 2FA (PIN) check to Smart Lock device type (optional)~
 
 ### Release 0.9++++
 * [Google Home] add Traits
