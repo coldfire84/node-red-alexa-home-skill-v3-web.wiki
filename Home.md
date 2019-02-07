@@ -53,8 +53,7 @@ This project is forked from Ben Hardill's Alexa Smart Home API v2 project:
 * https://github.com/hardillb/node-red-alexa-home-skill-web
 
 With the main changes being:
-* Google Assistant support, alongside Alexa
-  * Async state reporting to Google HomeGraph
+* Addition of Google Assistant support, working alongside Alexa
 * State Reporting within the Alexa App/ Google Home App itself (see screenshots above for examples)
 * "Modular" NodeJS service architecture
 * Upgraded to Alexa Home Skill "API v3" (enables Play, Pause, Stop, Volume etc. control)
