@@ -1,7 +1,7 @@
 ![Banner Image](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/raw/01c947cb1fd904d5490a6c5a24b63799139f549e/static/images/banner.png)
 
 A device bridge for use between **Alexa**, **Google Home** and Node-Red.
-* **Alexa Skill status**: ```development (support case raised with Amazon ref state polling frequency)```
+* **Alexa Skill status**: ```submitted/ under review```
 * **Google Home status**: ```submitted/ under review```
 
 Using the hosted instance and want to support ongoing hosting costs/ want to support the ongoing development project, donate:
