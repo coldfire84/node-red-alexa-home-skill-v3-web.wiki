@@ -43,7 +43,7 @@ You'll need to use the latest [node-red-contrib](https://www.npmjs.com/package/n
     * Open Alexa App
     * Browse to Skills and Games
     * Under "Your Skills" move the carousel along to "Dev" / or where it shows "Enabled" hit the down arrow and select "Dev" - you should find the "Node-RED Smart Home Control" skill listed there
-    * Can't find an email from Amazon with your invite? [Use this link on your mobile device.](https://skills-store.amazon.com/deeplink/tvt/dda8f0e01b0be96d5a855b537a2c80ca195471b2c09b2f94d8edcd64d7a897cd28f27739049ed2496d703aa35cf7ca81232719b985489646cc01afa61beb82e6bb0f3d5848260d39e8193ebcece33a23f4ef03230a030e56022596000624b4c24856b2f3319bb575a63098af52df9aca)
+    * Can't find an email from Amazon with your invite? [Use this link on your mobile device.](https://skills-store.amazon.com/deeplink/tvt/c1ade4129f301c80a6fc9a7499108ee0fe70b1b3a2a592870720eb4ae76b93fea1008d1190f3e85e7151c24f8f8f07eb735e28e7005be345da956487a7c68b324bd7f55b8a851b9489ea8e909b6018d9c902dd2ff69a65079f78e1669f846a570ba8ae4059d0048ba5d67af658f9f8bf)
 2. [Create an account on the Node-RED bridge](https://red.cb-net.co.uk/newuser)
 3. Link the skill with your Amazon account via the Alexa App
 4. [Define devices on the Node-RED bridge](https://red.cb-net.co.uk/devices)
