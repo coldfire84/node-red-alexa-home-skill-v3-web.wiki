@@ -185,7 +185,7 @@ export HOMEGRAPH_APIKEY=<Google Home Graph API Key>
 export GHOMEJWT='<JSON JWT for Home Graph API>'
 
 sudo docker create \
---name nr-alexav3-webb \
+--name nr-alexav3-web \
 -p 3000:3000 \
 -v /var/docker/ssl:/etc/letsencrypt \
 -e WEB_HOSTNAME=$WEB_HOSTNAME \
