@@ -66,7 +66,7 @@ sudo docker create \
 -v /var/docker/backup:/backup/ \
 mongo
 
-sudo docker start mongod
+sudo docker start mongodb
 ```
 
 On first launch the init script should run, creating all of the required MongoDB users, as [outlined above.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/README.md#service-accounts)
@@ -116,6 +116,7 @@ A [custom mosquitto/ mosquitto-auth-plug container](https://hub.docker.com/r/col
 ```
 sudo mkdir -p /var/docker/mosquitto/config/conf.d
 sudo mkdir -p /var/docker/mosquitto/data
+sudo mkdir -p /var/docker/mosquitto/log
 sudo chown 101:root /var/docker/mosquitto/log/
 sudo chown 101:root /var/docker/mosquitto/data/
 
@@ -331,7 +332,7 @@ WEB_API_HOSTNAME : set this to your web API hostname, i.e. "nr-alexav3.cb-net.co
 ## Firewall Configuration
 Decide where you'll host this web service, you'll need to open:
 * Internet > TCP port 443 : HTTPS
-* Internet > TCP port 8338 : MQTTS
+* Internet > TCP port 8883 : MQTTS
 
 
 ## Configure Cloudwatch Logs
