@@ -18,7 +18,7 @@ You can donate towards the ongoing development of this service:
 * [Configure Dynamic DNS](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#dynamic-dns)
 * [Create AWS Lambda Function](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#create-and-configure-lambda-function)
 * [Create Alexa Skill](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#create-and-configure-the-alexa-skill)
-* [Configurew OAuth](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#configure-web-service-oauth)
+* [Configure OAuth](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#configure-web-service-oauth)
 * [Firewall Configuration](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#firewall-configuration)
 
 ## Install Docker CE
