@@ -332,7 +332,7 @@ WEB_API_HOSTNAME : set this to your web API hostname, i.e. "nr-alexav3.cb-net.co
 ## Firewall Configuration
 Decide where you'll host this web service, you'll need to open:
 * Internet > TCP port 443 : HTTPS
-* Internet > TCP port 8883 : MQTTS
+* Internet > TCP port 8338 : MQTTS
 
 
 ## Configure Cloudwatch Logs
