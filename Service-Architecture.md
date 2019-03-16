@@ -51,7 +51,7 @@ MongoDB and Mosquitto container names are **critical** for deployment to be succ
 |nr-alexav3-web|Node.JS App|TCP 3000:3000|
 |nginx|NGINX Proxy|TCP 443:443, 80:80|
 
-\* *Note that 1883 is only available within hosting environment, 8338 is only available via Internet-based devices.
+\* *Note that 1883 is only available within hosting environment, 8883 is only available via Internet-based devices.
 
 ## Service Accounts
 Three MongoDB accounts are required for this service - these are all created using the scripts/ documentation below, do not create these accounts manually.
