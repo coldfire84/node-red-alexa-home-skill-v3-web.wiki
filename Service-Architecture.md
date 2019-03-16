@@ -46,7 +46,7 @@ MongoDB and Mosquitto container names are **critical** for deployment to be succ
 |Container Name|Service|Ports|
 |---|---|---|
 |mongodb|MongoDB Server|TCP 27017|
-|mosquitto|Mopsquitto Server|TCP 1883:1883*, 8338:8338|
+|mosquitto|Mopsquitto Server|TCP 1883:1883*, 8883:8883|
 |redis|Redis server|TCP 6379:6379|
 |nr-alexav3-web|Node.JS App|TCP 3000:3000|
 |nginx|NGINX Proxy|TCP 443:443, 80:80|
