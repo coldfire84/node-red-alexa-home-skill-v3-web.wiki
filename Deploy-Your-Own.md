@@ -58,6 +58,7 @@ sudo sed -i "s|<mqtt-password>|$MQTT_PASSWORD|g" mongodb-accounts.sh
 
 sudo docker create \
 --name mongodb -p 27017:27017 \
+--network nr-alexav3 \
 -e MONGO_INITDB_ROOT_USERNAME=$MONGO_ADMIN \
 -e MONGO_INITDB_ROOT_PASSWORD=$MONGO_PASSWORD \
 -v /var/docker/mongodb/docker-entrypoint-initdb.d/:/docker-entrypoint-initdb.d/ \
@@ -154,7 +155,7 @@ Redis server container is used by express-limiter.
 ```
 sudo mkdir -p /var/docker/redis/data
 sudo docker create --name redis \
---net nr-alexav3 \
+--network nr-alexav3 \
 -v /var/docker/redis/data:/data \
 --restart always \
 redis
@@ -186,6 +187,7 @@ export GHOMEJWT='<JSON JWT for Home Graph API>'
 
 sudo docker create \
 --name nr-alexav3-web \
+--network nr-alexav3 \
 -p 3000:3000 \
 -v /var/docker/ssl:/etc/letsencrypt \
 -e WEB_HOSTNAME=$WEB_HOSTNAME \
@@ -258,7 +260,7 @@ if [ ! -f /var/docker/ssl/dhparams.pem ]; then
     sudo openssl dhparam -out /var/docker/ssl/dhparams.pem 2048
 fi
 
-sudo docker create --net nr-alexav3 --name nginx -p 80:80 -p 443:443 \
+sudo docker create --network nr-alexav3 --name nginx -p 80:80 -p 443:443 \
 -v /var/docker/nginx/conf.d/:/etc/nginx/conf.d/ \
 -v /var/docker/nginx/stream_conf.d/:/etc/nginx/stream_conf.d/ \
 -v /var/docker/ssl:/etc/nginx/ssl/ \
@@ -324,7 +326,7 @@ WEB_API_HOSTNAME : set this to your web API hostname, i.e. "nr-alexav3.cb-net.co
 * Domain List: `<hostname used to publish web service>`
 
 ## Configure Web Service OAuth
-* Browse to https://`<hostname>` and login to the Web Service using the [credentials supplied in launching the Web App container via MONGO_USER and MONGO_PASSWORD](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/README.md#nodejs-webapp-container)
+* Browse to https://`<hostname>` and login to the Web Service using the [credentials supplied in launching the Web App container via MQTT_USER and MQTT_PASSWORD](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/README.md#nodejs-webapp-container)
 * Browse to https://`<hostname>`/admin/services, create a new service using the same numerical secret above
 
 ![OAuth Service definition](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/blob/master/static/images/oAuthSvc.png "Exmple OAuth Service")
