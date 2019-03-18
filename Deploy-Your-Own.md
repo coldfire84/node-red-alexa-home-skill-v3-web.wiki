@@ -118,8 +118,9 @@ A [custom mosquitto/ mosquitto-auth-plug container](https://hub.docker.com/r/col
 sudo mkdir -p /var/docker/mosquitto/config/conf.d
 sudo mkdir -p /var/docker/mosquitto/data
 sudo mkdir -p /var/docker/mosquitto/log
-sudo chown 101:root /var/docker/mosquitto/log/
-sudo chown 101:root /var/docker/mosquitto/data/
+sudo chown -R 1883:1883 /var/docker/mosquitto/config
+sudo chown -R 1883:1883 /var/docker/mosquitto/data
+sudo chown -R 1883:1883 /var/docker/mosquitto/log
 
 cd /var/docker/mosquitto/config
 sudo wget -O mosquitto.conf https://gist.github.com/coldfire84/9f497c131d80763f5bd8408762581fe6/raw/9a9fd7790e4edb5f0129e9a5ff0bd7449b43dffd/mosquitto.conf
@@ -148,7 +149,7 @@ sudo docker create --name mosquitto \
 -v /var/docker/mosquitto/config:/mosquitto/config \
 -v /var/docker/mosquitto/data:/mosquitto/data \
 -v /var/docker/mosquitto/log:/mosquitto/log \
-coldfire84/mosquitto-auth:latest
+coldfire84/mosquitto-auth:development
 ```
 ## Redis Container
 Redis server container is used by express-limiter.
