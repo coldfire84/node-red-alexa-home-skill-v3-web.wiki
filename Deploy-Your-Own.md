@@ -137,6 +137,7 @@ sudo sed -i "s/<mongo-server>/$MONGO_SERVER/g" node-red-alexa-smart-home-v3.conf
 sudo sed -i "s/<user>/$MQTT_USER/g" node-red-alexa-smart-home-v3.conf
 sudo sed -i "s/<password>/$MQTT_PASSWORD/g" node-red-alexa-smart-home-v3.conf
 sudo sed -i "s/<dns-hostname>/$MQTT_DNS_HOSTNAME/g" node-red-alexa-smart-home-v3.conf
+sudo sed -i "s|/usr/local/src|/usr/local/lib|g" node-red-alexa-smart-home-v3.conf
 
 ```
 Then start the container:
@@ -149,7 +150,8 @@ sudo docker create --name mosquitto \
 -v /var/docker/mosquitto/config:/mosquitto/config \
 -v /var/docker/mosquitto/data:/mosquitto/data \
 -v /var/docker/mosquitto/log:/mosquitto/log \
-coldfire84/mosquitto-auth:development
+--restart=always \
+coldfire84/mosquitto-auth:alpine
 ```
 ## Redis Container
 Redis server container is used by express-limiter.
