@@ -7,7 +7,9 @@ You can donate towards the running costs of the hosted service:
 To get up and running you need to complete the following actions - **note I currently need your email address to add access to the skill, this is simply because the skill is still in development.**
 
 ## Amazon/ Alexa Users
-``` As of 8th march you'll likely have to re-link the skill (your access is still in-place, but the Amazon beta cycled). Skill is (and was already) submitted for certification, so this issue shouldn't re-occur```
+As of 8th march you'll likely have to re-link the skill (your access is still in-place, but the Amazon beta cycled). Skill is (and was already) submitted for certification, so this issue shouldn't re-occur.
+
+If you struggle to re-link your account, you can reset your OAuth tokens from the ["My Account" page.](https://red.cb-net.co.uk/my-account)
 
 ## Alexa
 1. [Request extension of the skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively. **Once you have received confirmation the skill has been extended to your account**:
