@@ -32,7 +32,7 @@ Consider what state object the device will store, see devices.js model for infor
 
 ## Alexa Specific
 ### alexa.js
-Modify replaceCapability function to return correct format discovery response for new capability:
+Modify the **replaceCapability **function to return correct format discovery response for new capability:
 ```
 // BrightnessController
 if(capability == "BrightnessController")  {
