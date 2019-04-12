@@ -68,11 +68,6 @@ case "BrightnessController":
 	}
 	break;
 ```
-### AWS Lambda Function Changes
-Extend command directive to include new namespace, look for:
-```
-// Device-specific directives
-```
 ## Web Interface Specific
 
 ### device-modal.js
@@ -137,6 +132,11 @@ case "BrightnessController":
 Add handler new state objects, plus review whether there is any validation you need to do for a delta payload (range controller, thermostat and percentage use a delta payload for any "Adjust" command. For example:
 ```
 if (payload.state.hasOwnProperty('brightness')) {dev.state.brightness = payload.state.brightness};
+```
+### AWS Lambda Function Changes
+Extend command directive to include new namespace, look for:
+```
+// Device-specific directives
 ```
 
 Below this line ignore
