@@ -13,7 +13,7 @@ Consider what state object the device will store, see devices.js model for infor
 //         temperatureMinK: Number,
 //         temperatureMaxK: Number
 //     },
-//     detectionState: String,
+//     contact: String,
 //     temperatureRange: {
 //         temperatureMin: Number,
 //         temperatureMax: Number,    
