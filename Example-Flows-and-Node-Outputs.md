@@ -490,7 +490,8 @@ msg {
             "colorbrightness": 0-1,
             "colorHue": 0-360,
             "colorSaturation": 0-1,
-            "colorTemperature": 0-10000, 
+            "colorTemperature": 0-10000,
+            "contact": "DETECTED" || "NOT_DETECTED"
             "input": string,
             "lock": "LOCKED" || "UNLOCKED",
             "percentage": number,
@@ -514,6 +515,7 @@ msg {
 |ChannelController|NO|N/A|
 |ColorController|YES|YES*|
 |ColorTemperatureController|YES|YES*|
+|ContactSensor|YES|N/A|
 |InputController|NO|N/A|
 |LockController|YES|N/A|
 |PercentageController|YES|N/A|
