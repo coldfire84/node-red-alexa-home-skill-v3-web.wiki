@@ -101,7 +101,7 @@ Feature development list / progress as below.
         * ~QUERY~
         * ~DISCONNECT~
 
-### Release 0.8 - currently being tested under "modular" branch.
+### Release 0.8
 * ~[Web API] Change service to modular architecture, based on express.router to better divide up code. Single monolithic index.js is too difficult to maintain~
 * ~[Google Home] add 'roomHint' (string) attribute/ text box on device creation to populate~
 * ~[Command API] Moved response construction to NodeJS instance as opposed to Lambda~
@@ -115,10 +115,13 @@ Feature development list / progress as below.
 * ~[Google Home] add support for volume trait (Alexa equiv. Speaker)/ Speaker device type (experimental)~
 * ~[Google Home] add 2FA (PIN) check to Smart Lock device type (optional)~
 
-### Release 0.9++++
+### Release 0.9 [Development Branch]
+* ~[Node-RED Contrib] Move Request Library to HTTPS due to ehcd curve errors~
+* ~[Capability] Add Alexa Contact Sensor capability~
+* ~[User] Add My Account option to remove OAuth tokens~
 * [Google Home] add Traits
-        * Mode
-        * FanSpeed
+  * Mode
+  * FanSpeed
 * [Service Management] New Timer for maintenance functions
     * MongoDB backup
 * [Response/ State Node] Review possibility to merge
