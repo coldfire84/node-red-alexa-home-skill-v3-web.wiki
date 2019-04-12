@@ -65,7 +65,7 @@ Feature development list / progress as below.
     * ~catch-all~
 * ~[Web UI] Add tooltips to each capability to help with user selection~
 
-### Release 0.7 == Google Home Integration - being tested under "development" branch.
+### Release 0.7
 * ~[Branding] Website branding changed to Node-RED Smart Home~
 * ~[Branding] Logo created, updated across Alexa Skill and Google Home Skill~
 * ~[Branding] Change to red.cb-net.co.uk (inc SSL/ NGINX conf etc - leaving existing hostnames for Web API and MQTT in-play)~
