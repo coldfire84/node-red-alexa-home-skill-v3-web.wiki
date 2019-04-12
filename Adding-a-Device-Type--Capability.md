@@ -135,16 +135,16 @@ Add handler new state objects, plus review whether there is any validation you n
 ```
 if (payload.state.hasOwnProperty('brightness')) {dev.state.brightness = payload.state.brightness};
 ```
-### AWS Lambda Function Changes
+## AWS Lambda Function Changes
 Extend command directive to include new namespace, look for:
 ```
 // Device-specific directives
 ```
 
-#### Misc
+## Misc
 Create 60x40 icon, with the same name as capability checkbox id/ value.
 
-### Node-Red-Contrib Changes
+## Node-Red-Contrib Changes
 Modify Command Node "command" function, specifically switch statements for directive names, look for:
 ```
 // Command Node Command Function
