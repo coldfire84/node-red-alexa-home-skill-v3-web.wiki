@@ -52,7 +52,7 @@ if(capability == "BrightnessController")  {
 }
 ```
 
-### alexa-func.js
+### func-alexa.js
 Add state handler to queryDeviceState function, for example:
 ```
 case "BrightnessController":
