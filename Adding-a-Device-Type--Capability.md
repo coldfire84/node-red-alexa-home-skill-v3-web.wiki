@@ -1,6 +1,8 @@
 ## This Section Needs Refreshing
 **Following release of GHome API this section is due an overhaul.**
 
+An example API/ Web Interface commit to add a new sensor can be [viewed here.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/commit/835e9fdb2e6955eda1ae10dd55c685f7164c9ea0)
+
 ***
 
 
