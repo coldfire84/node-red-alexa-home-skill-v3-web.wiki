@@ -141,6 +141,33 @@ Extend command directive to include new namespace, look for:
 // Device-specific directives
 ```
 
+#### Misc
+Create 60x40 icon, with the same name as capability checkbox id/ value.
+
+### Node-Red-Contrib Changes
+Modify Command Node "command" function, specifically switch statements for directive names, look for:
+```
+// Command Node Command Function
+```
+```Note that msg.payload should always contain the target state/ operation.```
+
+Update Config Node 'updateState' function to include new state payload element(s) as-per Amazon JSON specification, look for:
+```
+// Config Node Update State
+```
+Modify Set State Node function, look for:
+```
+// Set State Node On Input Function
+```
+You'll need to modify the Command Node payload assessment, look for:
+```
+// Handle AlexaHome output
+```
+Plus modify the general payload handler, look for:
+```
+// Set State Payload Handler
+```
+
 Below this line ignore
 ---
 
@@ -184,30 +211,4 @@ function checkCapability(check) {
 Modify generateState function if this capability has a retrievable state
 ```
 function generateState(deviceState) {
-```
-#### Misc
-Create 60x40 icon, with the same name as capability checkbox id/ value.
-
-### Node-Red-Contrib Changes
-Modify Command Node "command" function, specifically switch statements for directive names, look for:
-```
-// Command Node Command Function
-```
-```Note that msg.payload should always contain the target state/ operation.```
-
-Update Config Node 'updateState' function to include new state payload element(s) as-per Amazon JSON specification, look for:
-```
-// Config Node Update State
-```
-Modify Set State Node function, look for:
-```
-// Set State Node On Input Function
-```
-You'll need to modify the Command Node payload assessment, look for:
-```
-// Handle AlexaHome output
-```
-Plus modify the general payload handler, look for:
-```
-// Set State Payload Handler
 ```
