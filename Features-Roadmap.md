@@ -119,6 +119,8 @@ Feature development list / progress as below.
 * ~[Node-RED Contrib] Move Request Library to HTTPS due to ehcd curve errors~
 * ~[Capability] Add Alexa Contact Sensor capability~
 * ~[User] Add My Account option to remove OAuth tokens~
+* ~[API] Add State Update validation to API (was already built-in to Node-RED contrib, this is a fail-safe)~
+* ~[Node-RED Contrib] Added handler/ GUI-based warnings for unsupported commands~
 * [Google Home] add Traits
   * Mode
   * FanSpeed
