@@ -144,4 +144,21 @@ db.refreshtokens.deletOne({user: ObjectId("<id>"), application: ObjectId("<id>")
 db.accesstokens.find({user: ObjectId("<id>"), application: ObjectId("<id>")})
 db.accesstokens.deleteMany({user: ObjectId("<id>"), application: ObjectId("<id>")})
 ```
+### Extend MQTT Topics
 
+```
+// Update a testaccount of your choice (find and replace 'testaccount' in ALL of the commands below)
+db.accounts.find( { username:'testaccount'} ).forEach(function(doc) {    
+    var newTopic = "message/" + doc.username + "/#/";
+    db.topics.update( { _id: doc.topics }, { $push: { topics: newTopic } } );
+})
+
+// Check 'testaccount' topic look OK
+db.topics.find()
+
+// Apply the topics changes to *ALL* accounts (find and replace 'testaccount' with your actual test account)
+db.accounts.find({ username:{$not:/testaccount/}}).forEach(function(doc) {
+	var newTopic = "message/" + doc.username + "/#/";
+    db.topics.update( { _id: doc.topics }, { $push: { topics: newTopic } } );
+})
+```
