@@ -121,6 +121,7 @@ Feature development list / progress as below.
 * ~[User] Add My Account option to remove OAuth tokens~
 * ~[API] Add State Update validation to API (was already built-in to Node-RED contrib, this is a fail-safe)~
 * ~[Node-RED Contrib] Added handler/ GUI-based warnings for unsupported commands~
+* [Node-RED Contrib] Add 'message/' topic / alerting capability in Node-RED interface for bad OOB state updates (those hosting their own *must* run [the commands outlined here.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Service-Management#extend-mqtt-topics) (**Work in Progress**)
 * [Google Home] add Traits
   * Mode
   * FanSpeed
