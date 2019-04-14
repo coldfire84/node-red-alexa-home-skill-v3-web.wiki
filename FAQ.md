@@ -1,5 +1,8 @@
 ## General Questions
 
+### Why am I being Rate-Limited?
+The answer here is simply cost. All Alexa "get state" commands are passed via an cloud-based service (AWS Lambda) that is chargeable **per-execution.** This means that every time the Alexa App checks the status of your device (every 2.5 seconds) there is potentially a cost incurred. Amazon Web Services include a limited number of "free" executions, so by rate limiting I can ensure more people benefit from the service without charging for access.
+
 ### How do I get Access?
 * There are no access "requirements" to join the beta test, just follow the instructions below:
   * As the skill is still in development you have to request access to the beta test. Follow [these instructions](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Use-the-Hosted-Instance) to get setup.
