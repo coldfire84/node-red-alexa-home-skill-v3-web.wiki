@@ -6,17 +6,12 @@ You can donate towards the running costs of the hosted service:
 
 To get up and running you need to complete the following actions - **note I currently need your email address to add access to the skill, this is simply because the skill is still in development.**
 
-## Amazon/ Alexa Users
-As of 8th march you'll likely have to re-link the skill (your access is still in-place, but the Amazon beta cycled). Skill is (and was already) submitted for certification, so this issue shouldn't re-occur.
-
-If you struggle to re-link your account, you can reset your OAuth tokens from the ["My Account" page.](https://red.cb-net.co.uk/my-account)
-
 ## Alexa
-1. [Request extension of the skill to your Amazon account/ link your Amazon Account](mailto:node-red@cb-net.co.uk) - please ensure you advise whether you want Google Assistant, Alexa or both - supplying your Amazon Account email address/ Google account email address respectively. **Once you have received confirmation the skill has been extended to your account**:
+1. The Amazon Skill is now Released/ LIVE:
     * Open Alexa App
     * Browse to Skills and Games
-    * Under "Your Skills" move the carousel along to "Dev" / or where it shows "Enabled" hit the down arrow and select "Dev" - you should find the "Node-RED Smart Home Control" skill listed there
-    * Can't find an email from Amazon with your invite? [Use this link on your mobile device.](https://skills-store.amazon.com/deeplink/tvt/c1ade4129f301c80a6fc9a7499108ee0fe70b1b3a2a592870720eb4ae76b93fea1008d1190f3e85e7151c24f8f8f07eb735e28e7005be345da956487a7c68b324bd7f55b8a851b9489ea8e909b6018d9c902dd2ff69a65079f78e1669f846a570ba8ae4059d0048ba5d67af658f9f8bf)
+    * Search for "Node-RED Smart Home Control"
+    * Link your account!
 2. [Create an account on the Node-RED bridge](https://red.cb-net.co.uk/newuser)
 3. Link the skill with your Amazon account via the Alexa App
 4. [Define devices on the Node-RED bridge](https://red.cb-net.co.uk/devices)
