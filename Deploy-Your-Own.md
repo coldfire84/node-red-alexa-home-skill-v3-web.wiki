@@ -65,6 +65,8 @@ sudo docker create \
 -v /var/docker/mongodb/etc/:/etc/mongo/ \
 -v /var/docker/mongodb/data/:/data/db/ \
 -v /var/docker/backup:/backup/ \
+--log-opt max-size=100m \
+--log-opt max-file=5 \
 mongo
 
 sudo docker start mongodb
@@ -151,6 +153,8 @@ sudo docker create --name mosquitto \
 -v /var/docker/mosquitto/data:/mosquitto/data \
 -v /var/docker/mosquitto/log:/mosquitto/log \
 --restart=always \
+--log-opt max-size=10m \
+--log-opt max-file=5 \
 coldfire84/mosquitto-auth:alpine
 ```
 ## Redis Container
@@ -161,6 +165,8 @@ sudo docker create --name redis \
 --network nr-alexav3 \
 -v /var/docker/redis/data:/data \
 --restart always \
+--log-opt max-size=10m \
+--log-opt max-file=5 \
 redis
 ```
 
@@ -212,7 +218,9 @@ sudo docker create \
 -e HOMEGRAPH_APIKEY=$HOMEGRAPH_APIKEY \
 -e "GHOMEJWT=$GHOMEJWT" \
 --restart always \
-coldfire84/nr-alexav3-web:latest
+--log-opt max-size=100m \
+--log-opt max-file=5 \
+coldfire84/nr-alexav3-web:development
 ```
 Note it is assumed this web-app will be reverse proxied, i.e. HTTPS (NGINX) ---> 3000 (NodeJS)
 
@@ -270,6 +278,8 @@ sudo docker create --network nr-alexav3 --name nginx -p 80:80 -p 443:443 \
 -v /var/docker/nginx/includes:/etc/nginx/includes/ \
 -v /var/docker/nginx/www/:/var/www \
 --restart always \
+--log-opt max-size=100m \
+--log-opt max-file=5 \
 nginx
 ```
 
