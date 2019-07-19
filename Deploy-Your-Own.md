@@ -366,3 +366,92 @@ This file should contain:
 aws_access_key_id = <YOUR_ACCESS_KEY_ID>
 aws_secret_access_key = <YOUR_SECRET_ACCESS_KEY>
 ```
+
+### Mongodb Backups
+Everything else is immutable, so our only real concern here is Mongodb backups.
+
+1. Create a new S3 bucket, i.e: s3-node-red-alexa (capture access token and secret access token)
+2. Create a new AWS Identity to use for access to the s3 bucket, i.e: id-backup-node-red-alexa
+3. Create a new Policy and attach to the new identity:
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": [
+                "s3:PutObject",
+                "s3:ListBucket",
+                "s3:PutObjectAcl"
+            ],
+            "Resource": "arn:aws:s3:::<s3-bucket-name>/*"
+        }
+    ]
+}
+```
+4. Install aws cli on the host using the command: ```sudo snap install aws-cli --classic```
+5. Create a new script under: ~/scripts/s3-backup-mongodb.sh
+```
+#!/bin/bash
+
+# Variables
+########################### 
+CONTAINER="mongodb"
+DATETIME=$(date +"%Y_%m_%d")
+BACKUP_PATH="/var/docker/backup"
+LOCAL_BACKUP_THRESHOD="7"
+DROPBOX_BACKUP_THRESHOLD="28"
+# Container paths to backup
+
+# Script
+########################### 
+echo "Backing up conatiner: $CONTAINER"
+echo "Using backup path for tgz storage: $BACKUP_PATH"
+echo "Local backup threshold: $LOCAL_BACKUP_THRESHOD"
+echo "Remote backup threshold: $DROPBOX_BACKUP_THRESHOLD"
+
+# Perform Container Backup to tgz
+
+# Perform Backup
+CONTAINER_UPPER=$(echo $CONTAINER | awk '{print toupper($0)}')
+PATH_REPLACE=$(echo $i | sed -e 's/\//-/g')
+FILENAME="$DATETIME-$CONTAINER_UPPER$PATH_REPLACE.tgz"
+
+# Use mongodump to backup database
+mkdir -p /var/docker/backup/$CONTAINER_$DATETIME
+docker exec -e CONTAINER=$CONTAINER -e DATETIME=$DATETIME -it mongodb mongodump --host $CONTAINER:27017 --username <username> --authenticationDatabase admin --password <password> --out /backup/$CONTAINER_$DATETIME
+# Archive backup
+tar -cvzf /var/docker/backup/$FILENAME /var/docker/backup/$CONTAINER_$DATETIME
+# Remove backup files
+echo "Will remove folder: /var/docker/backup/$CONTAINER_$DATETIME/"
+rm -rf /var/docker/backup/$CONTAINER_$DATETIME/
+
+# Check for backup in expected backup path
+BACKUP_FILE="$BACKUP_PATH/$FILENAME"
+if [[ ! -f $BACKUP_FILE ]]; then
+    echo "ERROR Backup file NOT found: $BACKUP_PATH/$FILENAME"
+    exit 1;
+else
+    echo "SUCCESS Backup file found: $BACKUP_PATH/$FILENAME"
+fi
+
+# Upload Backup to AWS S3
+aws s3 cp $BACKUP_PATH/$FILENAME s3://<s3-bucket-name>/$FILENAME
+
+# Cleanup LOCAL backup files older than Now - $LOCAL_BACKUP_THRESHOD days
+THRESHOLD=$(date +"%Y_%m_%d" -d "-$LOCAL_BACKUP_THRESHOD days");
+for i in $BACKUP_PATH/*$PATH_REPLACE.tgz
+do
+    IFS='/' read -ra arrfilepath <<< "$i";
+    IFS='-' read -ra arrfilename <<< "${arrfilepath[-1]}";
+    if [[ ${arrfilename[0]} < $THRESHOLD ]]; then
+        rm $i;
+        echo "INFO Deleted aged backup: $i"
+    fi
+done
+```
+6. Edit root crontab using the command ```sudo crontab -e```, adding the following line (this will trigger a weekly backup at 22:45 every Saturday):
+```
+45 22 * * 6 /bin/bash <path to script>/s3-backup-mongodb.sh > <path to script>/backup-mongodb.log
+```
