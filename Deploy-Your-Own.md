@@ -281,7 +281,7 @@ fi
 sudo docker create --network nr-alexav3 --name nginx -p 80:80 -p 443:443 \
 -v /var/docker/nginx/conf.d/:/etc/nginx/conf.d/ \
 -v /var/docker/nginx/stream_conf.d/:/etc/nginx/stream_conf.d/ \
--v /var/docker/ssl:/etc/nginx/ssl/ \
+-v /etc/letsencrypt:/etc/nginx/ssl/ \
 -v /var/docker/nginx/includes:/etc/nginx/includes/ \
 -v /var/docker/nginx/www/:/var/www \
 --restart always \
