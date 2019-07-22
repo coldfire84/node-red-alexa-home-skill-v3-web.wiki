@@ -155,7 +155,7 @@ sudo docker create --name mosquitto \
 --network nr-alexav3 \
 -p 1883:1883 \
 -p 8883:8883 \
--v /var/docker/ssl:/etc/letsencrypt \
+-v /etc/letsencrypt:/etc/letsencrypt \
 -v /var/docker/mosquitto/config:/mosquitto/config \
 -v /var/docker/mosquitto/data:/mosquitto/data \
 -v /var/docker/mosquitto/log:/mosquitto/log \
@@ -205,7 +205,8 @@ sudo docker create \
 --name nr-alexav3-web \
 --network nr-alexav3 \
 -p 3000:3000 \
--v /var/docker/ssl:/etc/letsencrypt \
+-v /etc/letsencrypt:/etc/letsencrypt \
+-e ALEXA_DEBUG=true \
 -e WEB_HOSTNAME=$WEB_HOSTNAME \
 -e MQTT_URL=$MQTT_URL \
 -e MQTT_PORT=$MQTT_PORT \
@@ -274,8 +275,8 @@ sudo sed -i "s/<web-dns-name>/$WEB_HOSTNAME/g" /var/docker/nginx/conf.d/nr-alexa
 sudo sed -i "s/<web-dns-name>/$WEB_HOSTNAME/g" /var/docker/nginx/conf.d/mq-alexav3.cb-net.co.uk.conf
 sudo sed -i "s/<mq-dns-name>/$MQTT_DNS_HOSTNAME/g" /var/docker/nginx/conf.d/mq-alexav3.cb-net.co.uk.conf
 
-if [ ! -f /var/docker/ssl/dhparams.pem ]; then
-    sudo openssl dhparam -out /var/docker/ssl/dhparams.pem 2048
+if [ ! -f /etc/letsencrypt/dhparams.pem ]; then
+    sudo openssl dhparam -out /etc/letsencrypt/dhparams.pem 2048
 fi
 
 sudo docker create --network nr-alexav3 --name nginx -p 80:80 -p 443:443 \
