@@ -82,38 +82,44 @@ We will use the same SSL certificate to protect the NodeJS and MQTT services. En
 
 Note also that once the service is up and running these commands will not function due to port conflicts with NGINX. See the section on Certificate Renewal for the correct commands.
 
-We'll use certbot to request a free certificate for the Web App:
+We'll use certbot to request a free certificate for the Web App, and its integration with CloudFlare.
+
+First, install certbot:
 ```
-sudo mkdir -p /var/docker/ssl
-sudo docker run -it --rm \
---name letsencrypt \
--p 80:80 -p 443:443 \
--v "/var/docker/ssl/:/etc/letsencrypt" \
-certbot/certbot \
-certonly \
---preferred-challenges http \
---standalone \
+sudo add-apt-repository ppa:certbot/certbot
+sudo apt-get update
+sudo apt-get install python3-certbot-dns-cloudflare
+```
+
+Create cloudflare.ini file under /home/username/.secrets/cloudflare.ini:
+```
+# Cloudflare API credentials used by Certbot
+dns_cloudflare_email = <cloudflare email address>
+dns_cloudflare_api_key = <cloudflare API key>
+```
+
+Finally, request your certificates:
+
+```
+sudo certbot certonly \
 --agree-tos \
 --renew-by-default \
--d <FQDN of web app> \
+--dns-cloudflare \
+--dns-cloudflare-credentials <path to cloudflare.ini> \
+--dns-cloudflare-propagation-seconds 60 \
+-d <fqdn of web API> \
+--email <your email address>
+
+sudo certbot certonly \
+--agree-tos \
+--renew-by-default \
+--dns-cloudflare \
+--dns-cloudflare-credentials <path to cloudflare.ini> \
+--dns-cloudflare-propagation-seconds 60 \
+-d <fqdn of MQTT> \
 --email <your email address>
 ```
 
-We'll also use certbot to request a free certificate for MQTT (these are split to use CloudFlare for HTTP/HTTPS):
-```
-sudo docker run -it --rm \
---name letsencrypt \
--p 80:80 -p 443:443 \
--v "/var/docker/ssl/:/etc/letsencrypt" \
-certbot/certbot \
-certonly \
---preferred-challenges http \
---standalone \
---agree-tos \
---renew-by-default \
--d <FQDN of web app> \
---email <your email address>
-```
 
 ## Mosquitto Container
 A [custom mosquitto/ mosquitto-auth-plug container](https://hub.docker.com/r/coldfire84/mosquitto-auth/) is used in this deployment.
