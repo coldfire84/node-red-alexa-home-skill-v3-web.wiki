@@ -162,7 +162,7 @@ sudo docker create --name mosquitto \
 --restart=always \
 --log-opt max-size=10m \
 --log-opt max-file=5 \
-coldfire84/mosquitto-auth:alpine
+coldfire84/mosquitto-auth:development
 ```
 ## Redis Container
 Redis server container is used by express-limiter.
