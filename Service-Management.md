@@ -135,9 +135,9 @@ db.accounts.find({ username:{$not:/testaccount/}}).forEach(function(doc) {
 })
 ```
 
-### Updating Compnents
+## Updating Components
 
-#### Redis
+### Redis
 ```
 sudo docker pull redis
 
@@ -155,7 +155,7 @@ redis
 sudo docker start redis
 ```
 
-#### Mosquitto
+### Mosquitto
 ```
 
 mkdir mosquitto-auth-build
@@ -182,7 +182,7 @@ mosq-auth:0.1
 sudo docker start mosquitto
 ```
 
-#### MongoDB
+### MongoDB
 ```
 sudo docker pull mongo
 sudo docker stop mongodb
@@ -208,7 +208,7 @@ mongo
 sudo docker start mongodb 
 ```
 
-#### NGINX
+### NGINX
 ```
 sudo docker pull nginx
 sudo docker stop nginx
