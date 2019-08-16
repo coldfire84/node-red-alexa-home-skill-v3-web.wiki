@@ -41,39 +41,11 @@ mongorestore --host localhost --port 27017 --username <admin username> --passwor
 ```
 Once restored, you can now restart MongoDB Docker container, followed by the Mosquitto and NodeJS Docker containers.
 
-## Renewing LetsEncrypt Certificates
-The commands are added to a crontab script and must be executed every 3 months at **the latest**.
+
+## Verify LetsEncrypt Certificates
+Use the command below to check/ verify certificates are up-to-date:
 ```
-sudo vi ~/scripts/cert-renew.sh
-```
-
-Paste the code below into the script, changing instances of \<FQDN of web app\>, \<FQDN of MQTT instance\>, \<username\> and \<email address\>:
-
-```
-#!/bin/bash
-
-docker run -it --rm --name letsencrypt \
--v "/var/docker/ssl:/etc/letsencrypt" \
---volumes-from nginx certbot/certbot certonly \
---webroot \
---webroot-path /var/www \
---agree-tos \
---renew-by-default \
--d <FQDN of web app> \
---email <email address>
- 
-docker run -it --rm --name letsencrypt \
--v "/var/docker/ssl:/etc/letsencrypt" \
---volumes-from nginx certbot/certbot certonly \
---webroot \
---webroot-path /var/www \
---agree-tos \
---renew-by-default \
--d <FQDN of MQTT instance> \
---email <email address>
-
-sudo crontab -e
-0 1 1 * * /home/<username>/scripts/cert-renew.sh > /home/<username>/scripts/cert-renew.log 
+sudo certbot certificates
 ```
 
 ## MQTT
@@ -161,4 +133,95 @@ db.accounts.find({ username:{$not:/testaccount/}}).forEach(function(doc) {
 	var newTopic = "message/" + doc.username + "/#/";
     db.topics.update( { _id: doc.topics }, { $push: { topics: newTopic } } );
 })
+```
+
+### Updating Compnents
+
+#### Redis
+```
+sudo docker pull redis
+
+sudo docker stop redis
+sudo docker rm redis
+
+sudo docker create --name redis \
+--network nr-alexav3 \
+-v /var/docker/redis/data:/data \
+--restart always \
+--log-opt max-size=10m \
+--log-opt max-file=5 \
+redis
+
+sudo docker start redis
+```
+
+#### Mosquitto
+```
+
+mkdir mosquitto-auth-build
+cd mosquitto-auth-build
+git clone --single-branch -b development https://github.com/coldfire84/mosquitto-auth.git .
+sudo docker build -t mosq-auth:0.1 -f Dockerfile .
+
+sudo docker stop mosquitto
+sudo docker rm mosquitto
+
+sudo docker create --name mosquitto \
+--network nr-alexav3 \
+-p 1883:1883 \
+-p 8883:8883 \
+-v /etc/letsencrypt:/etc/letsencrypt \
+-v /var/docker/mosquitto/config:/mosquitto/config \
+-v /var/docker/mosquitto/data:/mosquitto/data \
+-v /var/docker/mosquitto/log:/mosquitto/log \
+--restart=always \
+--log-opt max-size=10m \
+--log-opt max-file=5 \
+mosq-auth:0.1
+
+sudo docker start mosquitto
+```
+
+#### MongoDB
+```
+sudo docker pull mongo
+sudo docker stop mongodb
+sudo docker rm mongodb
+
+export MONGO_ADMIN=<username>
+export MONGO_PASSWORD=<password>
+
+sudo docker create \
+--name mongodb -p 27017:27017 \
+--network nr-alexav3 \
+-e MONGO_INITDB_ROOT_USERNAME=$MONGO_ADMIN \
+-e MONGO_INITDB_ROOT_PASSWORD=$MONGO_PASSWORD \
+-v /var/docker/mongodb/docker-entrypoint-initdb.d/:/docker-entrypoint-initdb.d/ \
+-v /var/docker/mongodb/etc/:/etc/mongo/ \
+-v /var/docker/mongodb/data/:/data/db/ \
+-v /var/docker/backup:/backup/ \
+--restart always \
+--log-opt max-size=100m \
+--log-opt max-file=5 \
+mongo
+
+sudo docker start mongodb 
+```
+
+#### NGINX
+```
+sudo docker pull nginx
+sudo docker stop nginx
+sudo docker rm nginx
+
+sudo docker create --network nr-alexav3 --name nginx -p 80:80 -p 443:443 \
+-v /var/docker/nginx/conf.d/:/etc/nginx/conf.d/ \
+-v /var/docker/nginx/stream_conf.d/:/etc/nginx/stream_conf.d/ \
+-v /etc/letsencrypt:/etc/nginx/ssl/ \
+-v /var/docker/nginx/includes:/etc/nginx/includes/ \
+-v /var/docker/nginx/www/:/var/www \
+--restart always \
+--log-opt max-size=100m \
+--log-opt max-file=5 \
+nginx
 ```
