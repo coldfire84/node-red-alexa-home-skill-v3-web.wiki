@@ -115,7 +115,7 @@ sudo certbot certonly \
 -d <fqdn of MQTT> \
 --email <your email address>
 ```
-Renewals will be handled automatically by certbot, but we will need to configure a script to run on renewal that sends a SIGHUP to NGINX and a restart to mosquitto.
+Renewals will be handled automatically by certbot, but we will need to configure a script to run on renewal that sends a SIGHUP to NGINX and a restart to mosquitto. We have to restart Mosquitto as it will not reload the TLS certificate on SIGHUP, see [here](https://github.com/eclipse/mosquitto/issues/524).
 ```
 sudo vi /etc/letsencrypt/renewal-hooks/deploy/reload-containers.sh
 ```
