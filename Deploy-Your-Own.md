@@ -80,8 +80,6 @@ The credentials defined under WEB_USER/ WEB_PASSWORD are your superuser account,
 ## Certificate
 We will use the same SSL certificate to protect the NodeJS and MQTT services. Ensure that, before running these commands, your hosting solution has HTTPS connectivity enabled.
 
-Note also that once the service is up and running these commands will not function due to port conflicts with NGINX. See the section on Certificate Renewal for the correct commands.
-
 We'll use certbot to request a free certificate for the Web App, and its integration with CloudFlare.
 
 First, install certbot:
@@ -97,9 +95,7 @@ Create cloudflare.ini file under /home/username/.secrets/cloudflare.ini:
 dns_cloudflare_email = <cloudflare email address>
 dns_cloudflare_api_key = <cloudflare API key>
 ```
-
-Finally, request your certificates:
-
+Request your certificates:
 ```
 sudo certbot certonly \
 --agree-tos \
@@ -119,8 +115,20 @@ sudo certbot certonly \
 -d <fqdn of MQTT> \
 --email <your email address>
 ```
-
-
+Renewals will be handled automatically by certbot, but we will need to configure a script to run on renewal that sends a SIGHUP to NGINX and a restart to mosquitto.
+```
+sudo vi /etc/letsencrypt/renewal-hooks/deploy/reload-containers.sh
+```
+Now paste the following contents into this script:
+```
+#!/bin/bash
+docker kill --signal=HUP nginx
+docker restart mosquitto
+```
+Finally, make this script executable:
+```
+sudo chmod +x /etc/letsencrypt/renewal-hooks/deploy/reload-containers.sh
+```
 ## Mosquitto Container
 A [custom mosquitto/ mosquitto-auth-plug container](https://hub.docker.com/r/coldfire84/mosquitto-auth/) is used in this deployment.
 ```
