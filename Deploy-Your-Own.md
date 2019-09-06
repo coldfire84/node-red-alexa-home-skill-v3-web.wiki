@@ -214,6 +214,7 @@ sudo docker create \
 --network nr-alexav3 \
 -p 3000:3000 \
 -v /etc/letsencrypt:/etc/letsencrypt \
+-v /var/docker/red/credentials:/root/.aws/credentials \
 -e ALEXA_DEBUG=true \
 -e WEB_HOSTNAME=$WEB_HOSTNAME \
 -e MQTT_URL=$MQTT_URL \
@@ -405,7 +406,7 @@ Additionally you can configure fail2ban to provide brute-force protection on you
 * Assign 'AmazonAPIGatewayPushToCloudWatchLogs' managed policy to the group.
 
 ### Generate and Save API Key/ Secret
-Create a file that you can pass-through to docker container as ``/root/.aws/credentials```
+Create a file that you can pass-through to docker container as ``/var/docker/red/credentials```
 
 This file should contain:
 ```
