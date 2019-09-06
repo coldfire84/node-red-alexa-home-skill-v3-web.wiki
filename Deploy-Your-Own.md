@@ -396,6 +396,7 @@ sudo apt-get install iptables-persistent netfilter-persistent
 # Save existing rules!
 sudo docker restart
 ```
+Additionally you can configure fail2ban to provide brute-force protection on your server following the [instructions here.](https://www.linode.com/docs/security/using-fail2ban-for-security/)
 
 ## Configure Cloudwatch Logs
 ### Create a Identity/ Group
