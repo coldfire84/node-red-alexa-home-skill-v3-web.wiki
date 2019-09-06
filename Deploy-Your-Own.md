@@ -415,11 +415,11 @@ aws_access_key_id = <YOUR_ACCESS_KEY_ID>
 aws_secret_access_key = <YOUR_SECRET_ACCESS_KEY>
 ```
 
-### Mongodb Backups
+## Mongodb Backups
 Everything else is immutable, so our only real concern here is Mongodb backups.
 
 1. Create a new S3 bucket, i.e: s3-node-red-alexa (capture access token and secret access token)
-2. Create a new AWS Identity to use for access to the s3 bucket, i.e: id-backup-node-red-alexa
+2. Create a new AWS Identity to use for access to the s3 bucket, i.e: id-backup-node-red-alexa, ensure you capture the access and secret access key.
 3. Create a new Policy and attach to the new identity:
 ```
 {
@@ -439,7 +439,8 @@ Everything else is immutable, so our only real concern here is Mongodb backups.
 }
 ```
 4. Install aws cli on the host using the command: ```sudo snap install aws-cli --classic```
-5. Create a new script under: ~/scripts/s3-backup-mongodb.sh
+5. Configure aws cli using the command: ```aws configure``` entering the access and secret access key
+6. Create a new script under: ~/scripts/s3-backup-mongodb.sh
 ```
 #!/bin/bash
 
