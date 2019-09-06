@@ -11,7 +11,6 @@ You can donate towards the ongoing development of this service:
 * [Install Docker CE](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#create-docker-network)
 * [Create MongoDB Instance](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#mongodb-container-account-creation)
 * [Create Certificates](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#certificate)
-* [Create AWS Credential File](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#configure-cloudwatch-logs)
 * [Create Mosquitto MQTT Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#mosquitto-container)
 * [Create Redis Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#redis-container)
 * [Create NodeJS Container](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#nodejs-webapp-container)
@@ -79,7 +78,7 @@ On first launch the init script should run, creating all of the required MongoDB
 
 The credentials defined under WEB_USER/ WEB_PASSWORD are your superuser account, required for setting up OAuth in the Web Service.
 
-## Certificate
+## Certificates
 We will use the same SSL certificate to protect the NodeJS and MQTT services. Ensure that, before running these commands, your hosting solution has HTTPS connectivity enabled.
 
 We'll use certbot to request a free certificate for the Web App, and its integration with CloudFlare.
@@ -301,7 +300,6 @@ sudo docker create --network nr-alexav3 --name nginx -p 80:80 -p 443:443 \
 --log-opt max-file=5 \
 nginx
 ```
-
 ## Dynamic DNS
 Depending on how/ where you deploy you may suffer from "ephemeral" IP addresses (i.e. on Google Cloud Platform). You can pay for a Static IP address, or use ddclient to update CloudFlare or similar services.
 
