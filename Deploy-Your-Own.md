@@ -22,7 +22,7 @@ You can donate towards the ongoing development of this service:
 * [Configure OAuth](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#configure-web-service-oauth)
 * [Firewall Configuration](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#firewall-configuration)
 * [Configure Cloudwatch Logging](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#configure-cloudwatch-logs)
-* [Configure MongoDB Backups to S3]()
+* [Configure MongoDB Backups to S3](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#mongodb-backups)
 
 ## Install Docker CE
 For Ubuntu 18.04 follow this [Digital Ocean guide.](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
