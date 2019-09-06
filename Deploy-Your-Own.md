@@ -365,6 +365,37 @@ Decide where you'll host this web service, you'll need to open:
 * Internet > TCP port 443 : HTTPS
 * Internet > TCP port 8883 : MQTTS
 
+The following commands will configure UFW and Docker:
+```
+sudo apt-get install ufw
+
+# Set Default Rules
+sudo ufw default allow outgoing
+sudo ufw default deny incoming
+# Allow Management
+sudo ufw allow 22
+# Allow HTTP/HTTPS, we auto-rediect from HTTP>HTTPS
+sudo ufw allow 443
+sudo ufw allow 80
+sudo ufw allow 8883
+# Allow internal Docker network traffic for Redis, MQTT, MongoDB and NodeJS
+sudo ufw allow from 172.18.0.0/16 to any port 3000 proto tcp
+sudo ufw allow from 172.18.0.0/16 to any port 1883 proto tcp
+sudo ufw allow from 172.18.0.0/16 to any port 27017 proto tcp
+sudo ufw allow from 172.18.0.0/16 to any port 6397 proto tcp
+
+# Ensure Docker/ UFW inter-op (without this UFW rules are bypassed)
+sudo echo "{
+\"iptables\": false
+}" > /etc/docker/daemon.json
+sudo sed -i -e 's/DEFAULT_FORWARD_POLICY="DROP"/DEFAULT_FORWARD_POLICY="ACCEPT"/g' /etc/default/ufw
+sudo ufw reload
+# Use ifconfig/ sudo docker networks ls to find the network id, it will start "br-"
+sudo iptables -t nat -A POSTROUTING ! -o br-<network id> -s 172.18.0.0/16 -j MASQUERADE
+sudo apt-get install iptables-persistent netfilter-persistent
+# Save existing rules!
+sudo docker restart
+```
 
 ## Configure Cloudwatch Logs
 ### Create a Identity/ Group
