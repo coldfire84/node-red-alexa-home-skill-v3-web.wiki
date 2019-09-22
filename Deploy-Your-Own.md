@@ -333,10 +333,10 @@ Create a new AWS Lambda function in **both**:
 * eu-west-1
 * us-east-1
 
-Upload [index.js](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda/blob/master/index.js) from the [node-red-alexa-home-skill-v3-lambda](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda) repo.
+Upload [node-red-alexa-home-skill-v3-lambda.zip](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda/blob/development/node-red-alexa-home-skill-v3-lambda.zip) from the [node-red-alexa-home-skill-v3-lambda](https://github.com/coldfire84/node-red-alexa-home-skill-v3-lambda) repo.
 
 Set options as below:
-* **Runtime**: Node.js 6.10
+* **Runtime**: Node.js 10.x
 * **Handler**: index.handler
 
 From the top right of the Lambda console, copy the "ARN", i.e. arn:aws:lambda:eu-west-1:`<number>`:function:node-red-alexa-smart-home-v3-lambda - you will need this for the Alexa skill definition.
