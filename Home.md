@@ -20,10 +20,12 @@ The API manages supported devices for you via respective smart home device disco
 |--------|----------|----------|-------------|-------------|
 |Brightness Control|Brightness|0-100%, increase, reduce, dim|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Channel Control|Experimental (number only)| Any number or name, i.e. 101, BBC 1, Channel 4|HTTP Out|Any HTTP-enabled endpoint|
+|Contact Sensor|ContactSensor|*No commands* Note you can also use this interface as a trigger.|N/A|"Alexa, is the Kitchen window open?"|
 |Color Control|ColorSetting|Red, Green, Blue, Purple, Yellow etc.|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Color Temperature Control|ColorSetting|Warm, Warm White, Incandescent, Soft White, White, Daylight, Daylight White, Cool, Cool White***|MQTT Out|Any MQTT-enabled bulb/ smart light|
 |Input Control|Not Supported|HDMI1, HDMI2, HDMI3, HDMI4, phono, audio1, audio2 and "chromecast"|Yamaha Music Cast Amplifier|[node-red-contrib-avr-yamaha](https://flows.nodered.org/node/node-red-contrib-avr-yamaha)|
 |Lock Control|Experimental|Lock, Unlock|MQTT Out|Any MQTT connected Lock|
+|Motion Sensor|MotionSensor|*No commands* You can use this interface as a trigger with Alexa|N/A||
 |Playback Control|Experimental|Play, Pause, Stop, FastForward, Rewind, StartOver, Next, Previous|Kodi RPC|Http Response Node with [Kodi RPC Commands](https://kodi.wiki/view/JSON-RPC_API/Examples)|
 |Percentage Controller|Not Supported|0-100%, increase %, decrease %|HTTP Out, MQTT Out|Fans, AC Unit|
 |Power Control|OnOff|On, Off|MQTT Out|Any MQTT-enabled switch, Socket etc|
