@@ -418,7 +418,7 @@ Additionally you can configure fail2ban to provide brute-force protection on you
 * Assign 'AmazonAPIGatewayPushToCloudWatchLogs' managed policy to the group.
 
 ### Generate and Save API Key/ Secret
-Create a file that you can pass-through to docker container as ``/var/docker/red/credentials```
+Create a file that you can pass-through to docker container as ```/root/.aws/credentials``` - I use ```/var/docker/red/credentials``` in the command-line example for the container.
 
 This file should contain:
 ```
