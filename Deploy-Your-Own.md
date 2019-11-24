@@ -255,6 +255,25 @@ Note it is assumed this web-app will be reverse proxied, i.e. HTTPS (NGINX) --->
 |MAIL_USER|Mail server user account|
 |MAIL_PASSWORD|Mail Server password|
 
+### Build from Source
+For the **latest** code (there could be stability issues) you can build your container from source using these commands:
+```
+cd ~
+rm -rf nodejs-webapp
+mkdir nodejs-webapp
+cd nodejs-webapp/
+git clone --single-branch -b development https://github.com/coldfire84/node-red-alexa-home-skill-v3-web.git .
+sudo docker build -t red:0.10 -f Dockerfile .
+```
+Then, when you use the commands above to create/ run your container replace the last line:
+```
+coldfire84/nr-alexav3-web:development
+```
+with this:
+```
+red:0.10
+```
+
 ## Nginx 
 
 ```
