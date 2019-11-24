@@ -265,7 +265,7 @@ cd nodejs-webapp/
 git clone --single-branch -b development https://github.com/coldfire84/node-red-alexa-home-skill-v3-web.git .
 sudo docker build -t red:0.10 -f Dockerfile .
 ```
-Then, when you use the commands above to create/ run your container replace the last line:
+Then, when you use the [commands](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Deploy-Your-Own#nodejs-webapp-container) to create/ run your container replace the last line:
 ```
 coldfire84/nr-alexav3-web:development
 ```
