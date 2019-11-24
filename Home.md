@@ -4,7 +4,7 @@ A device bridge for use between **Alexa**, **Google Home** and Node-Red.
 * **Alexa Skill status**: ```RELEASED```
 * **Google Home status**: ```submitted/ under review```
 
-Using the hosted instance and want to support ongoing hosting costs/ want to support the ongoing development project, donate:
+Using the hosted instance and want to support ongoing hosting costs or want to support the ongoing development of this project? You can donate via PayPal here:
 
 [<img src="https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif">](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=A2F2KF4GKKXT6&currency_code=GBP&source=url)
 
