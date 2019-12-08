@@ -435,6 +435,7 @@ Additionally you can configure fail2ban to provide brute-force protection on you
 
 ## Configure Cloudwatch Logs
 ### Create a Identity/ Group
+From the AWS IAM console:
 * Add a user: node-red-logger
 * Add a group: grp-node-red-log
 * Assign 'AmazonAPIGatewayPushToCloudWatchLogs' managed policy to the group.
