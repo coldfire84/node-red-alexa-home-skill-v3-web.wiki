@@ -1,7 +1,10 @@
 See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Features-Roadmap) for detail of roadmap/ release progress.
 
+## Release 0.11
+* Add .env file, details in wiki
+* Add .ghomejwt.json, details in wiki
+
 ## Release 0.8/ 0.9
-**Still a WIP, use development branch for features below**
 * Add AWS CloudWatch / JSON file (details to follow)
 * Add Google API JWT to docker run command (details to follow)
 * Update MQTT topics to include 'message/\<username\>/#' as [outlined here.](https://github.com/coldfire84/node-red-alexa-home-skill-v3-web/wiki/Service-Management#extend-mqtt-topics)
