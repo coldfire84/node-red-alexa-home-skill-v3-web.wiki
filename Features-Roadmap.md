@@ -152,8 +152,6 @@ Feature development list / progress as below.
 * Ongoing
 
 ### Backlog
-* [Service Management] New Timer for maintenance functions
-    * MongoDB backup
 * [Response/ State Node] Review possibility to merge
     * [State] ? move to conf node and offer checkbox/ auto-select if device.state.resportState == true
 * [Device Admin] Edit
