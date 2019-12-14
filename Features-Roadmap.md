@@ -126,7 +126,7 @@ Feature development list / progress as below.
 * ~[Alexa] Add support for MotionSensor~
 * ~[State API] Enable Change Reports/ status changes to GHome and Alexa for ContactSensor and MotionSensor~
 
-### Release 0.10 (current development branch)
+### Release 0.10
 * ~[Google Home] Fix multi-command/ partial success responses~
 * ~[Google Home] add Traits~
   * ~Open/Close~
@@ -144,7 +144,7 @@ Feature development list / progress as below.
   * ~Resolve state node being "first" to register causing MQTT connection failure~
   * ~Removed the need/ requirement for payload.acknowledged to be set in state updates~
 
-### Release 0.11
+### Release 0.11 (current development branch)
 * ~Re-structure service in preparation for further async/ event driven execution~
   * ~Add .env file to reduce command complexity~
   * ~Add .ghomejwt file to simplify env definitions~
