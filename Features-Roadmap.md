@@ -147,7 +147,7 @@ Feature development list / progress as below.
 ### Release 0.11
 * ~Re-structure service in preparation for further async/ event driven execution~
   * ~Add .env file to reduce command complexity~
-  * ~Add .ghomejwt.json file to simplify env definitions~
+  * ~Add .ghomejwt file to simplify env definitions~
   * ~Introduce new async function to check for JWT/ kick off Home Graph API OAuth~
 * Ongoing
 
