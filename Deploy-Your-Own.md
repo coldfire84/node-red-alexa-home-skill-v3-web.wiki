@@ -207,7 +207,9 @@ sudo vi /var/docker/red/.ghomejwt
 sudo chmod 600 /var/docker/red/.ghomejwt
 ```
 
-It is currently reccommended to use source to build your container.
+### Build/ Create NodeJS Docker Container
+
+It is currently recommended to use source to build your container.
 ```
 cd ~
 rm -rf nodejs-webapp
