@@ -215,7 +215,7 @@ cd ~
 rm -rf nodejs-webapp
 mkdir nodejs-webapp
 cd nodejs-webapp/
-git clone --single-branch -b release-0.11 https://github.com/coldfire84/node-red-alexa-home-skill-v3-web.git .
+git clone --single-branch -b development https://github.com/coldfire84/node-red-alexa-home-skill-v3-web.git .
 sudo docker build -t red:0.11 -f Dockerfile .
 
 sudo docker create --name red \
