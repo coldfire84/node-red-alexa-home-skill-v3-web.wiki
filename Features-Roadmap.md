@@ -137,7 +137,7 @@ Feature development list / progress as below.
 * ~[Alexa] add device types~
   * ~Fan~
   * ~Internal/ External Blinds~
-* ~[Alexa] add capability:
+* ~[Alexa] add capability:~
   * ~RangeController, customised for Blinds and general device types~
 * ~[Website] Translations for supported skill languages~
 * ~[Node-RED Nodes] multiple fixes:~
@@ -149,6 +149,8 @@ Feature development list / progress as below.
   * ~Add .env file to reduce command complexity~
   * ~Add .ghomejwt file to simplify env definitions~
   * ~Introduce new async function to check for JWT/ kick off Home Graph API OAuth~
+* ~Streamlined passport authentication/ strategies code, consolidating into app.js (for now) and removing duplicate code from alexa, ghome, auth and default routes~
+
 * Ongoing
 
 ### Backlog
