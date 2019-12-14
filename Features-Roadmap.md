@@ -125,9 +125,33 @@ Feature development list / progress as below.
 * ~[Alexa] Add support for ContactSensor~
 * ~[Alexa] Add support for MotionSensor~
 * ~[State API] Enable Change Reports/ status changes to GHome and Alexa for ContactSensor and MotionSensor~
-* [Google Home] add Traits
-  * Mode
-  * FanSpeed
+
+### Release 0.10 (current development branch)
+* ~[Google Home] Fix multi-command/ partial success responses~
+* ~[Google Home] add Traits~
+  * ~Open/Close~
+  * ~FanSpeed~
+* ~[Google Home] add device types~
+  * ~Fan~
+  * ~Internal/ External Blinds~
+* ~[Alexa] add device types~
+  * ~Fan~
+  * ~Internal/ External Blinds~
+* ~[Alexa] add capability:
+  * ~RangeController, customised for Blinds and general device types~
+* ~[Website] Translations for supported skill languages~
+* ~[Node-RED Nodes] multiple fixes:~
+  * ~Resolve state node being "first" to register causing MQTT connection failure~
+  * ~Removed the need/ requirement for payload.acknowledged to be set in state updates~
+
+### Release 0.11
+* ~Re-structure service in preparation for further async/ event driven execution~
+  * ~Add .env file to reduce command complexity~
+  * ~Add .ghomejwt.json file to simplify env definitions~
+  * ~Introduce new async function to check for JWT/ kick off Home Graph API OAuth~
+* Ongoing
+
+### Backlog
 * [Service Management] New Timer for maintenance functions
     * MongoDB backup
 * [Response/ State Node] Review possibility to merge
@@ -137,6 +161,5 @@ Feature development list / progress as below.
 * [Device Admin] Reset Device State Element
 * [User Admin] Reset Password
 * [User Admin] Disable Account
-* [Website] Translations for supported skill languages
 * [Node-RED Nodes] Translations for supported skill languages
 
