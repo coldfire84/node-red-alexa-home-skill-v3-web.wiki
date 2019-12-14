@@ -4,6 +4,21 @@ See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3
 * Add .env file, details in wiki
 * Add .ghomejwt.json, details in wiki
 
+Update all user accounts to be 'active' - this is part of a planned release for user account management.
+
+```
+sudo docker exec -it mongodb /bin/bash
+mongo mongodb://localhost --authenticationDatabase admin -u '\<admin user\>' -p '\<password\>'
+
+use users
+show collections
+
+db.accounts.update({},
+{$set : {"active":true}},
+{upsert:false, multi:true}
+)
+```
+
 ## Release 0.8/ 0.9
 * Add AWS CloudWatch / JSON file (details to follow)
 * Add Google API JWT to docker run command (details to follow)
