@@ -187,58 +187,49 @@ redis
 ```
 
 ## NodeJS WebApp Container
-A [customer container](https://hub.docker.com/r/coldfire84/nr-alexav3-web/) is created used for the NodeJS Web API.
 
-Pull/ start the container:
+### Create .env file
+Copy the supplied template .env.template to a secure folder on your Docker host, i.e.
 ```
-export WEB_HOSTNAME=<fqdn of web service>
-export MQTT_URL=mqtt://<mqtt docker container name>
-export MQTT_USER=<username>
-export MQTT_PORT=<port>
-export MQTT_PASSWORD=<password>
-export MONGO_HOST=<mongodb docker container name>
-export MONGO_PORT=<port>
-export WEB_USER=<username>
-export WEB_PASSWORD=<password>
-export MAIL_SERVER=<hostname/IP>
-export MAIL_USER=<username>
-export MAIL_PASSWORD=<password>
-export GOOGLE_ANALYTICS_TID=<Google Analytics ID, i.e. UA-XXXXXXXXX)
-export COOKIE_SECRET=<secret used for HTTPS cookies>
-export ALEXA_CLIENTID=<skill send events client id>
-export ALEXA_CLIENTSECRET=<skill send events client secret>
-export HOMEGRAPH_APIKEY=<Google Home Graph API Key>
-export GHOMEJWT='<JSON JWT for Home Graph API>'
+sudo mkdir -p /var/docker/red
+sudo vi /var/docker/red/.env
+# Copy contents from template and populate accordingly
+sudo chmod 600 /var/docker/red/.env
+```
 
-sudo docker create \
---name nr-alexav3-web \
+### Create Google Home Graph JWT 
+If you planning on using Google Home integration you need to setup an account and obtain the associated JWT to send state reports to the Home Graph API. More information on this process [here.](https://developers.google.com/assistant/smarthome/develop/report-state#service-account-key)
+
+```
+sudo mkdir -p /var/docker/red
+sudo vi /var/docker/red/.ghomejwt
+# Copy contents from downloaded JWT, supplied by Google
+sudo chmod 600 /var/docker/red/.ghomejwt
+```
+
+It is currently reccommended to use source to build your container.
+```
+cd ~
+rm -rf nodejs-webapp
+mkdir nodejs-webapp
+cd nodejs-webapp/
+git clone --single-branch -b release-0.11 https://github.com/coldfire84/node-red-alexa-home-skill-v3-web.git .
+sudo docker build -t red:0.11 -f Dockerfile .
+
+sudo docker create --name red \
 --network nr-alexav3 \
 -p 3000:3000 \
 -v /etc/letsencrypt:/etc/letsencrypt \
 -v /var/docker/red/credentials:/root/.aws/credentials \
--e ALEXA_DEBUG=true \
--e WEB_HOSTNAME=$WEB_HOSTNAME \
--e MQTT_URL=$MQTT_URL \
--e MQTT_PORT=$MQTT_PORT \
--e MQTT_USER=$MQTT_USER \
--e MQTT_PASSWORD=$MQTT_PASSWORD \
--e MONGO_HOST=$MONGO_HOST \
--e MONGO_PORT=$MONGO_PORT \
--e MONGO_USER=$WEB_USER \
--e MONGO_PASSWORD=$WEB_PASSWORD \
--e MAIL_SERVER=$MAIL_SERVER \
--e MAIL_USER=$MAIL_USER \
--e MAIL_PASSWORD=$MAIL_PASSWORD \
--e GOOGLE_ANALYTICS_TID=$GOOGLE_ANALYTICS_TID \
--e COOKIE_SECRET=$COOKIE_SECRET \
--e ALEXA_CLIENTID=$ALEXA_CLIENTID \
--e ALEXA_CLIENTSECRET=$ALEXA_CLIENTSECRET \
--e HOMEGRAPH_APIKEY=$HOMEGRAPH_APIKEY \
--e "GHOMEJWT=$GHOMEJWT" \
+-v /var/docker/red/.env:/usr/src/app/.env \
+-v /var/docker/red/.ghomejwt:/usr/src/app/ghomejwt.json \
 --restart always \
 --log-opt max-size=100m \
 --log-opt max-file=5 \
-coldfire84/nr-alexav3-web:development
+red:0.11
+
+sudo docker start red 
+sudo docker logs -f red
 ```
 Note it is assumed this web-app will be reverse proxied, i.e. HTTPS (NGINX) ---> 3000 (NodeJS)
 
