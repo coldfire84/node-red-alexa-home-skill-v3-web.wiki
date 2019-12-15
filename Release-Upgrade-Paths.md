@@ -11,12 +11,23 @@ sudo docker exec -it mongodb /bin/bash
 mongo mongodb://localhost --authenticationDatabase admin -u '\<admin user\>' -p '\<password\>'
 
 use users
-show collections
 
 db.accounts.update({},
 {$set : {"active":true}},
 {upsert:false, multi:true}
 )
+```
+
+Add indexes on username for accounts and devices collections, this will ensure performance remains acceptable as user and device count grows beyond several thousand.
+
+```
+sudo docker exec -it mongodb /bin/bash
+mongo mongodb://localhost --authenticationDatabase admin -u '\<admin user\>' -p '\<password\>'
+
+use users
+
+db.accounts.createIndex( { username: 1 } )
+db.devices.createIndex( { username: 1 } )
 ```
 
 ## Release 0.8/ 0.9
