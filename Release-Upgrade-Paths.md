@@ -18,7 +18,7 @@ db.accounts.update({},
 )
 ```
 
-Add indexes on username for accounts and devices collections, this will ensure performance remains acceptable as user and device count grows beyond several thousand.
+Add indexes on username for accounts and devices collections, this will ensure performance remains acceptable as user and device count grows beyond several thousand. With ~1,000 users and 3,000 devices the execution of the aggregation command dropped from 11,640ms to 160ms!
 
 ```
 sudo docker exec -it mongodb /bin/bash
