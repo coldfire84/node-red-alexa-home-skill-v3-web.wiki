@@ -150,6 +150,7 @@ Feature development list / progress as below.
   * ~Add .ghomejwt file to simplify env definitions~
   * ~Introduce new async function to check for JWT/ kick off Home Graph API OAuth~
 * ~Streamlined passport authentication/ strategies code, consolidating into app.js (for now) and removing duplicate code from alexa, ghome, auth and default routes~
+* ~New MongoDB Indexes to improve Admin UI performance (aggregate query times _significantly_ improved, changed table presentation to be on document load).~
 
 * Ongoing
 
