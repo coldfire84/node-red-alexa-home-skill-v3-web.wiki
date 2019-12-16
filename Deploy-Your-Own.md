@@ -393,7 +393,11 @@ Decide where you'll host this web service, you'll need to open:
 * Internet > TCP port 443 : HTTPS
 * Internet > TCP port 8883 : MQTTS
 
-The following commands will configure UFW and Docker:
+Before executing these commands you need to confirm the subnet in use by the new Docker network you created. Use this command to confirm the subnet:
+
+```docker network inspect nr-alexav3 | grep ```
+
+The following commands will configure UFW and Docker - be sure to change '172.18.0.0/16' to match your subnet.
 ```
 sudo apt-get install ufw
 
