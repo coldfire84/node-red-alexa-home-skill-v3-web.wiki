@@ -395,7 +395,7 @@ Decide where you'll host this web service, you'll need to open:
 
 Before executing these commands you need to confirm the subnet in use by the new Docker network you created. Use this command to confirm the subnet:
 
-```docker network inspect nr-alexav3 | grep ```
+```sudo docker network inspect nr-alexav3 | grep Subnet ```
 
 The following commands will configure UFW and Docker - be sure to change '172.18.0.0/16' to match your subnet.
 ```
