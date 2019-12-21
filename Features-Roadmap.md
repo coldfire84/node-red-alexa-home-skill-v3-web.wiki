@@ -153,6 +153,7 @@ Feature development list / progress as below.
 * ~New MongoDB Indexes to improve Admin UI performance (aggregate query times _significantly_ improved, changed table presentation to be on document load).~
 * ~Add email verification flow on account creation~
 * ~Add limitAttempts to passport-local-mongoose config to track lastLogin information~
+* ~Force all **new** user accounts to be lower case, lots of same-named accounts (for same email address!) with different case, clearly this was causing confusion!~
 * Ongoing
 
 ### Backlog
