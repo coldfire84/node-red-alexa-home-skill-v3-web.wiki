@@ -152,6 +152,7 @@ Feature development list / progress as below.
 * ~Streamlined passport authentication/ strategies code, consolidating into app.js (for now) and removing duplicate code from alexa, ghome, auth and default routes~
 * ~New MongoDB Indexes to improve Admin UI performance (aggregate query times _significantly_ improved, changed table presentation to be on document load).~
 * ~Add email verification flow on account creation~
+* ~Add limitAttpemts to passport-local-mongoose config to track lastLogin information~
 * Ongoing
 
 ### Backlog
