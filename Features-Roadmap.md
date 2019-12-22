@@ -154,6 +154,7 @@ Feature development list / progress as below.
 * ~Add email verification flow on account creation~
 * ~Add limitAttempts to passport-local-mongoose config to track lastLogin information~
 * ~Force all **new** user accounts to be lower case, lots of same-named accounts (for same email address!) with different case, clearly this was causing confusion!~
+* ~Add Dark Mode theme to UI via https://github.com/sandoche/Darkmode.js~
 * Ongoing
 
 ### Backlog
