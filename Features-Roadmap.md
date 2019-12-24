@@ -167,6 +167,5 @@ Feature development list / progress as below.
 * [Device Admin] Disable Device
 * [Device Admin] Reset Device State Element
 * [User Admin] Reset Password
-* [User Admin] Disable Account
 * [Node-RED Nodes] Translations for supported skill languages
 
