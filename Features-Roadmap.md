@@ -157,6 +157,7 @@ Feature development list / progress as below.
 * ~Add Dark Mode theme to UI via https://github.com/sandoche/Darkmode.js~
 * ~Change changePassword to use landing page, preventing token use by email scanning services that check URLs~
 * ~Add isVerified to Admin/ Users page~
+* ~Add functionality to enable/ disable users via /admin/users interface~
 * Ongoing
 
 ### Backlog
