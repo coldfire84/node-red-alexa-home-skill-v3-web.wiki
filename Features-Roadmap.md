@@ -159,6 +159,8 @@ Feature development list / progress as below.
 * ~Add isVerified to Admin/ Users page~
 * ~Add functionality to enable/ disable users via /admin/users interface~
 * ~Bump all depends to vCurrent (at time of writing), including EJS which required changes on file includes within templates~
+* ~Add TOC / nav pane on /docs using https://github.com/afeld/bootstrap-toc~
+* ~Add sitemap using: https://www.npmjs.com/package/sitemap#example-of-using-sitemapjs-with-express~
 * Ongoing
 
 ### Backlog
