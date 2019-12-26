@@ -161,6 +161,7 @@ Feature development list / progress as below.
 * ~Bump all depends to vCurrent (at time of writing), including EJS which required changes on file includes within templates~
 * ~Add TOC / nav pane on /docs using https://github.com/afeld/bootstrap-toc~
 * ~Add sitemap using: https://www.npmjs.com/package/sitemap#example-of-using-sitemapjs-with-express~
+* ~Add robots.txt via https://www.npmjs.com/package/express-robots-txt~
 * Ongoing
 
 ### Backlog
