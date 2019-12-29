@@ -163,6 +163,7 @@ Feature development list / progress as below.
 * ~Add sitemap using: https://www.npmjs.com/package/sitemap#example-of-using-sitemapjs-with-express~
 * ~Add robots.txt via https://www.npmjs.com/package/express-robots-txt~
 * ~Rewrite Alexa and Google functions to Async/ Await, consolidate functions to reduce code duplicate/ overlap~
+* ~Add support for branding/ brand name via .env file~
 * Ongoing
 
 ### Backlog
