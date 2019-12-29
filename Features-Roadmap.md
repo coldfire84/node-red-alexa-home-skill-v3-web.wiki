@@ -162,6 +162,7 @@ Feature development list / progress as below.
 * ~Add TOC / nav pane on /docs using https://github.com/afeld/bootstrap-toc~
 * ~Add sitemap using: https://www.npmjs.com/package/sitemap#example-of-using-sitemapjs-with-express~
 * ~Add robots.txt via https://www.npmjs.com/package/express-robots-txt~
+* ~Rewrite Alexa and Google functions to Async/ Await, consolidate functions to reduce code duplicate/ overlap~
 * Ongoing
 
 ### Backlog
