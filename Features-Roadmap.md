@@ -174,4 +174,9 @@ Feature development list / progress as below.
 * [Device Admin] Reset Device State Element
 * [User Admin] Reset Password
 * [Node-RED Nodes] Translations for supported skill languages
-
+* Alexa device types:
+  * Camera - Alexa Show stream On TV or Echo Show
+  * Door - Lock / Open + Confirm and Icon to display Locked/closed
+  * Doorbell to pass notifications
+  * Garage - Alexa is the Garage door locked / Alexa open / close
+  * Network HW - Alexa to confirm status UP / Down etc
