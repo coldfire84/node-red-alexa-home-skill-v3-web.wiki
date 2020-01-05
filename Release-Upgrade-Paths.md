@@ -4,6 +4,26 @@ See [Feature Roadmap](https://github.com/coldfire84/node-red-alexa-home-skill-v3
 * Add .env file, details in "Deploy Your Own" wiki section.
 * Add .ghomejwt.json, details in "Deploy Your Own" wiki section.
 
+Convert user.superuser attribute to boolean (from number):
+```
+db.accounts.updateMany(
+	{superuser: 1}, 
+	[{"$set": {"superuser": true }}]
+);
+db.accounts.updateMany(
+	{superuser: 0}, 
+	[{"$set": {"superuser": false }}]
+);
+
+```
+
+Copy mqttPass attribute to password attribute:
+```
+db.accounts.updateMany(
+    {}, [{"$set": {"password": "$mqttPass" }}]
+);
+```
+
 Update all user accounts to be 'active' - this is part of a planned release for user account management.
 
 ```
@@ -16,6 +36,7 @@ db.accounts.update({},
 {$set : {"active":true}},
 {upsert:false, multi:true}
 )
+
 ```
 
 Add indexes on username for accounts and devices collections, this will ensure performance remains acceptable as user and device count grows beyond several thousand. With ~1,000 users and 3,000 devices the execution of the aggregation command dropped from 11,640ms to 160ms!
