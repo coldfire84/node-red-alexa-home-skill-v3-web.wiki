@@ -1,4 +1,4 @@
-> *****Note all documentation has moved to [https://docs.cb-net.co.uk](https://red.cb-net.co.uk)*****
+> *****Note all documentation has moved to [https://docs.cb-net.co.uk](https://docs.cb-net.co.uk)*****
 
 Using the hosted instance and want to support ongoing hosting costs or want to support the ongoing development of this project? You can donate via PayPal here:
 
