@@ -164,6 +164,8 @@ Feature development list / progress as below.
 * ~Add robots.txt via https://www.npmjs.com/package/express-robots-txt~
 * ~Rewrite Alexa and Google functions to Async/ Await, consolidate functions to reduce code duplicate/ overlap~
 * ~Add support for branding/ brand name via .env file~
+* ~Add state reporting for fans, blinds (internal and external)~
+* ~Add support for mosquitto-auth-go plugin, replacing the now deprecated mosquitto-auth-plug~
 * Ongoing
 
 ### Backlog
