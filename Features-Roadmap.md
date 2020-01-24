@@ -166,6 +166,7 @@ Feature development list / progress as below.
 * ~Add support for branding/ brand name via .env file~
 * ~Add state reporting for fans, blinds (internal and external)~
 * ~Add support for mosquitto-auth-go plugin, replacing the now deprecated mosquitto-auth-plug~
+* ~Add require 2FA PIN on Smart Lock device for Google Home-enabled users when creating / editing a Smart Lock~
 * Ongoing
 
 ### Backlog
