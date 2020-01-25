@@ -167,6 +167,7 @@ Feature development list / progress as below.
 * ~Add state reporting for fans, blinds (internal and external)~
 * ~Add support for mosquitto-auth-go plugin, replacing the now deprecated mosquitto-auth-plug~
 * ~Add require 2FA PIN on Smart Lock device for Google Home-enabled users when creating / editing a Smart Lock~
+* ~Add check for duplicate device name on create new device~
 * Ongoing
 
 ### Backlog
