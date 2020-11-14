@@ -1,1 +1,1 @@
--ö
+See https://docs.cb-net.co.uk/en/development/getting-started.html
